@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-35750002210",
-    "github_run_number": 226,
-    "github_run_id": 35750002210,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/35750002210",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-09-22T15:54:54.580254Z",
-    "category": "Morbid or Silly History Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 3,
-        "angle": "Secret Conspiracies",
-        "title": "History's Secret Gatekeepers!",
-        "word_count": 137,
-        "hook": "For centuries, a clandestine group allegedly controlled what we know as 'history,' dictating which s...",
-        "score": 9.67,
-        "critique": "This variant is a powerhouse, leveraging a highly engaging conspiracy angle with a commanding hook and a perfectly synergistic title. It powerfully challenges historical integrity, ensuring peak audience intrigue and retention, making it the strongest entry in this evaluation."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Wartime Secrets",
-        "title": "Leahy's Secret World War Two 'Weapon'!",
-        "word_count": 144,
-        "hook": "Fleet Admiral William Daniel Leahy, the highest-ranking United States officer during World War Two, ...",
-        "score": 9.6,
-        "critique": "A truly exceptional entry, this script cleverly frames historical analysis as a 'secret weapon' wielded by a high-ranking WWII figure, delivering unique historical insight. Its specific, intriguing hook and strong narrative flow position it as a very close second to the winning variant."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Everyday Absurdities",
-        "title": "Ancient Judge for DEAD Objects?",
-        "word_count": 134,
-        "hook": "Imagine dragging a stone pillar into court to testify, legally speaking, as a 'primary source' in an...",
-        "score": 9.56,
-        "critique": "Boasting an incredibly vivid and absurd hook, this script masterfully explores a peculiar aspect of ancient legal practices, creating deep curiosity. Its natural title and smooth narrative progression make it a standout for engaging storytelling, ranking it highly among the candidates."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Bizarre Laws",
-        "title": "Law BANNED Writing History?",
-        "word_count": 146,
-        "hook": "In a forgotten ancient city, a strange law strictly prohibited private citizens from recording histo...",
-        "score": 9.53,
-        "critique": "With a strong hook around a bizarre ancient law, this script effectively outlines an extreme societal control over historical narratives, prompting critical thought. Its detailed explanation and strong CTA make it a solid contender, though perhaps slightly less novel than the top-ranked entries."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Tragic Miscalculations",
-        "title": "Past Lost in a BLUNDER!",
-        "word_count": 149,
-        "hook": "An entire library of irreplaceable ancient texts, centuries of human knowledge, simply vanished into...",
-        "score": 9.34,
-        "critique": "This script delivers a compelling narrative about the fragility of historical preservation, anchored by a powerful, tragic hook. While strong, its CTA is slightly repetitive, and the 'bureaucratic oversight' angle may be less immediately sensational than other variants, placing it comparably lower."
-      }
-    ],
-    "winning_script": {
-      "title": "History's Secret Gatekeepers!",
-      "text": "For centuries, a clandestine group allegedly controlled what we know as 'history,' dictating which stories survived and which perished in the academic shadows. This secretive order, operating from antiquity, reputedly influenced the collection and interpretation of primary and secondary sources, effectively shaping public understanding of the past. Their ultimate goal: to mold historical narratives to suit their own hidden agenda, ensuring certain pivotal events were emphasized while others were systematically erased from collective memory. This covert manipulation fundamentally challenges the very integrity of history as an academic discipline, raising uncomfortable questions about whose truth we truly learn and why, leaving scholars to endlessly ask themselves: how much of our accepted historical record is a carefully constructed illusion designed by this shadowy organization, and what other inconvenient truths remain buried by this audacious conspiracy, making us consistently wonder:",
-      "score": 9.67,
-      "critique": "This variant is a powerhouse, leveraging a highly engaging conspiracy angle with a commanding hook and a perfectly synergistic title. It powerfully challenges historical integrity, ensuring peak audience intrigue and retention, making it the strongest entry in this evaluation."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:History",
-    "music_track": "alchemists_tower.mp3",
-    "search_keywords": [
-      "secret chamber",
-      "hidden library entrance",
-      "flickering candlelight",
-      "ancient symbols",
-      "cryptic notes",
-      "cloaked figures in shadows"
-    ],
-    "voice_actor": "af_heart (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Morbid or Silly History Facts Theme)"
-  },
-  {
     "id": "run-35883210504",
     "github_run_number": 227,
     "github_run_id": 35883210504,
@@ -7297,6 +7214,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nDeep beneath the ocean where zero sunlight penetrates, Kiwa crabs farm living gardens on their own bodies. Lacking any need for glowing lures in the pitch black, these decapods possess dense, hair-like bristles called setae across their claws and ventral carapaces.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/y8bfdBnBjqI\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Crab That Farms Toxic Bacteria \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-46221065661",
+    "github_run_number": 324,
+    "github_run_id": 46221065661,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/46221065661",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-11-29T03:41:31.256356Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 5,
+        "angle": "Physics-Defying Anatomy",
+        "title": "The Fastest Eating Mammal On Earth",
+        "word_count": 95,
+        "hook": "Can an animal identify and devour its prey in less than two hundred milliseconds? The star-nosed mol...",
+        "score": 9.7,
+        "critique": "Delivers an elite biological shock hook anchored in high-speed predatory neuroscience, maintaining a tight 88-word escalating narrative without filler. The transition at the ending executes a grammatically flawless, infinite loop back to the initial question."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Evolutionary Cheat Codes",
+        "title": "This Blind Mammal Can Smell Underwater",
+        "word_count": 86,
+        "hook": "Which blind hunter unlocked an evolutionary cheat code that lets it smell underwater? The star-nosed...",
+        "score": 9.35,
+        "critique": "Brilliant and scientifically fascinating angle spotlighting underwater olfaction with zero fluff and great biological pacing. It misses the top spot only because the final loop bridge is slightly less conversational than Variant 5."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Cellular Regeneration",
+        "title": "The Mole With 25,000 Nose Sensors",
+        "word_count": 94,
+        "hook": "What creature packs twenty-five thousand microscopic sensory receptors onto a snout smaller than a c...",
+        "score": 9.05,
+        "critique": "Solid cellular focus and high sensory impact with concrete metrics like the eight-millisecond brain decision. However, the ending loop phrasing into a question mark stumbles slightly in grammatical cohesion compared to the top contenders."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Microscopic Titans",
+        "title": "The Touch Organ Master of the Dark",
+        "word_count": 87,
+        "hook": "How does a hamster-sized mammal navigate pitch-black mud using microscopic appendages? The star-nose...",
+        "score": 8.5,
+        "critique": "Features decent microscopic imagery, but leaning on seismic wave detection slightly mischaracterizes the direct tactile mechanoreception of Eimer's organs. The loop transition ('survives by asking:') also feels forced and unnatural."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Biological Immortality",
+        "title": "The Animal That Hunts Beneath Solid Ice",
+        "word_count": 90,
+        "hook": "How does a small mammal survive freezing ice-covered streams without dying of hypothermia? The star-...",
+        "score": 8.2,
+        "critique": "Provides an interesting look into the mole's winter thermoregulation, but it lacks the visceral shock and biomechanical fascination of its specialized snout. The trope phrase 'making experts wonder' also softens the punch of the hook loop."
+      }
+    ],
+    "winning_script": {
+      "title": "The Fastest Eating Mammal On Earth",
+      "text": "Can an animal identify and devour its prey in less than two hundred milliseconds? The star-nosed mole holds the official title of fastest-eating mammal on Earth. Its brain requires a mere eight milliseconds to decide whether a touched item is edible, pushing against the absolute physical speed limits of biological neurons. In as little as one hundred twenty milliseconds\u2014an average of two hundred twenty-seven milliseconds\u2014it completely identifies, captures, and swallows prey, striking so rapidly that human eyes only perceive a blurry flash. This absurd lightning-fast feeding mechanism operates at physical limits, leaving us to ask:",
+      "score": 9.7,
+      "critique": "Delivers an elite biological shock hook anchored in high-speed predatory neuroscience, maintaining a tight 88-word escalating narrative without filler. The transition at the ending executes a grammatically flawless, infinite loop back to the initial question."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/o42NASQPi2g",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Star-nosed_mole",
+    "music_track": "cosmic_dark_techno.mp3",
+    "search_keywords": [
+      "star nosed mole eating",
+      "fast motion macro insect",
+      "earthworm macro close up",
+      "mole nose tentacles macro",
+      "mud tunnel wildlife",
+      "wetland soil macro",
+      "small predator macro",
+      "creek bed nature"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "Can an animal identify and devour its prey in less than two hundred milliseconds?\n\nThe star-nosed mole holds the official title of fastest-eating mammal on Earth.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/o42NASQPi2g\n\n#wildlife #biology #nature",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nCan an animal identify and devour its prey in less than two hundred milliseconds? The star-nosed mole holds the official title of fastest-eating mammal on Earth.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/o42NASQPi2g\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Fastest Eating Mammal On Earth \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
