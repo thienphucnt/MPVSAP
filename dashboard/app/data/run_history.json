@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-35883210504",
-    "github_run_number": 227,
-    "github_run_id": 35883210504,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/35883210504",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-09-23T15:43:05.844915Z",
-    "category": "Morbid or Silly History Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "Forgotten Cover-Ups",
-        "title": "Deadly dye secret uncovered!",
-        "word_count": 107,
-        "hook": "Victorian factory workers unknowingly handled a beautiful yet deadly green pigment, their illness di...",
-        "score": 9.7,
-        "critique": "This variant excels with a gripping human-interest hook and a compelling, well-paced narrative that uncovers a historical tragedy with a clear villain and victim. Its title is perfectly aligned and highly clickable, enhancing overall engagement and standing out as the strongest."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Wartime Secrets",
-        "title": "This Navy built a GHOST fleet!",
-        "word_count": 102,
-        "hook": "During World War One, the British Royal Navy deployed an entire phantom fleet to deceive German inte...",
-        "score": 9.65,
-        "critique": "Boasts an exceptionally strong hook and title synergy, immediately capturing attention with a dramatic, high-stakes wartime secret. The narrative is concise and effectively builds intrigue around the clever deception tactic."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Secret Conspiracies",
-        "title": "Who erased the Great Library?",
-        "word_count": 102,
-        "hook": "The legendary Great Library of Alexandria, housing immense ancient knowledge, mysteriously vanished,...",
-        "score": 9.55,
-        "critique": "This variant leverages a well-known historical mystery with a compelling conspiracy angle, driven by a fantastic, question-based title. The script expertly shifts from known history to speculative theory, maintaining strong narrative tension."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Everyday Absurdities",
-        "title": "Historians wrote WHAT as fact?",
-        "word_count": 106,
-        "hook": "Ancient chroniclers routinely documented fantastical beasts as undisputed historical facts. Early hi...",
-        "score": 9.45,
-        "critique": "This variant offers a highly original and engaging premise with an outstanding, curiosity-piquing title that promises absurd historical revelations. The script effectively illustrates the blend of myth and history, making it a strong contender for viewer engagement."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Bizarre Laws",
-        "title": "Outlawed vegetables in America!",
-        "word_count": 102,
-        "hook": "Tomatoes were legally classified as vegetables by the United States Supreme Court, sparking a nation...",
-        "score": 8.5,
-        "critique": "While the narrative is clear and the topic interesting, the title's 'outlawed vegetables' is a slight overstatement for a tax classification, weakening the hook's immediate synergy with the script's actual content. This minor disconnect impacts its overall effectiveness compared to others."
-      }
-    ],
-    "winning_script": {
-      "title": "Deadly dye secret uncovered!",
-      "text": "Victorian factory workers unknowingly handled a beautiful yet deadly green pigment, their illness dismissed as mere 'consumption'. Scheele's Green, a vibrant arsenic-based dye, was widely used in wallpaper, clothing, and even children's toys throughout the eighteen hundreds. Factory managers and designers, aware of its toxicity, downplayed symptoms like chronic headaches, nausea, and skin lesions among their laborers. The official line often blamed poor ventilation or other workplace hazards, ignoring the pervasive chemical danger. Many workers suffered slow, agonizing deaths, their ailments attributed to common diseases rather than arsenic poisoning, leaving future generations to ponder the true cost of that hidden danger, which still causes some to ask:",
-      "score": 9.7,
-      "critique": "This variant excels with a gripping human-interest hook and a compelling, well-paced narrative that uncovers a historical tragedy with a clear villain and victim. Its title is perfectly aligned and highly clickable, enhancing overall engagement and standing out as the strongest."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:History",
-    "music_track": "alchemists_tower.mp3",
-    "search_keywords": [
-      "vintage wallpaper pattern",
-      "old factory interior",
-      "chemical flask on table",
-      "sickly Victorian worker",
-      "medical journal page",
-      "historical toxic substance warning"
-    ],
-    "voice_actor": "af_heart (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Morbid or Silly History Facts Theme)"
-  },
-  {
     "id": "run-36024336798",
     "github_run_number": 228,
     "github_run_id": 36024336798,
@@ -7317,6 +7234,58 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nCan an animal identify and devour its prey in less than two hundred milliseconds? The star-nosed mole holds the official title of fastest-eating mammal on Earth.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/o42NASQPi2g\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Fastest Eating Mammal On Earth \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-46234292682",
+    "github_run_number": 31,
+    "github_run_id": 46234292682,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/46234292682",
+    "workflow_type": "WEEKLY_LONGFORM",
+    "timestamp": "2026-11-29T06:56:26.490752Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "LONGFORM_COMPILATION",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "Broadcast LUFS (-14 LUFS)",
+    "script_variants": [],
+    "winning_script": {
+      "title": "Extreme Desert Predators: The Fastest Ants On Earth",
+      "text": "Crossing scorching desert sand where surface temperatures exceed forty-seven degrees Celsius, the Saharan silver ant achieves impossible biological speeds. Running at eight hundred fifty-five millimeters per second, this insect travels one hundred eight times its own body length every second. To achieve this phenomenal velocity across burning dunes, it lifts its front legs entirely, shifting into a unique quadrupedal gait. This high-speed adaptation minimizes contact with the blistering ground while enabling instantaneous movement. Navigating extreme thermal hazards, the ant scours the desert for prey before heat destroys its body, proving how extreme evolutionary pressure crafts speed."
+    },
+    "youtube_url": "https://www.youtube.com/watch?v=uk215C7zg7k",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Saharan_silver_ant",
+    "music_track": "cosmic_dark_techno.mp3",
+    "search_keywords": [
+      "scout_ant_watching",
+      "predator_lizard_retreat",
+      "mass_ant_emergence",
+      "sea turtle",
+      "deep blue ocean",
+      "jellyfish underwater"
+    ],
+    "voice_actor": "am_michael (Kokoro-82M)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "Crossing scorching desert sand where surface temperatures exceed forty-seven degrees Celsius, the Saharan silver ant achieves impossible biological speeds.\n\nRunning at eight hundred fifty-five millimeters per second, this insect travels one hundred eight times its own body length",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nCrossing scorching desert sand where surface temperatures exceed forty-seven degrees Celsius, the Saharan silver ant achieves impossible biological speeds. Running at eight hundred fifty-five millimeters per second, this insect travels one hundred eight times its own body length every second.\n\nWatch the 35s breakdown: https://www.youtube.com/watch?v=uk215C7zg7k\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Extreme Desert Predators: The Fastest Ants On Earth \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
