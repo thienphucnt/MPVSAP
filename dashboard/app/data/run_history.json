@@ -6693,10 +6693,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/n9uSWySHgJw",
     "youtube_stats": {
-      "views": 509,
+      "views": 511,
       "likes": 7,
       "comments": 0,
-      "outlier_multiplier": 0.5
+      "outlier_multiplier": 0.51
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Stonefish",
@@ -6796,7 +6796,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/M7gdIEGtfCE",
     "youtube_stats": {
-      "views": 1152,
+      "views": 1153,
       "likes": 26,
       "comments": 0,
       "outlier_multiplier": 1.14
@@ -6899,7 +6899,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/BBpjItfelkc",
     "youtube_stats": {
-      "views": 1503,
+      "views": 1504,
       "likes": 27,
       "comments": 0,
       "outlier_multiplier": 1.49
@@ -7002,10 +7002,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/XxonskaPPWI",
     "youtube_stats": {
-      "views": 1058,
+      "views": 1069,
       "likes": 10,
       "comments": 0,
-      "outlier_multiplier": 1.05
+      "outlier_multiplier": 1.06
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hagfish",
@@ -7105,10 +7105,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/y8bfdBnBjqI",
     "youtube_stats": {
-      "views": 1242,
+      "views": 1259,
       "likes": 25,
       "comments": 0,
-      "outlier_multiplier": 1.23
+      "outlier_multiplier": 1.25
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Yeti_crab",
@@ -7208,10 +7208,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/o42NASQPi2g",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "outlier_multiplier": 0.0
+      "views": 744,
+      "likes": 22,
+      "comments": 1,
+      "outlier_multiplier": 0.74
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Star-nosed_mole",
@@ -7251,7 +7251,7 @@
     "workflow_type": "WEEKLY_LONGFORM",
     "timestamp": "2026-11-29T06:56:26.490752Z",
     "category": "Bizarre Biological Superpowers",
-    "status": "SUCCESS",
+    "status": "FAILED",
     "generation_mode": "LONGFORM_COMPILATION",
     "daily_volume": 1,
     "render_time_seconds": 30.0,
@@ -7261,13 +7261,9 @@
       "title": "Extreme Desert Predators: The Fastest Ants On Earth",
       "text": "Crossing scorching desert sand where surface temperatures exceed forty-seven degrees Celsius, the Saharan silver ant achieves impossible biological speeds. Running at eight hundred fifty-five millimeters per second, this insect travels one hundred eight times its own body length every second. To achieve this phenomenal velocity across burning dunes, it lifts its front legs entirely, shifting into a unique quadrupedal gait. This high-speed adaptation minimizes contact with the blistering ground while enabling instantaneous movement. Navigating extreme thermal hazards, the ant scours the desert for prey before heat destroys its body, proving how extreme evolutionary pressure crafts speed."
     },
-    "youtube_url": "https://www.youtube.com/watch?v=uk215C7zg7k",
-    "youtube_stats": {
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "error_traceback": null,
+    "youtube_url": null,
+    "youtube_stats": null,
+    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
     "source_url": "https://en.wikipedia.org/wiki/Saharan_silver_ant",
     "music_track": "cosmic_dark_techno.mp3",
     "search_keywords": [
