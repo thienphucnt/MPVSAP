@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-36024336798",
-    "github_run_number": 228,
-    "github_run_id": 36024336798,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/36024336798",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-09-24T16:06:11.785270Z",
-    "category": "Exciting Tech Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 3,
-        "angle": "Cyber Security Anomalies",
-        "title": "One Typo Broke the Internet",
-        "word_count": 130,
-        "hook": "The entire internet for millions once went dark, not from a cyberattack, but a single, misplaced cha...",
-        "score": 9.88,
-        "critique": "This variant excels with an incredibly sharp hook, a perfectly tailored title, and a compelling, well-paced narrative that makes a complex technical failure universally understandable. Its seamless loop CTA perfectly ties back to the urgent implications, securing its position as the top-ranked script."
-      },
-      {
-        "variant_id": 4,
-        "angle": "AI Frontier Paradox",
-        "title": "AI's Perfect Chaos Evacuation",
-        "word_count": 120,
-        "hook": "An Artificial Intelligence designed to save lives during disaster paradoxically causes more chaos wi...",
-        "score": 9.74,
-        "critique": "Featuring a highly relevant and paradoxical hook, this variant crafts an engaging narrative about AI's limitations when confronting human behavior, amplified by its brilliant, oxymoronic title. It stands out for its intellectual depth and excellent contemporary relevance, earning it a very close second place."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Economic Disruption",
-        "title": "Planted Doom: Blue Gold Crash",
-        "word_count": 131,
-        "hook": "Billions of dollars in global trade evaporated, decimating entire economies overnight, all thanks to...",
-        "score": 9.54,
-        "critique": "This variant features a potent hook and a beautifully structured narrative detailing economic upheaval, perfectly encapsulated by its evocative title. It delivers a compelling historical account, ranking third among a strong field of candidates."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Physical Impossibilities",
-        "title": "Light Bends The Wrong Way?!",
-        "word_count": 127,
-        "hook": "Light itself can be tricked into bending backward, shattering our most fundamental understanding of ...",
-        "score": 9.5,
-        "critique": "The hook immediately challenges fundamental scientific understanding, and the narrative adeptly explains a complex concept with exciting implications for future technology. This variant's title is highly intriguing, positioning it strongly in fourth place due to its strong curiosity gap."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Accidental Inventions",
-        "title": "Broken Flask, Lifesaving Tech",
-        "word_count": 127,
-        "hook": "A simple laboratory mishap accidentally birthed a technology that saves countless lives every single...",
-        "score": 9.12,
-        "critique": "While providing a solid and engaging narrative of accidental discovery leading to significant impact, its hook and title, though strong, are slightly less punchy compared to the top contenders. This variant is a commendable effort, placing fifth in this competitive evaluation."
-      }
-    ],
-    "winning_script": {
-      "title": "One Typo Broke the Internet",
-      "text": "The entire internet for millions once went dark, not from a cyberattack, but a single, misplaced character. Imagine one typo rerouting global information. In two thousand eight, a Pakistani internet service provider attempted to block access to YouTube in their country. Instead of configuring their local network, they accidentally broadcast a routing command to the entire internet, telling the world that *their* network was the definitive path to YouTube. Due to a design flaw in the internet's core routing protocol, Border Gateway Protocol, this erroneous command was accepted and propagated globally. For hours, YouTube effectively vanished for much of the world, a colossal outage caused by a misconfiguration that highlighted the internet\u2019s fragile interconnectedness and the immense power of a single, unnoticed mistake, which leaves cyber security experts constantly demanding:",
-      "score": 9.88,
-      "critique": "This variant excels with an incredibly sharp hook, a perfectly tailored title, and a compelling, well-paced narrative that makes a complex technical failure universally understandable. Its seamless loop CTA perfectly ties back to the urgent implications, securing its position as the top-ranked script."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Emerging_technologies",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "global network map",
-      "server room",
-      "digital data flow",
-      "hacker keyboard",
-      "frustrated computer user",
-      "networking cables"
-    ],
-    "voice_actor": "am_puck (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Exciting Tech Facts Theme)"
-  },
-  {
     "id": "run-36158043896",
     "github_run_number": 229,
     "github_run_id": 36158043896,
@@ -3116,7 +3033,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/N3H3yg71ACA",
     "youtube_stats": {
-      "views": 488,
+      "views": 489,
       "likes": 8,
       "comments": 0,
       "outlier_multiplier": 0.48
@@ -4106,7 +4023,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/IkTJ1W23_zQ",
     "youtube_stats": {
-      "views": 1027,
+      "views": 1028,
       "likes": 23,
       "comments": 0,
       "outlier_multiplier": 1.01
@@ -6796,7 +6713,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/M7gdIEGtfCE",
     "youtube_stats": {
-      "views": 1170,
+      "views": 1172,
       "likes": 26,
       "comments": 0,
       "outlier_multiplier": 1.15
@@ -6899,7 +6816,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/BBpjItfelkc",
     "youtube_stats": {
-      "views": 1529,
+      "views": 1533,
       "likes": 27,
       "comments": 0,
       "outlier_multiplier": 1.51
@@ -7002,7 +6919,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/XxonskaPPWI",
     "youtube_stats": {
-      "views": 1084,
+      "views": 1088,
       "likes": 10,
       "comments": 0,
       "outlier_multiplier": 1.07
@@ -7105,10 +7022,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/y8bfdBnBjqI",
     "youtube_stats": {
-      "views": 1283,
+      "views": 1288,
       "likes": 24,
       "comments": 0,
-      "outlier_multiplier": 1.26
+      "outlier_multiplier": 1.27
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Yeti_crab",
@@ -7208,7 +7125,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/o42NASQPi2g",
     "youtube_stats": {
-      "views": 1073,
+      "views": 1074,
       "likes": 19,
       "comments": 1,
       "outlier_multiplier": 1.06
@@ -7290,5 +7207,30 @@
         ]
       }
     }
+  },
+  {
+    "id": "run-46318772855",
+    "github_run_number": 325,
+    "github_run_id": 46318772855,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/46318772855",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-11-29T22:36:53Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "CANCELLED",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 0.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [],
+    "winning_script": null,
+    "youtube_url": null,
+    "youtube_stats": null,
+    "error_traceback": "Workflow run was cancelled before completion.",
+    "source_url": null,
+    "music_track": null,
+    "search_keywords": [],
+    "voice_actor": "am_fenrir (Kokoro-82M)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine"
   }
 ]
