@@ -3055,7 +3055,7 @@
       "views": 1354,
       "likes": 29,
       "comments": 0,
-      "outlier_multiplier": 1.33
+      "outlier_multiplier": 1.34
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/King_cobra",
@@ -3235,7 +3235,7 @@
       "views": 835,
       "likes": 10,
       "comments": 0,
-      "outlier_multiplier": 0.82
+      "outlier_multiplier": 0.83
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Botfly",
@@ -3415,7 +3415,7 @@
       "views": 1963,
       "likes": 41,
       "comments": 1,
-      "outlier_multiplier": 1.93
+      "outlier_multiplier": 1.94
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Sperm_whale",
@@ -3775,7 +3775,7 @@
       "views": 1028,
       "likes": 23,
       "comments": 0,
-      "outlier_multiplier": 1.01
+      "outlier_multiplier": 1.02
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Honey_badger",
@@ -4189,7 +4189,7 @@
       "views": 1119,
       "likes": 15,
       "comments": 0,
-      "outlier_multiplier": 1.1
+      "outlier_multiplier": 1.11
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Geoduck",
@@ -4279,7 +4279,7 @@
       "views": 1080,
       "likes": 30,
       "comments": 0,
-      "outlier_multiplier": 1.06
+      "outlier_multiplier": 1.07
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Komodo_dragon",
@@ -5474,7 +5474,7 @@
       "views": 999,
       "likes": 25,
       "comments": 0,
-      "outlier_multiplier": 0.98
+      "outlier_multiplier": 0.99
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
@@ -6462,10 +6462,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/M7gdIEGtfCE",
     "youtube_stats": {
-      "views": 1181,
+      "views": 1182,
       "likes": 26,
       "comments": 0,
-      "outlier_multiplier": 1.16
+      "outlier_multiplier": 1.17
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
@@ -6565,10 +6565,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/BBpjItfelkc",
     "youtube_stats": {
-      "views": 1556,
+      "views": 1566,
       "likes": 27,
       "comments": 0,
-      "outlier_multiplier": 1.53
+      "outlier_multiplier": 1.55
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Emerald_cockroach_wasp",
@@ -6671,7 +6671,7 @@
       "views": 1099,
       "likes": 10,
       "comments": 0,
-      "outlier_multiplier": 1.08
+      "outlier_multiplier": 1.09
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hagfish",
@@ -6771,7 +6771,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/y8bfdBnBjqI",
     "youtube_stats": {
-      "views": 1295,
+      "views": 1297,
       "likes": 24,
       "comments": 0,
       "outlier_multiplier": 1.28
@@ -7075,10 +7075,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Kk48W1niRpA",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 348,
+      "likes": 6,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.34
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Portuguese_man_o'_war",
@@ -7180,7 +7180,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Cymothoa_exigua",
