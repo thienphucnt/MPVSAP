@@ -1,90 +1,5 @@
 [
   {
-    "id": "run-36251193607",
-    "github_run_number": 230,
-    "github_run_id": 36251193607,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/36251193607",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-09-26T15:18:08.406209Z",
-    "category": "Exciting Tech Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "Dangerous Breakthroughs",
-        "title": "Power Source's Dark Secret",
-        "word_count": 116,
-        "hook": "Scientists engineered a new element so stable it could power cities, yet its creation left behind an...",
-        "score": 9.6,
-        "critique": "This variant stands out with an exceptionally strong hook, an escalating narrative of dangerous consequences, and a title that perfectly captures its essence. Its seamless loop CTA effectively poses a critical question, making it the most well-rounded and impactful script in the lineup."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Cyber Security Anomalies",
-        "title": "Digital Ghost Haunts Networks",
-        "word_count": 108,
-        "hook": "A phantom data current abruptly crashes global networks, logging no source and exhibiting no malicio...",
-        "score": 9.48,
-        "critique": "This variant features a compelling hook and a strong narrative that effectively builds the mystery of 'The Echo', making it a top contender. Its natural title synergy and clear writing make it highly engaging, though the loop CTA is a statement rather than a direct question, slightly reducing its seamlessness."
-      },
-      {
-        "variant_id": 3,
-        "angle": "AI Frontier Paradox",
-        "title": "The AI That Broke Logic",
-        "word_count": 103,
-        "hook": "An AI designed for ultimate truth, unexpectedly generates paradoxes that defy all human logic. This ...",
-        "score": 9.38,
-        "critique": "Boasting an exceptionally strong hook and a masterfully paced narrative exploring a complex paradox, this script excels at intellectual intrigue. While its title is punchy and the writing devoid of tropes, the concluding line acts as a powerful summation rather than an invitation to a true narrative loop."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Physical Impossibilities",
-        "title": "Ancient Wall Defies Physics",
-        "word_count": 115,
-        "hook": "An ancient fortress wall, standing for thousands of years, mysteriously defies all known geological ...",
-        "score": 9.14,
-        "critique": "The script presents an intriguing physical impossibility with good narrative flow and an appropriate title. However, its concluding statement is less of an open-ended loop, functioning more as a final observation than a prompt for continued thought."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Accidental Inventions",
-        "title": "Accidental Super Glue!",
-        "word_count": 103,
-        "hook": "A failed malaria cure accidentally ignited a global fashion revolution. In one thousand eight hundre...",
-        "score": 8.46,
-        "critique": "This variant showcases an excellent hook and a well-told historical narrative, culminating in a strong looping CTA. Unfortunately, the significant mismatch between the provided title 'Accidental Super Glue!' and the script's content about 'mauveine' severely detracts from its overall score and professional polish."
-      }
-    ],
-    "winning_script": {
-      "title": "Power Source's Dark Secret",
-      "text": "Scientists engineered a new element so stable it could power cities, yet its creation left behind an unstable byproduct. Project Chimera aimed to create a novel energy source, a super-heavy element with an incredibly long half-life. While successful, the process inadvertently generated a short-lived isotope, 'Phantasm-Beta', a highly reactive compound that passively converts surrounding matter into inert ash. Contained initially, a leak during a test phase caused localized environmental decay, turning kilometers of rock and soil into a sterile, dust-like substance. This powerful energy breakthrough now carries the chilling reality that its very existence threatens the natural world, a silent, pervasive erosion that defies neutralization, raising a critical question about the unseen costs of human ambition:",
-      "score": 9.6,
-      "critique": "This variant stands out with an exceptionally strong hook, an escalating narrative of dangerous consequences, and a title that perfectly captures its essence. Its seamless loop CTA effectively poses a critical question, making it the most well-rounded and impactful script in the lineup."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Technology",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "futuristic laboratory",
-      "glowing energy core",
-      "sterile landscape",
-      "protective suits",
-      "digital gauges",
-      "swirling dust",
-      "desolate environment",
-      "containment facility"
-    ],
-    "voice_actor": "am_puck (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Exciting Tech Facts Theme)"
-  },
-  {
     "id": "run-36331232612",
     "github_run_number": 231,
     "github_run_id": 36331232612,
@@ -4444,7 +4359,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Rrm8TjejF4U",
     "youtube_stats": {
-      "views": 1078,
+      "views": 1080,
       "likes": 30,
       "comments": 0,
       "outlier_multiplier": 1.06
@@ -6326,7 +6241,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/eeC3a3FGNCQ",
     "youtube_stats": {
-      "views": 1245,
+      "views": 1246,
       "likes": 23,
       "comments": 0,
       "outlier_multiplier": 1.23
@@ -6393,7 +6308,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/ufm86_yMxrI",
     "youtube_stats": {
-      "views": 1203,
+      "views": 1204,
       "likes": 33,
       "comments": 1,
       "outlier_multiplier": 1.19
@@ -6630,10 +6545,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/M7gdIEGtfCE",
     "youtube_stats": {
-      "views": 1172,
+      "views": 1181,
       "likes": 26,
       "comments": 0,
-      "outlier_multiplier": 1.15
+      "outlier_multiplier": 1.16
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
@@ -6733,10 +6648,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/BBpjItfelkc",
     "youtube_stats": {
-      "views": 1533,
+      "views": 1556,
       "likes": 27,
       "comments": 0,
-      "outlier_multiplier": 1.51
+      "outlier_multiplier": 1.53
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Emerald_cockroach_wasp",
@@ -6836,10 +6751,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/XxonskaPPWI",
     "youtube_stats": {
-      "views": 1088,
+      "views": 1099,
       "likes": 10,
       "comments": 0,
-      "outlier_multiplier": 1.07
+      "outlier_multiplier": 1.08
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hagfish",
@@ -6939,10 +6854,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/y8bfdBnBjqI",
     "youtube_stats": {
-      "views": 1288,
+      "views": 1295,
       "likes": 24,
       "comments": 0,
-      "outlier_multiplier": 1.27
+      "outlier_multiplier": 1.28
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Yeti_crab",
@@ -7042,7 +6957,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/o42NASQPi2g",
     "youtube_stats": {
-      "views": 1074,
+      "views": 1075,
       "likes": 19,
       "comments": 1,
       "outlier_multiplier": 1.06
@@ -7151,6 +7066,31 @@
     "ass_subtitle_engine": "FFmpeg ASS Engine"
   },
   {
+    "id": "run-46350777969",
+    "github_run_number": 326,
+    "github_run_id": 46350777969,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/46350777969",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-11-30T04:03:03Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "CANCELLED",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 0.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [],
+    "winning_script": null,
+    "youtube_url": null,
+    "youtube_stats": null,
+    "error_traceback": "Workflow run was cancelled before completion.",
+    "source_url": null,
+    "music_track": null,
+    "search_keywords": [],
+    "voice_actor": "am_fenrir (Kokoro-82M)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine"
+  },
+  {
     "id": "run-46591904736",
     "github_run_number": 327,
     "github_run_id": 46591904736,
@@ -7220,7 +7160,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Portuguese_man_o'_war",
