@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-36158043896",
-    "github_run_number": 229,
-    "github_run_id": 36158043896,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/36158043896",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-09-25T16:05:46.394016Z",
-    "category": "Exciting Tech Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Physical Impossibilities",
-        "title": "Free Knowledge Defies Physics?",
-        "word_count": 104,
-        "hook": "How can an entire world's worth of knowledge be served instantly, globally, without charge, defying ...",
-        "score": 9.45,
-        "critique": "This variant boasts an exceptionally strong, immediate curiosity gap about Wikipedia's paradoxical sustainability, making it universally relatable and intriguing. The title is perfectly synergistic and encapsulates the script's core conflict, driving maximum viewer engagement."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Economic Disruption",
-        "title": "Crypto's Billion Dollar Reckoning!",
-        "word_count": 92,
-        "hook": "Billions were once made overnight, but strict new rules are now shaking the very foundation of digit...",
-        "score": 9.35,
-        "critique": "This script delivers an exceptionally strong hook by contrasting past crypto fortunes with present regulations, creating immediate financial intrigue and conflict. The title is punchy and perfectly aligned with the script's narrative of economic upheaval, promising high stakes."
-      },
-      {
-        "variant_id": 4,
-        "angle": "AI Frontier Paradox",
-        "title": "Open AI: Freedom or Folly?",
-        "word_count": 97,
-        "hook": "The most powerful A I models are now free for all, but this open access also opens a Pandora's Box o...",
-        "score": 9.2,
-        "critique": "Masterfully presents a compelling paradox of open AI access, balancing rapid innovation against significant, escalating global risks. The title brilliantly encapsulates this central conflict, ensuring strong viewer curiosity and setting a clear thematic direction."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Accidental Inventions",
-        "title": "Network Error Became The Internet?",
-        "word_count": 96,
-        "hook": "A system designed to simply share messages between distant computers accidentally stumbled upon a ro...",
-        "score": 9.1,
-        "critique": "This variant offers a captivating historical narrative about the internet's accidental origins, providing a fresh perspective on a foundational technology. While its storytelling is strong, the initial hook could be slightly more concise and question-based to immediately establish a deeper curiosity gap within the first few seconds."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Dangerous Breakthroughs",
-        "title": "Brain Chips: Mind's New Frontier?",
-        "word_count": 106,
-        "hook": "Imagine your thoughts controlling a digital world, but at what hidden cost to your very identity? Br...",
-        "score": 9.05,
-        "critique": "It offers an immediate high-stakes ethical dilemma, effectively building concerns around identity and autonomy in a future with brain chips. While strong, its opening is a touch less unique compared to the top contenders, using a slightly more common 'Imagine your thoughts...' setup."
-      }
-    ],
-    "winning_script": {
-      "title": "Free Knowledge Defies Physics?",
-      "text": "How can an entire world's worth of knowledge be served instantly, globally, without charge, defying escalating material costs? Wikipedia, a non-profit, sustains infrastructure for one of the top ten most visited websites, yet less than two percent of readers donate. An unprecedented rise in hardware costs makes essential equipment much more expensive, but they don't run ads or put knowledge behind a paywall. Nearly half their budget goes toward supporting technology, enhancing user experience and site security globally. This sustains their projects at a mere fraction of the cost of popular for-profit sites, constantly ensuring reliable access for everyone, which makes experts constantly wonder:",
-      "score": 9.45,
-      "critique": "This variant boasts an exceptionally strong, immediate curiosity gap about Wikipedia's paradoxical sustainability, making it universally relatable and intriguing. The title is perfectly synergistic and encapsulates the script's core conflict, driving maximum viewer engagement."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Computer_science",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "Global network infrastructure",
-      "Server room glow",
-      "Digital connections map",
-      "Abstract data streams",
-      "Vast illuminated landscapes",
-      "Collaborative coding interface"
-    ],
-    "voice_actor": "am_puck (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Exciting Tech Facts Theme)"
-  },
-  {
     "id": "run-36251193607",
     "github_run_number": 230,
     "github_run_id": 36251193607,
@@ -7232,5 +7149,107 @@
     "voice_actor": "am_fenrir (Kokoro-82M)",
     "visual_asset_types": "Salience-Zoomed 4K Clips",
     "ass_subtitle_engine": "FFmpeg ASS Engine"
+  },
+  {
+    "id": "run-46591904736",
+    "github_run_number": 327,
+    "github_run_id": 46591904736,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/46591904736",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-01T06:43:19.177838Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Lethal Neurotoxin Cocktail",
+        "title": "The Ocean Float That Kills in Seconds",
+        "word_count": 87,
+        "hook": "What appears to be a single floating jellyfish is actually a deadly armada of genetically identical ...",
+        "score": 9.65,
+        "critique": "Delivers an outstanding high-shock biological hook paired with flawless word count pacing (87 words) and high biomechanical terminology. The loop transition via 'where:' seamlessly connects back to the opening jellyfish clone reveal, securing the top spot."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Neural Host Hijacking",
+        "title": "The Mindless Ocean Hunter",
+        "word_count": 92,
+        "hook": "A floating ocean phantom can shut down a living target without possessing a single centralized neura...",
+        "score": 9.2,
+        "critique": "Excellent scientific precision using 'Physalia physalis' and zooid mechanics to build an engaging, fast-paced narrative. It falls just short of Variant 1 due to a slightly less immediate open-loop curiosity gap in the first three seconds."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Zombie Behavior Manipulation",
+        "title": "The Phantom Siphonophore of the Pacific",
+        "word_count": 92,
+        "hook": "This floating ocean predator turns active fish into lifeless food in seconds. Living on the surface ...",
+        "score": 9.1,
+        "critique": "Features a strong opening action statement and great niche vocabulary with 'neuston' to boost factual credibility. The loop connects smoothly, though its overall narrative arc is slightly less intense than Variant 1."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Chemical Warfare",
+        "title": "Nature's Floating Warship",
+        "word_count": 91,
+        "hook": "How does a creature with no brain launch organized chemical strikes across the ocean surface? The Po...",
+        "score": 8.45,
+        "critique": "Strong structural pacing and vivid biomechanical escalation, but the question-based opening weakens the immediate visceral shock factor. Additionally, the ending loop 'where:' creates a slight grammatical friction when connecting to an open question."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Biochemical Mind Control",
+        "title": "The Living Warship Beneath the Waves",
+        "word_count": 90,
+        "hook": "Can an animal composed of cloned organisms paralyze massive fish using microscopic biochemical trigg...",
+        "score": 8.15,
+        "critique": "Solid cellular description of the bluebottle, but starting with a question hook reduces the initial 0-3 second tension. The final looping conjunction 'because:' fails to bridge naturally back into the opening question."
+      }
+    ],
+    "winning_script": {
+      "title": "The Ocean Float That Kills in Seconds",
+      "text": "What appears to be a single floating jellyfish is actually a deadly armada of genetically identical clones working as one. Trailing beneath a gas filled float called a pneumatophore, tentacles stretching up to thirty meters long deploy specialized microscopic weapons loaded with potent toxins. These venomous cnidocytes fire automatically, delivering a sting strong enough to kill fish, crustaceans, and even humans. Specialized digestive zooids immediately dissolve the immobilized prey, turning the surface ocean into a floating death trap where unsuspecting marine life cannot survive an encounter where:",
+      "score": 9.65,
+      "critique": "Delivers an outstanding high-shock biological hook paired with flawless word count pacing (87 words) and high biomechanical terminology. The loop transition via 'where:' seamlessly connects back to the opening jellyfish clone reveal, securing the top spot."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/Kk48W1niRpA",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Portuguese_man_o'_war",
+    "music_track": "tech_house_pulse.mp3",
+    "search_keywords": [
+      "portuguese man of war floating",
+      "bluebottle jellyfish ocean surface",
+      "underwater tentacles macro",
+      "microscopic cnidocyte stinging cells",
+      "school of fish ocean surface",
+      "deep blue sea sunlight rays",
+      "marine life swimming underwater",
+      "open sea drift underwater shot"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "What appears to be a single floating jellyfish is actually a deadly armada of genetically identical clones working as one.\n\nTrailing beneath a gas filled float called a pneumatophore, tentacles stretching up to thirty meters long deploy specialized microscopic weapons loaded with",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nWhat appears to be a single floating jellyfish is actually a deadly armada of genetically identical clones working as one. Trailing beneath a gas filled float called a pneumatophore, tentacles stretching up to thirty meters long deploy specialized microscopic weapons loaded with potent toxins.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/Kk48W1niRpA\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Ocean Float That Kills in Seconds \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
   }
 ]
