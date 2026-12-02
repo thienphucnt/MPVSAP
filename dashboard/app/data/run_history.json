@@ -5183,7 +5183,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/vI8ZrKNLSiw",
     "youtube_stats": {
-      "views": 1245,
+      "views": 1247,
       "likes": 20,
       "comments": 0,
       "outlier_multiplier": 1.23
@@ -6209,7 +6209,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/jweZRMA8-8g",
     "youtube_stats": {
-      "views": 325,
+      "views": 326,
       "likes": 5,
       "comments": 0,
       "outlier_multiplier": 0.32
@@ -6379,7 +6379,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/M7gdIEGtfCE",
     "youtube_stats": {
-      "views": 1182,
+      "views": 1181,
       "likes": 26,
       "comments": 0,
       "outlier_multiplier": 1.17
@@ -6482,10 +6482,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/BBpjItfelkc",
     "youtube_stats": {
-      "views": 1566,
+      "views": 1575,
       "likes": 27,
       "comments": 0,
-      "outlier_multiplier": 1.55
+      "outlier_multiplier": 1.56
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Emerald_cockroach_wasp",
@@ -6688,10 +6688,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/y8bfdBnBjqI",
     "youtube_stats": {
-      "views": 1297,
+      "views": 1305,
       "likes": 24,
       "comments": 0,
-      "outlier_multiplier": 1.28
+      "outlier_multiplier": 1.29
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Yeti_crab",
@@ -6791,7 +6791,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/o42NASQPi2g",
     "youtube_stats": {
-      "views": 1075,
+      "views": 1074,
       "likes": 19,
       "comments": 1,
       "outlier_multiplier": 1.06
@@ -6992,10 +6992,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Kk48W1niRpA",
     "youtube_stats": {
-      "views": 348,
+      "views": 467,
       "likes": 6,
       "comments": 0,
-      "outlier_multiplier": 0.34
+      "outlier_multiplier": 0.46
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Portuguese_man_o'_war",
@@ -7095,10 +7095,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/ftR5xng5O1o",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 378,
+      "likes": 7,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.37
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Cymothoa_exigua",
@@ -7200,7 +7200,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Coelacanth",
