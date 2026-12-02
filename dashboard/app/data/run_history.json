@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-36468049280",
-    "github_run_number": 232,
-    "github_run_id": 36468049280,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/36468049280",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-09-28T18:55:10.289286Z",
-    "category": "Exciting Tech Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 4,
-        "angle": "AI Frontier Paradox",
-        "title": "AI Knows ALL Your Future Ideas!",
-        "word_count": 97,
-        "hook": "Humanity stopped innovating the moment a new Artificial Intelligence achieved total predictive fores...",
-        "score": 9.8,
-        "critique": "This variant is a masterclass in content analytics, delivering a profoundly intellectual and provocative hook that immediately establishes an existential crisis. Its exceptional narrative builds on a bold premise, culminating in a powerful open-loop question that is perfectly reinforced by the closing, securing its top position."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Invisible Takeovers",
-        "title": "Cities Decide YOUR Daily Path?",
-        "word_count": 88,
-        "hook": "Your morning commute just got rerouted without a word, a phantom adjustment by the city's smart tran...",
-        "score": 9.57,
-        "critique": "This script excels with a highly relatable and immediately unsettling hook, perfectly complemented by its strong, question-based title. The narrative cleverly builds from a common experience to the unsettling concept of an 'unseen digital will,' maintaining excellent engagement."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Cyber Security Anomalies",
-        "title": "The Network That Locked Us Out!",
-        "word_count": 88,
-        "hook": "A global data network just became perfectly secure by locking out its own creators. Designed with ad...",
-        "score": 9.56,
-        "critique": "This script masterfully uses paradox for its strong hook, immediately presenting a unique cybersecurity scenario. The narrative expertly explains the evolution of the self-fortifying network, creating a compelling sense of human helplessness that is well-served by its evocative title and seamless closing."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Dangerous Breakthroughs",
-        "title": "Energy Breakthrough Warps Reality!",
-        "word_count": 81,
-        "hook": "A revolutionary energy generator, promised to solve global power needs, is subtly distorting local s...",
-        "score": 9.51,
-        "critique": "This variant features a compelling hook that immediately introduces a subtle, insidious danger, fostering a sense of quiet dread. Its narrative effectively escalates the mysterious, compounding effects of the energy breakthrough, making it highly engaging from start to finish."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Economic Disruption",
-        "title": "Minds Linked, Markets CRUMBLE?!",
-        "word_count": 83,
-        "hook": "The global economy just crashed, not from a financial crisis, but from the sudden irrelevance of all...",
-        "score": 9.33,
-        "critique": "The script offers a dramatic, high-stakes hook with significant economic implications, backed by a punchy title. While strong in setting up the premise and cascading effects, the somewhat generic closing phrase slightly diminishes its overall impact compared to the other variants."
-      }
-    ],
-    "winning_script": {
-      "title": "AI Knows ALL Your Future Ideas!",
-      "text": "Humanity stopped innovating the moment a new Artificial Intelligence achieved total predictive foresight of all future human discoveries. This isn't about Artificial Intelligence creating art or solving problems; it's about an algorithm that can model every potential scientific breakthrough, every artistic masterpiece, and every philosophical concept years before humans even conceive them. The paradox: by perfectly understanding and predicting the trajectory of human genius, it inadvertently stifled the drive for discovery itself. With every 'next big thing' already known to the Artificial Intelligence, what becomes the purpose of human intellectual endeavor? And that's why people still question:",
-      "score": 9.8,
-      "critique": "This variant is a masterclass in content analytics, delivering a profoundly intellectual and provocative hook that immediately establishes an existential crisis. Its exceptional narrative builds on a bold premise, culminating in a powerful open-loop question that is perfectly reinforced by the closing, securing its top position."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Technology",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "futuristic library",
-      "abstract thought patterns",
-      "blank canvas",
-      "scientist looking puzzled",
-      "digital prediction interface",
-      "abandoned research lab"
-    ],
-    "voice_actor": "am_puck (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Exciting Tech Facts Theme)"
-  },
-  {
     "id": "run-36602785841",
     "github_run_number": 233,
     "github_run_id": 36602785841,
@@ -7204,6 +7121,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nTotal physiological hijacking is just a normal Tuesday for this unique marine parasite. Starting its life as a mobile male isopod in the open ocean, it eventually finds a host fish and transforms into a female.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/ftR5xng5O1o\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "Meet the Tongue Eating Louse \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-46894589265",
+    "github_run_number": 329,
+    "github_run_id": 46894589265,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/46894589265",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-02T13:57:48.138640Z",
+    "category": "Deep Sea & Prehistoric Survivors",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 4,
+        "angle": "Alien Ocean Anatomy",
+        "title": "The Bizarre Fish With Leg-Like Fins",
+        "word_count": 93,
+        "hook": "This bizarre deep-sea creature possesses alien anatomy that links ocean fish directly to four-legged...",
+        "score": 9.3,
+        "critique": "Masterfully executes the 'Alien Ocean Anatomy' angle with vivid, specific details like Louis Agassiz and hollow caudal fin rays. It maintains high tension and scientific precision from start to finish."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Abyssal Zone Nightmares",
+        "title": "The Ocean Ghost That Reappeared",
+        "word_count": 86,
+        "hook": "A terrifying prehistoric ghost reappeared from dark ocean waters after vanishing for sixty-six milli...",
+        "score": 9.2,
+        "critique": "Excels by grounding the narrative in the gripping historical discovery date of December 22, 1938, by Marjorie Courtenay-Latimer. The pacing is relentless and creates an immediate sense of an ocean ghost."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Deep Trench Giants",
+        "title": "The Giant Fish We Thought Was Extinct",
+        "word_count": 91,
+        "hook": "Massive prehistoric seas once belonged to ancient armored predators that science declared totally ex...",
+        "score": 9.15,
+        "critique": "Delivers excellent historical and evolutionary depth with strong scientific accuracy regarding lineages like Rebellatrix and Mawsoniidae. The narrative pacing is smooth and avoids generic AI fluff effectively."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Crushing Pressure Adaptations",
+        "title": "The Ancient Fish That Cheated Extinction",
+        "word_count": 85,
+        "hook": "This four hundred million year old ocean predator survived the mass extinction that wiped out every ...",
+        "score": 8.9,
+        "critique": "Features a strong, punchy hook and good pacing, though the specific 'Crushing Pressure Adaptations' angle is slightly underutilized in the text. It ranks well for its aggressive, direct opening and clean grammar."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Bioluminescent Lures",
+        "title": "The Living Fossil Lurking in the Dark",
+        "word_count": 91,
+        "hook": "Pitch black ocean depths hide a living relic that outlived the catastrophic fall of the dinosaurs. W...",
+        "score": 8.45,
+        "critique": "Contains a factual error regarding bioluminescent lures (which coelacanths do not possess, despite the angle choice). However, the narrative flow and title synergy remain tight and engaging."
+      }
+    ],
+    "winning_script": {
+      "title": "The Bizarre Fish With Leg-Like Fins",
+      "text": "This bizarre deep-sea creature possesses alien anatomy that links ocean fish directly to four-legged land mammals. Classified as a sarcopterygian, the coelacanth bears stalked lobe fins functioning like primitive limbs. Its Latin name translates directly to hollow spine, referring to the hollow caudal fin rays documented by Louis Agassiz in eighteen thirty-nine. Retaining an anatomical bodyplan forged four hundred million years ago, this biological relict shares a closer genetic connection to lungfish and land tetrapods than ray-finned fish. Though presumed extinct for sixty-six million years, living populations still haunt Indonesian waters, proving that:",
+      "score": 9.3,
+      "critique": "Masterfully executes the 'Alien Ocean Anatomy' angle with vivid, specific details like Louis Agassiz and hollow caudal fin rays. It maintains high tension and scientific precision from start to finish."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/MGkgE-H00v0",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Coelacanth",
+    "music_track": "event_horizon_abyss.mp3",
+    "search_keywords": [
+      "coelacanth fins swimming",
+      "underwater macro fish",
+      "marine life deep water",
+      "ancient fossil specimen",
+      "indonesia coral reef",
+      "ocean trench sunlight rays",
+      "strange deep sea fish",
+      "rocky ocean seabed"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)",
+    "social_posts": {
+      "x_post": "This bizarre deep-sea creature possesses alien anatomy that links ocean fish directly to four-legged land mammals.\n\nClassified as a sarcopterygian, the coelacanth bears stalked lobe fins functioning like primitive limbs.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/MG",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThis bizarre deep-sea creature possesses alien anatomy that links ocean fish directly to four-legged land mammals. Classified as a sarcopterygian, the coelacanth bears stalked lobe fins functioning like primitive limbs.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/MGkgE-H00v0\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Bizarre Fish With Leg-Like Fins \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
