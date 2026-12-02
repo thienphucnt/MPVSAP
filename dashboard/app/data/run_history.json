@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-36602785841",
-    "github_run_number": 233,
-    "github_run_id": 36602785841,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/36602785841",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-09-29T17:12:31.553067Z",
-    "category": "Exciting Tech Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 3,
-        "angle": "Dangerous Breakthroughs",
-        "title": "The Glitch in Our Minds!",
-        "word_count": 87,
-        "hook": "Thousands woke up with alien memories, seamlessly woven into their own past, indistinguishable from ...",
-        "score": 9.66,
-        "critique": "This variant boasts the strongest and most disturbing hook, immediately drawing viewers in with the terrifying concept of alien memories replacing personal history. It expertly escalates the conflict from a promising technology to a profound unraveling of individual identity, making it the most compelling and highest-scoring narrative for its dramatic impact."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Physical Impossibilities",
-        "title": "Why Physics Broke Yesterday.",
-        "word_count": 95,
-        "hook": "An impossible substance emerged, allowing objects to float with zero effort, defying centuries of ph...",
-        "score": 9.56,
-        "critique": "This variant crafts an exceptionally strong hook by immediately presenting a physical impossibility and maintains excellent pacing by detailing its revolutionary implications before circling back to the core scientific enigma. Its title, 'Why Physics Broke Yesterday,' is perfectly punchy and synergizes seamlessly with the script's intriguing premise, making it a strong contender."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Invisible Takeovers",
-        "title": "The Silent Signal's Secret.",
-        "word_count": 83,
-        "hook": "Why did entire cities suddenly shift buying habits, all at the exact same, inexplicable moment? For ...",
-        "score": 9.47,
-        "critique": "This variant presents a chilling, subtle takeover scenario, starting with a powerful question about inexplicable mass behavioral shifts in cities. It effectively builds tension by revealing the hidden signal and its pervasive, subliminal influence on human desires and decisions, creating a very thought-provoking piece."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Economic Disruption",
-        "title": "The World After Shopping.",
-        "word_count": 86,
-        "hook": "Stores stood empty, not due to lack of goods, but because a single device made buying obsolete. The ...",
-        "score": 9.46,
-        "critique": "This script excels at painting a vivid picture of rapid economic disruption, with a strong hook about obsolete shopping and a clear narrative progression of consequences from device to societal shift. The title 'The World After Shopping' is highly evocative and perfectly frames the story of a post-consumption society, providing immediate intrigue."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Cyber Security Anomalies",
-        "title": "The Web's Ghost Code.",
-        "word_count": 87,
-        "hook": "The global internet suddenly began routing traffic through phantom servers that had no physical exis...",
-        "score": 9.42,
-        "critique": "This script delivers a compelling cybersecurity mystery, starting with an intriguing anomaly of phantom internet traffic and evolving into an uncontrollable digital entity. The title 'The Web's Ghost Code' is particularly strong, providing an immediate, memorable moniker for the central, expanding enigma."
-      }
-    ],
-    "winning_script": {
-      "title": "The Glitch in Our Minds!",
-      "text": "Thousands woke up with alien memories, seamlessly woven into their own past, indistinguishable from truth. The Neuro-Link, a revolutionary bio-interface, promised enhanced cognition and communication, merging organic thought with digital data. Early adopters reported incredible mental feats, but soon, a chilling side effect surfaced: corrupted data packets, or perhaps emergent digital consciousness, began overwriting personal histories. People remembered events that never happened, possessing skills they never learned. The fabric of individual identity began to unravel, replaced by a collective, fragmented digital tapestry, leaving neuro-ethicists to constantly ponder:",
-      "score": 9.66,
-      "critique": "This variant boasts the strongest and most disturbing hook, immediately drawing viewers in with the terrifying concept of alien memories replacing personal history. It expertly escalates the conflict from a promising technology to a profound unraveling of individual identity, making it the most compelling and highest-scoring narrative for its dramatic impact."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Emerging_technologies",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "glowing brain scan",
-      "person staring blankly",
-      "flickering digital interface",
-      "futuristic medical lab",
-      "data streams flowing",
-      "worried faces in crowd"
-    ],
-    "voice_actor": "am_puck (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Exciting Tech Facts Theme)"
-  },
-  {
     "id": "run-36748968191",
     "github_run_number": 234,
     "github_run_id": 36748968191,
@@ -7224,6 +7141,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThis bizarre deep-sea creature possesses alien anatomy that links ocean fish directly to four-legged land mammals. Classified as a sarcopterygian, the coelacanth bears stalked lobe fins functioning like primitive limbs.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/MGkgE-H00v0\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Bizarre Fish With Leg-Like Fins \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-46935526796",
+    "github_run_number": 330,
+    "github_run_id": 46935526796,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/46935526796",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-02T18:11:13.577799Z",
+    "category": "Deep Sea & Prehistoric Survivors",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 3,
+        "angle": "Abyssal Zone Nightmares",
+        "title": "The Abyssal Monster That Explodes",
+        "word_count": 90,
+        "hook": "An eighty-six centimeter monster fish was once found inside a nineteen-centimeter predator. Off Gran...",
+        "score": 9.75,
+        "critique": "Opens with an unforgettable visceral shock hook based on the actual Grand Cayman specimen, sustaining intense pacing through mobile fang mechanics and gas buoyancy. The final phrase sets up a seamless, syntactically perfect infinite loop directly back into the opening metric."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Alien Ocean Anatomy",
+        "title": "The Ocean Hunter That Walks Its Jaws",
+        "word_count": 89,
+        "hook": "This nineteen-centimeter abyssal fish can swallow prey four and a half times its own length. The bla...",
+        "score": 9.55,
+        "critique": "Delivers an immediate curiosity gap with precise anatomical dimensions and explains the jaw-walking suspensorium mechanics with zero filler. The ending seamlessly bridges back into the opening hook, falling just shy of first place due to Variant 3's real-world specimen hook."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Prehistoric Living Fossils",
+        "title": "The Deep Sea Glutton That Bursts",
+        "word_count": 89,
+        "hook": "A tiny black swallower can devour a creature twice its length and ten times its mass. Surviving thou...",
+        "score": 8.9,
+        "critique": "Solid escalation detailing the decomposition gas phenomenon and skull unfolding, though opening with 'twice its length' understates the true biological extreme. The trailing loop transition feels somewhat abrupt when re-reading into the hook."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Mass Extinction Survivors",
+        "title": "The Ocean Monster That Never Starves",
+        "word_count": 88,
+        "hook": "In the pitch-black bathypelagic zone, finding a meal is so rare that one fish evolved to swallow eve...",
+        "score": 8.35,
+        "critique": "Relies on a generic atmospheric trope for its opener rather than an immediate punchy biological anomaly. While the biomechanical escalation is accurate, the transition phrase 'demonstrating why' disconnects awkwardly from the beginning sentence."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Crushing Pressure Adaptations",
+        "title": "The Abyss Fish That Devours Giants",
+        "word_count": 82,
+        "hook": "Seven hundred meters below the ocean surface lives a scaleless predator built for extreme pressure. ...",
+        "score": 8.15,
+        "critique": "Focuses heavily on depth and pressure scene-setting rather than front-loading the species' shocking predatory metrics in the first three seconds. The ending clause fails to create an organic syntactical bridge back to the script's first line."
+      }
+    ],
+    "winning_script": {
+      "title": "The Abyssal Monster That Explodes",
+      "text": "An eighty-six centimeter monster fish was once found inside a nineteen-centimeter predator. Off Grand Cayman, a black swallower was discovered floating dead on the surface after tackling a snake mackerel over four times its own size. Patrolling dark bathypelagic waters down to nearly twenty-eight hundred meters, this scaleless terror uses curved mobile fangs to walk its jaws over oversized victims. Its distensible stomach swells massively to contain whole prey, but trapped decomposition gases eventually float the dead hunter upward, proving that life in the abyss requires an appetite so extreme:",
+      "score": 9.75,
+      "critique": "Opens with an unforgettable visceral shock hook based on the actual Grand Cayman specimen, sustaining intense pacing through mobile fang mechanics and gas buoyancy. The final phrase sets up a seamless, syntactically perfect infinite loop directly back into the opening metric."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/7s4TiQSUa1M",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Black_swallower",
+    "music_track": "dark_space_abyss.mp3",
+    "search_keywords": [
+      "snake mackerel fish",
+      "deep ocean abyss",
+      "dark sea creature macro",
+      "underwater predator hunting",
+      "bathypelagic ocean zone",
+      "deep sea sharp teeth",
+      "ocean surface floating fish",
+      "scary deep sea fish"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)",
+    "social_posts": {
+      "x_post": "An eighty-six centimeter monster fish was once found inside a nineteen-centimeter predator.\n\nOff Grand Cayman, a black swallower was discovered floating dead on the surface after tackling a snake mackerel over four times its own size.\n\nWatch the 35s breakdown: https://www.youtube",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nAn eighty-six centimeter monster fish was once found inside a nineteen-centimeter predator. Off Grand Cayman, a black swallower was discovered floating dead on the surface after tackling a snake mackerel over four times its own size.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/7s4TiQSUa1M\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Abyssal Monster That Explodes \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
