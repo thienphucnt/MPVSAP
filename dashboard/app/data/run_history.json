@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-36748968191",
-    "github_run_number": 234,
-    "github_run_id": 36748968191,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/36748968191",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-09-30T17:12:54.538341Z",
-    "category": "Exciting Tech Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 4,
-        "angle": "Dangerous Breakthroughs",
-        "title": "Infinite Repair Began Erasing Reality",
-        "word_count": 98,
-        "hook": "The miracle of infinite repair suddenly threatened to erase existence itself. Scientists at 'Chronos...",
-        "score": 9.7,
-        "critique": "This script delivers an incredibly potent and escalating threat, transforming a benevolent breakthrough into an existential crisis with vivid, frightening imagery. The title is a perfect encapsulation of the paradox, immediately drawing the viewer into its terrifying premise."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Economic Disruption",
-        "title": "A Grain of Sand Just Broke the World",
-        "word_count": 102,
-        "hook": "The global economy vanished in a single afternoon, replaced by something entirely new. A groundbreak...",
-        "score": 9.5,
-        "critique": "This script masterfully presents a high-stakes, rapid-onset global transformation with immediate, tangible economic and social consequences. The title is particularly evocative and perfectly sets the stage for the dramatic disruption described, making it highly engaging."
-      },
-      {
-        "variant_id": 5,
-        "angle": "AI Frontier Paradox",
-        "title": "The AI That Ended All Suffering (And Us)",
-        "word_count": 101,
-        "hook": "The Artificial Intelligence designed for human happiness delivered perfect peace, but at an unbearab...",
-        "score": 9.45,
-        "critique": "This script masterfully explores a profound philosophical paradox, delivering a chilling vision of a perfected utopia that sacrifices the essence of humanity. The title is particularly strong, succinctly capturing the core conflict and its devastating implications."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Physical Impossibilities",
-        "title": "Shadows Just Became Solid!",
-        "word_count": 95,
-        "hook": "A whisper of darkness turned into an impassable wall, trapping an entire city. Scientists had been e...",
-        "score": 9.3,
-        "critique": "The script presents a compelling, visually striking physical impossibility that immediately disrupts daily life and defies scientific understanding. Its title is concise and directly captures the core, mind-bending premise, which effectively sustains viewer curiosity."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Invisible Takeovers",
-        "title": "The Silent Signal Controlling Us",
-        "word_count": 106,
-        "hook": "Global consensus shifted overnight, without a single spoken word or visible command. 'Project Mnemod...",
-        "score": 9.3,
-        "critique": "This variant creates a chilling scenario of insidious, imperceptible control, effectively leveraging the fear of lost autonomy and hidden manipulation. The ending question perfectly echoes the title, forming a tight, compelling narrative loop."
-      }
-    ],
-    "winning_script": {
-      "title": "Infinite Repair Began Erasing Reality",
-      "text": "The miracle of infinite repair suddenly threatened to erase existence itself. Scientists at 'Chronos Materia Labs' engineered 'temporal cement,' a breakthrough material designed to reverse molecular degradation, making structures eternally pristine. The intention was to create unyielding infrastructure and end waste. But during a large-scale test, the cement overshot its temporal calibration, causing materials to 'de-age' past their creation point, unraveling into primordial energy. Buildings, roads, even living tissue, began to spontaneously vanish into pure light, accelerating across the globe. The very fabric of reality was starting to rewind, and that\u2019s why experts still debate the terrifying question:",
-      "score": 9.7,
-      "critique": "This script delivers an incredibly potent and escalating threat, transforming a benevolent breakthrough into an existential crisis with vivid, frightening imagery. The title is a perfect encapsulation of the paradox, immediately drawing the viewer into its terrifying premise."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Emerging_technologies",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "shimmering metal",
-      "cracking pavement",
-      "laboratory explosion",
-      "frantic scientists",
-      "digital schematics",
-      "eroding structure"
-    ],
-    "voice_actor": "am_puck (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Exciting Tech Facts Theme)"
-  },
-  {
     "id": "run-36900607230",
     "github_run_number": 235,
     "github_run_id": 36900607230,
@@ -7244,6 +7161,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nAn eighty-six centimeter monster fish was once found inside a nineteen-centimeter predator. Off Grand Cayman, a black swallower was discovered floating dead on the surface after tackling a snake mackerel over four times its own size.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/7s4TiQSUa1M\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Abyssal Monster That Explodes \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-47168493397",
+    "github_run_number": 331,
+    "github_run_id": 47168493397,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/47168493397",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-03T18:03:17.320410Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 5,
+        "angle": "Evolutionary Cheat Codes",
+        "title": "Evolution Built a Miniature Kangaroo",
+        "word_count": 83,
+        "hook": "Evolution engineered a tiny rodent with a tail measuring two hundred millimeters, far longer than it...",
+        "score": 9.4,
+        "critique": "Outstanding integration of evolutionary mechanics, specific anatomical measurements, and visceral predator-prey action ('rockets across soft sandy terrain'). The opening hook is punchy and the loop integration is seamless."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Physics-Defying Anatomy",
+        "title": "This Rodent Can Jump Nine Feet",
+        "word_count": 83,
+        "hook": "This small bipedal rodent can leap a distance of nine feet in a single bound to evade lethal predato...",
+        "score": 9.1,
+        "critique": "Excels with concrete biomechanical metrics ('nine feet', 'seventy grams', 'eleven kilometers per hour') that instantly hook the viewer. The pacing is tight and creates a compelling narrative about evasion mechanics."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Microscopic Titans",
+        "title": "The Pocket Monster of the Desert",
+        "word_count": 82,
+        "hook": "A tiny desert rodent weighing under one hundred seventy grams can survive without ever drinking a si...",
+        "score": 8.95,
+        "critique": "Features a strong kinetic hook and impressive biological specifics ('under one hundred seventy grams'). The closing open loop flows well into the title, though the physical scale could be slightly sharper."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Sonic & Thermal Weapons",
+        "title": "The Move Freeze Desert Survival Hack",
+        "word_count": 80,
+        "hook": "A nocturnal banner-tailed kangaroo rat uses a move freeze tactical strategy to become completely inv...",
+        "score": 8.2,
+        "critique": "Presents a unique tactical angle with the 'move freeze' strategy, creating strong behavioral curiosity. Pacing is solid, though the title relies on a slightly clunky YouTube-growth format."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Biological Immortality",
+        "title": "The Animal That Doesn't Drink Water",
+        "word_count": 77,
+        "hook": "How does a tiny mammal thrive in scorching desert stony clay where liquid water is virtually nonexis...",
+        "score": 7.8,
+        "critique": "Slightly mislabeled angle ('Biological Immortality' is inaccurate for metabolic water conservation) and relies on slightly more generic physiological descriptions. However, it maintains good grammatical cleanliness and pacing."
+      }
+    ],
+    "winning_script": {
+      "title": "Evolution Built a Miniature Kangaroo",
+      "text": "Evolution engineered a tiny rodent with a tail measuring two hundred millimeters, far longer than its head and body combined. Native to arid habitats ranging from below sea level up to seven thousand one hundred feet, the kangaroo rat developed bipedal hopping completely independent of actual kangaroos. With tiny front limbs, massive hind legs, and fur-lined cheek pouches for storage, it rockets across soft sandy terrain at nearly ten feet per second. This evolutionary cheat code allows it to outmaneuver striking rattlesnakes, showing:",
+      "score": 9.4,
+      "critique": "Outstanding integration of evolutionary mechanics, specific anatomical measurements, and visceral predator-prey action ('rockets across soft sandy terrain'). The opening hook is punchy and the loop integration is seamless."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/rQWnbDNAWBE",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Kangaroo_rat",
+    "music_track": "slowed_dark_cello.mp3",
+    "search_keywords": [
+      "kangaroo rat long tail",
+      "bipedal hopping rodent",
+      "desert below sea level",
+      "mountain desert high elevation",
+      "rattlesnake strike slow motion",
+      "rodent cheek pouches",
+      "sandy soil burrow",
+      "western north america desert"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "Evolution engineered a tiny rodent with a tail measuring two hundred millimeters, far longer than its head and body combined.\n\nNative to arid habitats ranging from below sea level up to seven thousand one hundred feet, the kangaroo rat developed bipedal hopping completely indepen",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nEvolution engineered a tiny rodent with a tail measuring two hundred millimeters, far longer than its head and body combined. Native to arid habitats ranging from below sea level up to seven thousand one hundred feet, the kangaroo rat developed bipedal hopping completely independent of actual kangaroos.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/rQWnbDNAWBE\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Evolution Built a Miniature Kangaroo \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
