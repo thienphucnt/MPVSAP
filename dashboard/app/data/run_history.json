@@ -1,30 +1,5 @@
 [
   {
-    "id": "run-36900607230",
-    "github_run_number": 235,
-    "github_run_id": 36900607230,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/36900607230",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-01T17:36:19Z",
-    "category": "Space & Cosmic Mysteries",
-    "status": "CANCELLED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 0.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [],
-    "winning_script": null,
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Workflow run ended as CANCELLED.",
-    "source_url": null,
-    "music_track": null,
-    "search_keywords": [],
-    "voice_actor": "am_michael (Kokoro-82M)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine"
-  },
-  {
     "id": "run-37037200654",
     "github_run_number": 236,
     "github_run_id": 37037200654,
@@ -7264,6 +7239,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nEvolution engineered a tiny rodent with a tail measuring two hundred millimeters, far longer than its head and body combined. Native to arid habitats ranging from below sea level up to seven thousand one hundred feet, the kangaroo rat developed bipedal hopping completely independent of actual kangaroos.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/rQWnbDNAWBE\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "Evolution Built a Miniature Kangaroo \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-47213034314",
+    "github_run_number": 332,
+    "github_run_id": 47213034314,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/47213034314",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-03T22:11:11.889403Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 3,
+        "angle": "Evolutionary Cheat Codes",
+        "title": "Nature's Greatest Evolutionary Cheat",
+        "word_count": 83,
+        "hook": "Nature unlocked the ultimate defense mechanism twice through pure convergent evolution. Despite look...",
+        "score": 9.75,
+        "critique": "Masterful hook on convergent evolution paired with a flawless, perfectly seamless loop transition ('proving to modern evolutionary biologists that: Nature unlocked...'). Maintains ideal pacing, high dynamic retention, and concise factual depth throughout."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Cellular Regeneration",
+        "title": "From Soft Plates to Razor Armor",
+        "word_count": 88,
+        "hook": "A newborn pangolin enters the world completely vulnerable, covered in soft, delicate skin plates. Bu...",
+        "score": 9.2,
+        "critique": "Strong developmental narrative detailing the transition from soft infant plates to hardened tetrapod keratin armor. The closing loop is passable but lacks the effortless syntax connection achieved by Variant 3."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Biological Immortality",
+        "title": "The Mammal Clad in Solid Armor",
+        "word_count": 86,
+        "hook": "What mammal transforms its own outer skin into a living suit of solid body armor? Pangolins, also ca...",
+        "score": 8.95,
+        "critique": "Solid mechanical description of the pangolin's protective keratin scaling and defensive sphere. However, the ending clause leaves a grammatical mismatch when attempting to loop back into the opening question."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Sonic & Thermal Weapons",
+        "title": "The Secret Weapon of Scaly Anteaters",
+        "word_count": 84,
+        "hook": "How does a toothless mammal obliterate entire insect colonies in total darkness? Pangolins are noctu...",
+        "score": 8.65,
+        "critique": "Offers an engaging biomechanical focus on subterranean feeding and nocturnal hunting efficiency. The loop transition feels disjointed as 'where:' fails to connect cleanly into the opening question."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Physics-Defying Anatomy",
+        "title": "The Mammal That Turns Into a Ball",
+        "word_count": 84,
+        "hook": "The word pangolin comes from the Malay term pengguling, meaning one who rolls up. When threatened by...",
+        "score": 8.15,
+        "critique": "Begins with a slower etymological opening rather than an immediate visceral biological hook. While the geometric defense escalation is clear, both retention potential and loop syntax lag behind the top contenders."
+      }
+    ],
+    "winning_script": {
+      "title": "Nature's Greatest Evolutionary Cheat",
+      "text": "Nature unlocked the ultimate defense mechanism twice through pure convergent evolution. Despite looking like armadillos, pangolins from the biological order Pholidota are not closely related to them at all. Instead, these scaly anteaters independently evolved massive protective keratin plates that cover their entire skin. Made of the same material as human fingernails, these overlapping scales act as sharp armor plates. This remarkable evolutionary shortcut allows eight distinct species across Asia and sub-Saharan Africa to survive ferocious attacks, proving to modern evolutionary biologists that:",
+      "score": 9.75,
+      "critique": "Masterful hook on convergent evolution paired with a flawless, perfectly seamless loop transition ('proving to modern evolutionary biologists that: Nature unlocked...'). Maintains ideal pacing, high dynamic retention, and concise factual depth throughout."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/zooub2XF7Lk",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Pangolin",
+    "music_track": "cosmic_dark_techno.mp3",
+    "search_keywords": [
+      "pangolin walking macro",
+      "armored mammal skin detail",
+      "keratin scale structure",
+      "asian pangolin forest floor",
+      "african pangolin wilderness",
+      "pangolin crawling ground",
+      "overlapping scales close up",
+      "wild animal biological defense"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "Nature unlocked the ultimate defense mechanism twice through pure convergent evolution.\n\nDespite looking like armadillos, pangolins from the biological order Pholidota are not closely related to them at all.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/zooub2XF7Lk\n\n#w",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nNature unlocked the ultimate defense mechanism twice through pure convergent evolution. Despite looking like armadillos, pangolins from the biological order Pholidota are not closely related to them at all.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/zooub2XF7Lk\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Nature's Greatest Evolutionary Cheat \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
