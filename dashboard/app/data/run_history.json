@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-37132802769",
-    "github_run_number": 237,
-    "github_run_id": 37132802769,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/37132802769",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-03T15:22:54.597900Z",
-    "category": "Scary Space Mysteries",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Existential Scale",
-        "title": "We Left So Much UNSEEN",
-        "word_count": 102,
-        "hook": "Humanity barely touched the Moon's vast expanse, then turned away. Despite Kennedy's initial ambitio...",
-        "score": 9.52,
-        "critique": "This variant excels with an incredibly strong, emotionally resonant hook and a perfectly synergistic title, 'We Left So Much UNSEEN,' that immediately captures attention. Its narrative effectively escalates the sense of profound lost opportunity, making it the most compelling and highest-ranked script."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Deep Void Anomaly",
-        "title": "Probes See What We CAN'T",
-        "word_count": 100,
-        "hook": "The farthest reaches of space are observed not by human eyes, but by autonomous, telerobotic probes,...",
-        "score": 9.32,
-        "critique": "Variant 3 features a very strong, curiosity-driven title and a compelling narrative that builds from general observation to a specific, unsettling anomaly. Its slightly longer opening sentence gives a brief moment more setup than the top contender, positioning it as a very close second-place finisher."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Astronomical Mystery",
-        "title": "Rocket Fuel's Silent Warning",
-        "word_count": 102,
-        "hook": "An invisible tremor, a silent hum, accompanied the birth of the rocket age. In nineteen twenty-six, ...",
-        "score": 9.3,
-        "critique": "This script offers a highly creative and mysterious angle, with a punchy title that effectively hints at a hidden danger. While strong, its initial hook is slightly less impactful than Variant 1's immediate existential question, placing it third in overall effectiveness."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Hidden Physics",
-        "title": "Gemini's Forgotten Secret",
-        "word_count": 96,
-        "hook": "The Gemini program, a precursor to Apollo, quietly developed crucial space travel techniques, laying...",
-        "score": 9.22,
-        "critique": "Leveraging historical context, this variant creates a fascinating 'what if' scenario around a hidden scientific discovery with an excellent title. Its initial hook is slightly more descriptive than immediately mysterious compared to the top variants, placing it in a solid fourth position."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Quantum Paradox",
-        "title": "Orbit's Entangled Echo",
-        "word_count": 96,
-        "hook": "In nineteen seventy-five, the Apollo-Soyuz Test Project marked a historic handshake in Earth orbit, ...",
-        "score": 9.02,
-        "critique": "This variant presents an intriguing quantum paradox concept, well-developed within the script. However, its hook relies on a historical event before introducing the core mystery, making it the least immediate and somewhat abstract for a quick attention grab, thus ranking fifth."
-      }
-    ],
-    "winning_script": {
-      "title": "We Left So Much UNSEEN",
-      "text": "Humanity barely touched the Moon's vast expanse, then turned away. Despite Kennedy's initial ambitious vision, the Apollo program\u2019s profound lunar and astrophysical exploration was abruptly curtailed. After a mere twelve footsteps, nine planned follow-on missions, meant to unveil deep cosmic secrets, were slashed. Budgetary constraints forced the cancellation of three missions, leaving critical geological surveys incomplete and potential breakthroughs undiscovered. What unknown features, what alien dust, what fundamental questions about our universe were left behind? We were on the precipice of understanding, only to retreat, abandoning a frontier rich with existential implications. The Moon still holds those secrets, making us continually wonder:",
-      "score": 9.52,
-      "critique": "This variant excels with an incredibly strong, emotionally resonant hook and a perfectly synergistic title, 'We Left So Much UNSEEN,' that immediately captures attention. Its narrative effectively escalates the sense of profound lost opportunity, making it the most compelling and highest-ranked script."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Spaceflight",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "desolate moonscape",
-      "ancient crater",
-      "starlit void",
-      "dusty archives",
-      "foggy coastline",
-      "observatory telescope"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Scary Space Mysteries Theme)"
-  },
-  {
     "id": "run-37215351987",
     "github_run_number": 238,
     "github_run_id": 37215351987,
@@ -7362,6 +7279,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nA songbird with the hooked beak of an apex raptor impales its victims alive on razor-sharp thorns. Shrikes, spanning thirty-four species across open savannahs and steppes, take biological brutality to horrific extremes.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/Q_PU7LoGXx4\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Songbird That Impales Victims Alive \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-47443803294",
+    "github_run_number": 334,
+    "github_run_id": 47443803294,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/47443803294",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-04T23:09:54.361456Z",
+    "category": "Apex Predators & Deadly Matchups",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Pack Strategy Mastery",
+        "title": "Why This Phantom Hunts Completely Alone",
+        "word_count": 82,
+        "hook": "Solitary snow leopards single-handedly dismantle massive herds of mountain ungulates across vertical...",
+        "score": 9.58,
+        "critique": "Variant 1 delivers an exceptionally gripping hook and maintains razor-sharp pacing across an optimal 83-word biomechanical escalation. The contrasting lone-hunter narrative integrates physical traits naturally, culminating in an impeccably seamless loop back to the opening statement."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Evolutionary Overkill",
+        "title": "Four Million Years to Forge This Beast",
+        "word_count": 80,
+        "hook": "Evolution spent over four million years turning this high-altitude feline into an indestructible mou...",
+        "score": 9.12,
+        "critique": "Boasting formidable scientific precision regarding the 4.62\u20131.82 million-year divergence from the tiger lineage, this script drives an authoritative evolutionary narrative. It only narrowly loses to Variant 1 due to slightly clunky phrasing ('active-hunts') and sitting just under 80 words."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Stealth Ambush Tactics",
+        "title": "The Ghost Cat You Will Never See Coming",
+        "word_count": 80,
+        "hook": "Prey animals walking along jagged mountain ridges never see the ghostly shadow descending upon them....",
+        "score": 8.65,
+        "critique": "The stealth camouflage premise is well-articulated and visually evocative, but the prey-perspective hook feels somewhat standard compared to top-tier entries. At 79 words, it sits slightly below the optimal pacing threshold though the cyclical ending loops cleanly."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Unstoppable Bite Force",
+        "title": "The Crushing Bite of the Mountain Phantom",
+        "word_count": 74,
+        "hook": "Long canine teeth give the snow leopard lethal killing power across vertical alpine chasms. Both mal...",
+        "score": 8.35,
+        "critique": "The biomechanical breakdown of canine puncture mechanics and trachea strangulation is scientifically vivid and anatomically precise. However, at only 74 words it falls notably short of the target length, and repetitive phrasing around livestock dampens retention."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Venom Immunity",
+        "title": "Cold Defeats Poison at Extreme Heights",
+        "word_count": 81,
+        "hook": "Lethal venom is completely useless against an apex predator that dominates freezing altitudes where ...",
+        "score": 7.2,
+        "critique": "While the script meets the minimum word threshold and features sound morphological facts, the venom immunity angle feels severely contrived for an alpine mammalian predator. Comparing freezing-altitude felid mechanics to nonexistent biochemical toxins creates a disjointed curiosity gap."
+      }
+    ],
+    "winning_script": {
+      "title": "Why This Phantom Hunts Completely Alone",
+      "text": "Solitary snow leopards single-handedly dismantle massive herds of mountain ungulates across vertical Himalayan cliffs. While other carnivores require coordinated pack maneuvers to bring down heavy ungulates and livestock, this lone apex felid hunts entirely alone at dawn and twilight. Patrolling barren ridges between three thousand and four thousand five hundred meters, it uses broad snowshoe paws and long canine teeth to ambush and overpower targets twice its weight. This solitary ghost proves that coordinated pack tactics cannot rival a solitary phantom when:",
+      "score": 9.58,
+      "critique": "Variant 1 delivers an exceptionally gripping hook and maintains razor-sharp pacing across an optimal 83-word biomechanical escalation. The contrasting lone-hunter narrative integrates physical traits naturally, culminating in an impeccably seamless loop back to the opening statement."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/TGk4Q7MnaR8",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Snow_leopard",
+    "music_track": "cinematic_nightcore.mp3",
+    "search_keywords": [
+      "snow leopard prowling snow",
+      "himalayan mountain ridge",
+      "wild ungulates mountain",
+      "snow leopard teeth close up",
+      "rocky mountain cliff twilight",
+      "snow leopard stalking prey",
+      "tibetan plateau landscape",
+      "solitary predator mountains"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)",
+    "social_posts": {
+      "x_post": "Solitary snow leopards single-handedly dismantle massive herds of mountain ungulates across vertical Himalayan cliffs.\n\nWhile other carnivores require coordinated pack maneuvers to bring down heavy ungulates and livestock, this lone apex felid hunts entirely alone at dawn and twi",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nSolitary snow leopards single-handedly dismantle massive herds of mountain ungulates across vertical Himalayan cliffs. While other carnivores require coordinated pack maneuvers to bring down heavy ungulates and livestock, this lone apex felid hunts entirely alone at dawn and twilight.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/TGk4Q7MnaR8\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Why This Phantom Hunts Completely Alone \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
