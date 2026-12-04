@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-37037200654",
-    "github_run_number": 236,
-    "github_run_id": 37037200654,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/37037200654",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-02T17:00:56.829886Z",
-    "category": "Scary Space Mysteries",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 2,
-        "angle": "Deep Void Anomaly",
-        "title": "Where Causality Breaks Down",
-        "word_count": 116,
-        "hook": "Imagine a cosmic wound where time flows backward, where cause precedes effect, defying every law of ...",
-        "score": 9.8,
-        "critique": "This script delivers a truly chilling and mind-bending concept with exceptional clarity and escalating tension, immediately grabbing attention with the terrifying idea of causality breaking down. Its strong imagery and profound implications make it the most compelling and engaging narrative, earning it the top spot."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Existential Scale",
-        "title": "Our Universe: A Single Atom?",
-        "word_count": 117,
-        "hook": "Our entire universe is just a single atom, part of a cell, in an unimaginably vast cosmic organism. ...",
-        "score": 9.7,
-        "critique": "This variant delivers a profoundly humbling and expansive idea with exceptional clarity, immediately captivating with its 'universe as an atom' hook and powerful analogies. It effectively conveys immense scale and existential wonder, making it highly thought-provoking and a close second contender."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Hidden Physics",
-        "title": "Universe's Secret Slowdown",
-        "word_count": 122,
-        "hook": "Our universe is secretly pushing back, silently resisting every movement, every expansion. Scientist...",
-        "score": 9.45,
-        "critique": "This variant excels with its immediate contradiction of established physics and the vivid 'cosmic viscosity' analogy, creating a compelling 'what if' scenario. It effectively builds curiosity by presenting a plausible yet revolutionary challenge to general relativity, driving strong narrative retention."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Quantum Paradox",
-        "title": "Our Universe: A Ghostly Blur?",
-        "word_count": 119,
-        "hook": "Our entire cosmos might be a ghostly blur of possibilities, only solidifying into reality when we lo...",
-        "score": 9.3,
-        "critique": "This variant brilliantly applies quantum mechanics on a cosmic scale, offering an existentially intriguing premise that challenges our perception of reality. The hook is strong, and the explanation of 'cosmic decoherence' with the CMB example is compelling, though slightly less visceral than Variant 2."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Rogue Worlds",
-        "title": "Worlds That Reject Stars",
-        "word_count": 115,
-        "hook": "Giant ice worlds drift through the cosmic darkness, not lost, but actively escaping every gravitatio...",
-        "score": 8.9,
-        "critique": "While the concept of 'gravitational renegades' with 'flickering mass' is imaginative and visually engaging, it feels slightly less profound or universally impactful compared to the other high-concept entries. The narrative is solid and the title is strong, but the initial hook doesn't land with the same seismic force."
-      }
-    ],
-    "winning_script": {
-      "title": "Where Causality Breaks Down",
-      "text": "Imagine a cosmic wound where time flows backward, where cause precedes effect, defying every law of reality. Deep within a seemingly empty patch of intergalactic space, probes have detected a \"causal inversion zone.\" Within this terrifying anomaly, signals arrive before they're sent, and energy fluctuations appear before their source events. This isn't merely an absence of matter; it's an active unraveling of fundamental causality. Objects entering this void simply cease to exist, their histories wiped clean, not by destruction, but by never having been. Any attempt to observe it directly results in equipment failure before activation. This zone expands infinitesimally slow, a silent devourer of temporal order, leaving every observation team baffled by the impossible question:",
-      "score": 9.8,
-      "critique": "This script delivers a truly chilling and mind-bending concept with exceptional clarity and escalating tension, immediately grabbing attention with the terrifying idea of causality breaking down. Its strong imagery and profound implications make it the most compelling and engaging narrative, earning it the top spot."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Astronomy",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "dark cosmic void",
-      "distorted light",
-      "deep space anomaly",
-      "swirling spacetime",
-      "abandoned spacecraft",
-      "starfield"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Scary Space Mysteries Theme)"
-  },
-  {
     "id": "run-37132802769",
     "github_run_number": 237,
     "github_run_id": 37132802769,
@@ -7342,6 +7259,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nNature unlocked the ultimate defense mechanism twice through pure convergent evolution. Despite looking like armadillos, pangolins from the biological order Pholidota are not closely related to them at all.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/zooub2XF7Lk\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "Nature's Greatest Evolutionary Cheat \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-47325602066",
+    "github_run_number": 333,
+    "github_run_id": 47325602066,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/47325602066",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-04T11:35:12.953070Z",
+    "category": "Apex Predators & Deadly Matchups",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Evolutionary Overkill",
+        "title": "The Songbird That Impales Victims Alive",
+        "word_count": 93,
+        "hook": "A songbird with the hooked beak of an apex raptor impales its victims alive on razor-sharp thorns. S...",
+        "score": 9.65,
+        "critique": "Delivers an exceptionally visceral biological hook that creates immediate shock value without resorting to sensationalist fluff. The pacing escalates tension steadily across its 94 words, terminating in a syntactically flawless seamless loop back to the opening line."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Lethal Hunting Mechanics",
+        "title": "Nature's Deadliest Meat Hooks",
+        "word_count": 93,
+        "hook": "This butcherbird transforms natural plant spines and metal barbed wire into deadly meat hooks. Shrik...",
+        "score": 8.85,
+        "critique": "Features strong biomechanical breakdown of how the lack of talons necessitates external impalement anchors for dismemberment. However, the title feels somewhat generic and the seamless loop connection into the opening demonstrative pronoun lacks the smooth flow of the top contender."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Unstoppable Bite Force",
+        "title": "The Raptor Beak of the Butcherbird",
+        "word_count": 96,
+        "hook": "A songbird sporting a raptor beak snaps the spines of vertebrates before impaling their corpses. Kno...",
+        "score": 8.6,
+        "critique": "Offers great anatomical detail regarding predatory bite mechanics and cervical spine snapping. The pacing slows down slightly during the Latin etymology explanation, and the loop handoff feels grammatically stiff."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Pack Strategy Mastery",
+        "title": "Butcherbirds Rule With Thorny Pantries",
+        "word_count": 92,
+        "hook": "Thirty-four species of butcherbirds dominate territorial hunting grounds by turning thorn bushes int...",
+        "score": 8.2,
+        "critique": "The script provides solid territorial context, but opening with species count metrics creates a drier, textbook-style hook that softens early retention. While the loop is functional, the middle narrative focuses more on general survival strategy than sharp mechanical brutality."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Stealth Ambush Tactics",
+        "title": "Savannah Shriekers Skewer Their Prey",
+        "word_count": 92,
+        "hook": "Shrieking songbirds stalk savannah grasslands to impale living prey on spiked fences. Derived from a...",
+        "score": 7.95,
+        "critique": "Heavy reliance on alliteration in the title and opening line creates a slightly cartoonish tone rather than genuine predatory dread. Detouring into Old English linguistics directly sabotages the early retention curve, undermining an otherwise decent loop setup."
+      }
+    ],
+    "winning_script": {
+      "title": "The Songbird That Impales Victims Alive",
+      "text": "A songbird with the hooked beak of an apex raptor impales its victims alive on razor-sharp thorns. Shrikes, spanning thirty-four species across open savannahs and steppes, take biological brutality to horrific extremes. Lacking the crushing talons of hawks, this medium-sized passerine grips insects and small vertebrates with a sharply hooked bill. The male bird then drags its prey toward sharp thorn trees or barbed-wire fences, deliberately driving the flesh onto jagged points. These grisly outdoor larders preserve uneaten flesh and entice prospective females, turning ordinary brush into an open-air slaughterhouse that demonstrates how:",
+      "score": 9.65,
+      "critique": "Delivers an exceptionally visceral biological hook that creates immediate shock value without resorting to sensationalist fluff. The pacing escalates tension steadily across its 94 words, terminating in a syntactically flawless seamless loop back to the opening line."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/Q_PU7LoGXx4",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Shrike",
+    "music_track": "epic_dark_trap.mp3",
+    "search_keywords": [
+      "shrike bird perched thorn",
+      "barbed wire fence field",
+      "grasshopper on thorn bush",
+      "carnivorous songbird close up",
+      "sharp plant thorns macro",
+      "savannah landscape dry grass",
+      "bird hooked beak profile",
+      "loggerhead shrike hunting"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)",
+    "social_posts": {
+      "x_post": "A songbird with the hooked beak of an apex raptor impales its victims alive on razor-sharp thorns.\n\nShrikes, spanning thirty-four species across open savannahs and steppes, take biological brutality to horrific extremes.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/Q_",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nA songbird with the hooked beak of an apex raptor impales its victims alive on razor-sharp thorns. Shrikes, spanning thirty-four species across open savannahs and steppes, take biological brutality to horrific extremes.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/Q_PU7LoGXx4\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Songbird That Impales Victims Alive \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
