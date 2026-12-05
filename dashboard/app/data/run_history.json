@@ -6248,7 +6248,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/y8bfdBnBjqI",
     "youtube_stats": {
-      "views": 1306,
+      "views": 1307,
       "likes": 24,
       "comments": 0,
       "outlier_multiplier": 1.31
@@ -6552,7 +6552,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Kk48W1niRpA",
     "youtube_stats": {
-      "views": 533,
+      "views": 534,
       "likes": 6,
       "comments": 0,
       "outlier_multiplier": 0.53
@@ -6655,7 +6655,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/ftR5xng5O1o",
     "youtube_stats": {
-      "views": 501,
+      "views": 503,
       "likes": 8,
       "comments": 0,
       "outlier_multiplier": 0.5
@@ -6758,10 +6758,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/MGkgE-H00v0",
     "youtube_stats": {
-      "views": 1231,
+      "views": 1248,
       "likes": 19,
       "comments": 0,
-      "outlier_multiplier": 1.23
+      "outlier_multiplier": 1.25
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Coelacanth",
@@ -6964,10 +6964,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/rQWnbDNAWBE",
     "youtube_stats": {
-      "views": 111,
-      "likes": 3,
+      "views": 125,
+      "likes": 4,
       "comments": 0,
-      "outlier_multiplier": 0.11
+      "outlier_multiplier": 0.13
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Kangaroo_rat",
@@ -7067,7 +7067,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/zooub2XF7Lk",
     "youtube_stats": {
-      "views": 108,
+      "views": 112,
       "likes": 1,
       "comments": 0,
       "outlier_multiplier": 0.11
@@ -7170,10 +7170,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Q_PU7LoGXx4",
     "youtube_stats": {
-      "views": 898,
+      "views": 933,
       "likes": 22,
       "comments": 0,
-      "outlier_multiplier": 0.9
+      "outlier_multiplier": 0.93
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Shrike",
@@ -7273,10 +7273,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/TGk4Q7MnaR8",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 993,
+      "likes": 30,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.99
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Snow_leopard",
@@ -7378,7 +7378,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Boomslang",
