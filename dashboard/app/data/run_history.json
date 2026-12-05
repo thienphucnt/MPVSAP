@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-37365929093",
-    "github_run_number": 239,
-    "github_run_id": 37365929093,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/37365929093",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-05T19:53:51.839324Z",
-    "category": "Scary Space Mysteries",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Cosmic Terror",
-        "title": "The Fabric is Unraveling!",
-        "word_count": 93,
-        "hook": "The stars aren't just dying; they're subtly unraveling, piece by agonizing piece. Scientists recentl...",
-        "score": 9.59,
-        "critique": "This variant excels with its immediate, visceral cosmic horror hook and a perfectly integrated, punchy title. Its narrative builds tension effectively, making it the strongest entry in conveying a sense of existential dread."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Existential Scale",
-        "title": "Your 'Now' is 13 Billion Years Ago!",
-        "word_count": 118,
-        "hook": "Every star we gaze upon is already dead, a ghost light traveling billions of years to reach our eyes...",
-        "score": 9.51,
-        "critique": "This variant offers a profoundly intellectual and deeply unsettling hook, matched by an exceptional title that immediately engages the viewer. Its narrative builds a compelling philosophical argument about cosmic time, but Variant 1 edges it out with a slightly more active and terrifying initial premise for YouTube virality."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Quantum Paradox",
-        "title": "Galaxies Blink Out of Existence!",
-        "word_count": 104,
-        "hook": "Entire galaxies vanish, not into black holes, but into a paradox of observation itself. For centurie...",
-        "score": 9.35,
-        "critique": "Its hook introducing vanishing galaxies through an observational paradox is highly compelling and the title is superb. While strong, its concluding CTA could have tied more directly into the 'paradox of observation' for an even tighter loop, placing it slightly below the top contender."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Rogue Worlds",
-        "title": "Worlds That Hate Stars!",
-        "word_count": 99,
-        "hook": "Planets aren't just lost in the void; some actively flee star systems, becoming solitary wanderers. ...",
-        "score": 9.35,
-        "critique": "This variant features a brilliant, attention-grabbing title and a strong hook that personifies planets actively fleeing stars. The narrative effectively differentiates its unique phenomenon, making it a highly engaging and well-structured piece."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Astronomical Mystery",
-        "title": "The Universe's Silent Mirror",
-        "word_count": 113,
-        "hook": "An invisible cosmic barrier, miles thick and utterly silent, reflects every signal we send, blurring...",
-        "score": 9.3,
-        "critique": "This variant shines with an exceptionally creative title and a strong loop CTA that reinforces the central mystery of the 'Silent Mirror'. The narrative builds a fascinating scenario, though the initial hook is slightly less impactful than the top two, starting the engagement a hair slower."
-      }
-    ],
-    "winning_script": {
-      "title": "The Fabric is Unraveling!",
-      "text": "The stars aren't just dying; they're subtly unraveling, piece by agonizing piece. Scientists recently detected a baffling, ultra-low frequency cosmic hum, unlike any known radiation. This pervasive resonance, initially dismissed as noise, now correlates with distant galaxy clusters exhibiting anomalous, accelerated decay, almost as if their very molecular bonds are loosening. Light spectra show chaotic energy fluctuations, not from supernova, but from matter simply... dissolving. It\u2019s an entropy surge, a cosmic vibrato that slowly, silently, pulls apart the fundamental structure of existence across light-years, leaving cosmologists to grapple with the truly terrifying possibility:",
-      "score": 9.59,
-      "critique": "This variant excels with its immediate, visceral cosmic horror hook and a perfectly integrated, punchy title. Its narrative builds tension effectively, making it the strongest entry in conveying a sense of existential dread."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Astronomy",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "deep space",
-      "spiraling galaxies",
-      "cosmic dust clouds",
-      "distorted light streaks",
-      "astronomical observatory",
-      "unstable nebula"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Scary Space Mysteries Theme)"
-  },
-  {
     "id": "run-37503997890",
     "github_run_number": 240,
     "github_run_id": 37503997890,
@@ -7402,6 +7319,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThis slender African tree snake conceals three massive grooved fangs directly beneath its giant eyes. The boomslang, scientifically known as Dispholidus typus, positions its lethal venom delivery system deep inside its upper jaw.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/Tzb_9y809t8\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Tree Snake With Lethal Rear Fangs \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-47578115686",
+    "github_run_number": 336,
+    "github_run_id": 47578115686,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/47578115686",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-05T22:44:09.095199Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 2,
+        "angle": "Lethal Neurotoxin Cocktail",
+        "title": "The World's Most Poisonous Feast",
+        "word_count": 85,
+        "hook": "This tiny ocean vertebrate carries internal organs so lethal they rank among the most poisonous on E...",
+        "score": 9.65,
+        "critique": "This script delivers an exceptional narrative arc that effortlessly bridges deadly biological defense with the culinary peril of fugu preparation at an optimal 85 words. The closing conjunction creates a flawless, grammatically natural loop back into the opening hook."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Parasitic Body Snatchers",
+        "title": "Why This Fish Discarded Its Entire Skeleton",
+        "word_count": 83,
+        "hook": "What bizarre fish completely threw away its own ribs and pelvic bones just to become an unswallowabl...",
+        "score": 9.2,
+        "critique": "Centering the narrative on the discarded skeletal architecture creates an engaging biomechanical mystery backed by sharp anatomical details. The loop transition is clean and natural, falling just behind Variant 2 in high-stakes visceral tension."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Venomous Precision",
+        "title": "The Four-Toothed Shell Crushing Monster",
+        "word_count": 89,
+        "hook": "Four fused beak-like teeth can instantly snap through heavy crustacean armor with bone-crushing biom...",
+        "score": 8.75,
+        "critique": "The biomechanical breakdown of fused dental arches and etymology provides rich scientific depth in a tight 87-word package. Despite a smooth loop transition, the opening sentence feels slightly too academic and dry compared to the top contenders."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Zombie Behavior Manipulation",
+        "title": "The Spiky Fish That Paralyzes Predators",
+        "word_count": 87,
+        "hook": "Can a single bite from a harmless-looking fish shut down an entire predator's body while it remains ...",
+        "score": 8.5,
+        "critique": "The rhetorical hook and description of conscious paralysis build strong initial intrigue within the 86-word runtime. However, the ending clause loops awkwardly into the opening question, weakening the seamless replay effect."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Neural Host Hijacking",
+        "title": "The River Giant Armed With Deadly Toxin",
+        "word_count": 88,
+        "hook": "How does a timid fifty-centimeter fish possess enough neurotoxin to shut down the nervous systems of...",
+        "score": 8.4,
+        "critique": "Highlighting the giant Mbu pufferfish grounds the science in a specific, fascinating species context. However, shifting from fugu preparation into a loop ending with 'explains:' collides clumsily with the direct question syntax of the opening line."
+      }
+    ],
+    "winning_script": {
+      "title": "The World's Most Poisonous Feast",
+      "text": "This tiny ocean vertebrate carries internal organs so lethal they rank among the most poisonous on Earth. Pufferfish concentrate mucus tetrodotoxin inside their liver and skin, making them intensely toxic to nearly any animal that eats them. When threatened, they suck water through their oral cavity, expanding their ribless bodies into an unswallowable ball covered in caltrop-like dermal spines. In Japan, Korea, and China, specially trained chefs must precisely navigate these deadly organs to serve fugu meat safely. A single slip leaves diners defenseless because:",
+      "score": 9.65,
+      "critique": "This script delivers an exceptional narrative arc that effortlessly bridges deadly biological defense with the culinary peril of fugu preparation at an optimal 85 words. The closing conjunction creates a flawless, grammatically natural loop back into the opening hook."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/L8gW9QY7Hk8",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Pufferfish",
+    "music_track": "tech_house_pulse.mp3",
+    "search_keywords": [
+      "pufferfish swimming ocean",
+      "fugu chef preparation",
+      "coral reef macro fish",
+      "underwater marine life",
+      "exotic blowfish spines",
+      "deep sea predator",
+      "ocean floor creature",
+      "spotted pufferfish macro"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "This tiny ocean vertebrate carries internal organs so lethal they rank among the most poisonous on Earth.\n\nPufferfish concentrate mucus tetrodotoxin inside their liver and skin, making them intensely toxic to nearly any animal that eats them.\n\nWatch the 35s breakdown: https://www",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThis tiny ocean vertebrate carries internal organs so lethal they rank among the most poisonous on Earth. Pufferfish concentrate mucus tetrodotoxin inside their liver and skin, making them intensely toxic to nearly any animal that eats them.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/L8gW9QY7Hk8\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The World's Most Poisonous Feast \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
