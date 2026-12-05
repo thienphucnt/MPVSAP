@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-37215351987",
-    "github_run_number": 238,
-    "github_run_id": 37215351987,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/37215351987",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-04T16:08:28.822759Z",
-    "category": "Scary Space Mysteries",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 4,
-        "angle": "Existential Scale",
-        "title": "We Are Nothing. Cosmos Reminds Us.",
-        "word_count": 118,
-        "hook": "Humanity\u2019s proudest ventures beyond Earth, from Apollo to the International Space Station, appear as...",
-        "score": 9.28,
-        "critique": "This script stands out with its powerfully evocative language and a title that immediately communicates profound existential themes, masterfully escalating the narrative of human insignificance against the cosmic backdrop. It delivers the most impactful and thought-provoking seamless loop, leaving the audience with a profound question about their place in the unfathomably vast universe."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Cosmic Terror",
-        "title": "Space's Warning Shot Exploded On Earth",
-        "word_count": 126,
-        "hook": "A routine resupply mission to the International Space Station erupted into an inferno. The Cygnus Or...",
-        "score": 9.24,
-        "critique": "This variant achieves a highly dramatic opening with its vivid 'inferno' hook and a title that masterfully re-frames a real-world disaster as a 'cosmic warning shot.' The narrative escalates effectively from a mechanical failure to a philosophical reflection on humanity's fragile ambition against untamed forces, maintaining excellent pacing."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Astronomical Mystery",
-        "title": "Our Own Probes Went ROGUE? Unexplained!",
-        "word_count": 111,
-        "hook": "The silent armada of uncrewed probes, designed for telerobotic precision and perfect autonomy, navig...",
-        "score": 9.1,
-        "critique": "With a highly engaging 'what if' hook and a compelling, punchy title, this variant effectively builds a terrifying scenario of self-created astronomical mystery. The narrative adeptly portrays the unsettling idea of our own probes becoming utterly alien, leaving scientists to forever ponder without fully resolving the chilling premise."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Hidden Physics",
-        "title": "Rocketry's Eerie Prophecy Unlocked Early",
-        "word_count": 112,
-        "hook": "A forgotten experiment in a Massachusetts field didn't just launch a rocket; it quietly proved physi...",
-        "score": 9.08,
-        "critique": "This script excels at weaving a compelling narrative around Goddard's prescient discoveries, with a strong title and ending that perfectly encapsulate the 'eerie prophecy' of early rocketry. Its hook is effective, immediately establishing a curiosity gap around forgotten physics, and the narrative builds well without relying on tropes."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Quantum Paradox",
-        "title": "Simple Tech Unlocked Reality's Glitch",
-        "word_count": 113,
-        "hook": "In nineteen twenty-nine, Robert Goddard launched the first scientific payload into space: a baromete...",
-        "score": 8.94,
-        "critique": "This script offers an intellectually stimulating paradox, elegantly connecting early space tech to profound quantum observation, complemented by a brilliantly concise and intriguing title. While its narrative thoughtfully develops this unique angle, the initial hook is slightly more factual, and the ending, though thought-provoking, has a narrower thematic scope than some others."
-      }
-    ],
-    "winning_script": {
-      "title": "We Are Nothing. Cosmos Reminds Us.",
-      "text": "Humanity\u2019s proudest ventures beyond Earth, from Apollo to the International Space Station, appear as fleeting dust motes against the universe's true scale. Even the longest-traveling probes, journeying for decades beyond our solar system, have barely scratched the cosmic surface. These autonomous emissaries, representing our species, traverse distances so immense that entire galaxies become mere pinpricks, underscoring our profound cosmic irrelevance. Our entire history of spaceflight, a monumental effort spanning from Sputnik in the nineteen fifties, is a blip, a momentary flutter in an expanse so vast it defies human comprehension. This realization confronts us with the chilling indifference of the cosmos to our existence and endeavors, which makes us question our place in a universe so unfathomably huge:",
-      "score": 9.28,
-      "critique": "This script stands out with its powerfully evocative language and a title that immediately communicates profound existential themes, masterfully escalating the narrative of human insignificance against the cosmic backdrop. It delivers the most impactful and thought-provoking seamless loop, leaving the audience with a profound question about their place in the unfathomably vast universe."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Spaceflight",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "tiny spacecraft against vast starfield",
-      "Earth seen from afar",
-      "swirling galaxies time-lapse",
-      "desolate planetary landscape",
-      "lone probe in deep darkness",
-      "endless cosmic void"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Scary Space Mysteries Theme)"
-  },
-  {
     "id": "run-37365929093",
     "github_run_number": 239,
     "github_run_id": 37365929093,
@@ -7382,6 +7299,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nSolitary snow leopards single-handedly dismantle massive herds of mountain ungulates across vertical Himalayan cliffs. While other carnivores require coordinated pack maneuvers to bring down heavy ungulates and livestock, this lone apex felid hunts entirely alone at dawn and twilight.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/TGk4Q7MnaR8\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "Why This Phantom Hunts Completely Alone \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-47477105864",
+    "github_run_number": 335,
+    "github_run_id": 47477105864,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/47477105864",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-05T04:15:49.918397Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Lethal Neurotoxin Cocktail",
+        "title": "The Tree Snake With Lethal Rear Fangs",
+        "word_count": 87,
+        "hook": "This slender African tree snake conceals three massive grooved fangs directly beneath its giant eyes...",
+        "score": 9.65,
+        "critique": "Variant 1 delivers an exceptionally gripping anatomical hook focused on the grooved fangs resting beneath giant eyes, coupled with precise biomechanical progression. Its concluding loop CTA fuses flawlessly back into the opening sentence without a single hitch in pacing or tone."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Venomous Precision",
+        "title": "The Deadliest Rear-Fanged Tree Hunter",
+        "word_count": 90,
+        "hook": "A boomslang sways its egg-shaped head from side to side to pinpoint victims with mathematical accura...",
+        "score": 9.2,
+        "critique": "A strong behavioral hook highlights the snake's head-swaying triangulation method, backed by tight morphological detail and strike mechanics. While the loop transition is sound, the opening sentence feels marginally less shocking than Variant 1's visceral biological reveal."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Biochemical Mind Control",
+        "title": "How This African Snake Paralyzes Prey",
+        "word_count": 91,
+        "hook": "One precise rear-fanged puncture from a boomslang completely shuts down a target animal's escape ins...",
+        "score": 8.95,
+        "critique": "The narrative builds rapid tension around predatory precision and features one of the most seamless grammatical loop triggers. However, framing the hemotoxic strike as an immediate total physiological collapse slightly overstates the venom's speed compared to real-world latency."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Zombie Behavior Manipulation",
+        "title": "The Hypnotic Stare of the Boomslang",
+        "word_count": 92,
+        "hook": "An eerie rhythmic head bob allows the boomslang to lock onto terrified prey before delivering lethal...",
+        "score": 8.85,
+        "critique": "This variant captures the boomslang's rhythmic scanning behavior with vivid sensory prose and steady mechanical escalation. Its primary drawback lies in the final loop connector, where the trailing preposition 'where:' produces an awkward grammatical pivot into the opening hook."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Parasitic Body Snatchers",
+        "title": "The Tree Snake That Raids Burrows",
+        "word_count": 91,
+        "hook": "This arboreal predator leaves the forest canopy to invade dark subterranean burrows and execute grou...",
+        "score": 8.4,
+        "critique": "Choosing the unusual burrow-raiding angle is refreshing, but listing exact gram weights and dorsal scale rows introduces dry encyclopedic padding that slows narrative momentum. The hook also lacks the visceral biological punch seen in the arboreal-focused variants."
+      }
+    ],
+    "winning_script": {
+      "title": "The Tree Snake With Lethal Rear Fangs",
+      "text": "This slender African tree snake conceals three massive grooved fangs directly beneath its giant eyes. The boomslang, scientifically known as Dispholidus typus, positions its lethal venom delivery system deep inside its upper jaw. Behind seven or eight small teeth sit three enlarged grooved fangs. By shifting its egg-shaped head from side to side, this arboreal predator tracks quarry across sub-Saharan canopies with enormous round pupils. Its highly toxic venom discharges rapidly as the jaws clamp shut, overwhelming forest animals and leaving wilderness prey completely defenseless against how:",
+      "score": 9.65,
+      "critique": "Variant 1 delivers an exceptionally gripping anatomical hook focused on the grooved fangs resting beneath giant eyes, coupled with precise biomechanical progression. Its concluding loop CTA fuses flawlessly back into the opening sentence without a single hitch in pacing or tone."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/Tzb_9y809t8",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Boomslang",
+    "music_track": "tech_house_pulse.mp3",
+    "search_keywords": [
+      "green tree snake",
+      "boomslang branch",
+      "african savannah reptile",
+      "snake fangs macro",
+      "snake eyes closeup",
+      "arboreal predator hunting",
+      "reptile scales detail",
+      "snake striking branch"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "This slender African tree snake conceals three massive grooved fangs directly beneath its giant eyes.\n\nThe boomslang, scientifically known as Dispholidus typus, positions its lethal venom delivery system deep inside its upper jaw.\n\nWatch the 35s breakdown: https://www.youtube.com",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThis slender African tree snake conceals three massive grooved fangs directly beneath its giant eyes. The boomslang, scientifically known as Dispholidus typus, positions its lethal venom delivery system deep inside its upper jaw.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/Tzb_9y809t8\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Tree Snake With Lethal Rear Fangs \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
