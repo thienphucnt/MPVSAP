@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-37821424532",
-    "github_run_number": 242,
-    "github_run_id": 37821424532,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/37821424532",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-08T18:08:20.289447Z",
-    "category": "Morbid or Silly History Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Secret Conspiracies",
-        "title": "History's Hidden Hand?",
-        "word_count": 103,
-        "hook": "Imagine history isn't just recorded, but carefully constructed. What if powerful, unseen forces orch...",
-        "score": 9.67,
-        "critique": "This variant excels with a profoundly intriguing philosophical hook and a near-perfect open-loop CTA that compels immediate engagement. Its broad appeal to questions of truth and power makes it the strongest contender."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Wartime Secrets",
-        "title": "Invisible Map's Fatal Flaw",
-        "word_count": 112,
-        "hook": "The battlefield shifted dramatically, not by bullets, but by a map\u2019s secret. During the First World ...",
-        "score": 9.62,
-        "critique": "An incredibly gripping, high-stakes narrative with an excellent, dramatic hook and title. Its contained story structure and compelling conflict make it a very close second, showcasing cinematic potential."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Everyday Absurdities",
-        "title": "This Tree Owned a Town?!",
-        "word_count": 108,
-        "hook": "Imagine a town where one tree literally held the deed to surrounding land, governing its own existen...",
-        "score": 9.59,
-        "critique": "This variant boasts the most surprising and instantly clickable hook and title, leveraging an 'everyday absurdity' angle exceptionally well. The CTA, while good, doesn't quite match the explosive energy of its opening."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Untold Historical Irony",
-        "title": "Saving Trees, Destroying Futures?",
-        "word_count": 98,
-        "hook": "The ingenious method designed to preserve critical information actually buried it forever. In ancien...",
-        "score": 9.34,
-        "critique": "The script presents a compelling historical irony with a strong paradoxical hook and a well-paced narrative. While effective, its CTA is slightly less potent compared to the top variants."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Forgotten Cover-Ups",
-        "title": "Britain's Ancient Earthwork Secret",
-        "word_count": 101,
-        "hook": "A five thousand year old secret lurks beneath the modern landscape of England, deliberately obscured...",
-        "score": 9.02,
-        "critique": "This variant offers a solid, specific historical mystery with a good hook and reflective CTA. However, its title and overall intrigue are marginally less punchy than the higher-scoring entries."
-      }
-    ],
-    "winning_script": {
-      "title": "History's Hidden Hand?",
-      "text": "Imagine history isn't just recorded, but carefully constructed. What if powerful, unseen forces orchestrated the very narratives we inherit? For centuries, secret societies like the Illuminati or even lesser-known scholarly guilds have been accused of shaping historical discourse, meticulously curating what becomes 'fact' and what fades into 'myth'. They say some ancient texts were deliberately suppressed, leading to 'knowledge gaps' that suited certain agendas. The systematic study of the past, often praised for its objectivity, might just be a carefully edited version, ensuring that only certain perspectives survive the scrutiny of time. This whispers the possibility that behind every major historical interpretation is:",
-      "score": 9.67,
-      "critique": "This variant excels with a profoundly intriguing philosophical hook and a near-perfect open-loop CTA that compels immediate engagement. Its broad appeal to questions of truth and power makes it the strongest contender."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:History",
-    "music_track": "grave_matters.mp3",
-    "search_keywords": [
-      "hidden symbols",
-      "ancient library",
-      "secret archive",
-      "cloaked figures",
-      "old manuscripts",
-      "dusty scrolls"
-    ],
-    "voice_actor": "af_heart (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Morbid or Silly History Facts Theme)"
-  },
-  {
     "id": "run-37967587669",
     "github_run_number": 243,
     "github_run_id": 37967587669,
@@ -7407,6 +7324,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nWhat monstrous creature inspired centuries of terrified sailors to record tales of colossal sea serpents? Gliding through the ocean's twilight zone, the giant oarfish reaches an astounding eight meters in length, making it the longest living bony fish on Earth.\n\nWatch the 35s breakdown: https://www.youtube.com/watch?v=QuVXLCe8ygU\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "Secrets of the Giant Oarfish: Sea Serpent Revealed \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-47711805117",
+    "github_run_number": 338,
+    "github_run_id": 47711805117,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/47711805117",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-06T22:51:48.440189Z",
+    "category": "Deep Sea & Prehistoric Survivors",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 2,
+        "angle": "Abyssal Zone Nightmares",
+        "title": "Ocean Nightmare With Rubbery Lips",
+        "word_count": 90,
+        "hook": "A massive rubbery mouth emerges from the ocean abyss, swallowing whole clouds of deep sea prey. The ...",
+        "score": 9.65,
+        "critique": "Features an instantly arresting, visceral opening image that establishes high curiosity within the first two seconds and maintains flawless pacing across 87 words. The syntactic handoff at the conclusion loops effortlessly back into the opening clause while anchoring scientifically verified details."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Deep Trench Giants",
+        "title": "The Deepest Giant You Have Never Seen",
+        "word_count": 91,
+        "hook": "This eighteen foot ocean giant glides through offshore currents completely undetected by modern mari...",
+        "score": 8.95,
+        "critique": "Strong pacing and tension building around the rarity and unique open-jawed locomotion of the animal. However, labeling it 'the smallest of the world's three filter-feeding sharks' slightly undercuts the leviathan scale established in the opening second."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Crushing Pressure Adaptations",
+        "title": "The Ghost Shark of the Ocean Depths",
+        "word_count": 100,
+        "hook": "This four point five meter leviathan cruises the dark ocean depths with a massive rubbery gaping mou...",
+        "score": 8.85,
+        "critique": "Delivers excellent biomechanical sensory imagery of deep-water ram feeding, though the 96-word count slightly exceeds the optimal retention ceiling. The loop into the opening line flows logically, but the title leans slightly generic compared to more visceral alternatives."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Prehistoric Living Fossils",
+        "title": "The Hundred Million Year Ocean Phantom",
+        "word_count": 90,
+        "hook": "Ancient genetic lineages reveal this giant ocean wanderer has stalked our seas for one hundred milli...",
+        "score": 8.4,
+        "critique": "Solid historical depth covering the 1976 Navy discovery and Megachasmidae lineage, but the opening lacks immediate visceral shock. Furthermore, looping 'question how' into 'Ancient genetic lineages reveal' creates an awkward syntactic stumble on replay."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Mass Extinction Survivors",
+        "title": "Primitive Predator That Outlasted Time",
+        "word_count": 84,
+        "hook": "Earth wiped out countless prehistoric leviathans, yet this rubber-lipped filter feeder survived mill...",
+        "score": 8.15,
+        "critique": "The narrative escalation effectively contrasts prehistoric extinction with living survival mechanisms, but opens with an overly broad macro-trope rather than shark-specific biological action. The 'proving that' hook connection works grammatically but carries comparatively low emotional punch."
+      }
+    ],
+    "winning_script": {
+      "title": "Ocean Nightmare With Rubbery Lips",
+      "text": "A massive rubbery mouth emerges from the ocean abyss, swallowing whole clouds of deep sea prey. The megamouth shark stretches up to five point five meters long, using a gargantuan head and distended jaws to perform ram feeding. Pushing through dark open waters, it sweeps up jellyfish, shrimp larvae, and squat lobsters into its gigantic cavernous maw. With only two hundred ninety-six total sightings ever recorded across the globe, this shadowy ocean filter feeder vanishes into pitch black waters near Japan, Taiwan, and Hawaii before researchers can fully study how:",
+      "score": 9.65,
+      "critique": "Features an instantly arresting, visceral opening image that establishes high curiosity within the first two seconds and maintains flawless pacing across 87 words. The syntactic handoff at the conclusion loops effortlessly back into the opening clause while anchoring scientifically verified details."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/MWJMruxF-uY",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Megamouth_shark",
+    "music_track": "deep_void_drone.mp3",
+    "search_keywords": [
+      "deep sea predator underwater",
+      "dark blue ocean depth",
+      "bioluminescent jellyfish underwater",
+      "underwater ocean current",
+      "shrimp larvae floating water",
+      "hawaii ocean abyss",
+      "underwater marine creature",
+      "diving in pitch black ocean"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)",
+    "social_posts": {
+      "x_post": "A massive rubbery mouth emerges from the ocean abyss, swallowing whole clouds of deep sea prey.\n\nThe megamouth shark stretches up to five point five meters long, using a gargantuan head and distended jaws to perform ram feeding.\n\nWatch the 35s breakdown: https://www.youtube.com/s",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nA massive rubbery mouth emerges from the ocean abyss, swallowing whole clouds of deep sea prey. The megamouth shark stretches up to five point five meters long, using a gargantuan head and distended jaws to perform ram feeding.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/MWJMruxF-uY\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Ocean Nightmare With Rubbery Lips \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
