@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-37503997890",
-    "github_run_number": 240,
-    "github_run_id": 37503997890,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/37503997890",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-06T17:35:06.546887Z",
-    "category": "Scary Space Mysteries",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Quantum Paradox",
-        "title": "Cosmic Echoes: Past or Future?",
-        "word_count": 137,
-        "hook": "A distant galaxy, billions of light-years away, might exist in a perpetual state of quantum uncertai...",
-        "score": 9.75,
-        "critique": "This variant excels by tackling a profound quantum paradox with exceptional clarity and escalating tension, crafting a truly mind-bending premise that challenges reality itself. Its philosophical depth and perfect adherence to all criteria make it the strongest contender, inviting profound reflection."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Astronomical Mystery",
-        "title": "The Ghost Planet's Impossible Orbit",
-        "word_count": 133,
-        "hook": "Astronomers recently confirmed the existence of a planet orbiting its star in a path that defies eve...",
-        "score": 9.7,
-        "critique": "This variant is a perfectly executed astronomical mystery, presenting a captivating and accessible anomaly that directly challenges established physics. Its specific, engaging narrative and strong title make it a very close second, but less profoundly philosophical than the winner."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Deep Void Anomaly",
-        "title": "The Anti-Matter Abyss!",
-        "word_count": 124,
-        "hook": "Deep within the cosmic void, astronomers detected a region of space where normal matter simply canno...",
-        "score": 9.6,
-        "critique": "With vivid imagery and a compelling 'cosmic immune system' analogy, this variant presents a terrifying and mysterious anti-matter anomaly. It offers a strong, concrete enigma with excellent pacing, yet doesn't quite reach the existential impact of the top-ranked script."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Cosmic Terror",
-        "title": "The Cosmos That Forgets Itself",
-        "word_count": 121,
-        "hook": "Imagine a universe where fundamental laws themselves begin to fray, not through expansion or contrac...",
-        "score": 9.4,
-        "critique": "This script masterfully crafts a chilling cosmic horror scenario, building suspense with specific anomalies and an intriguing 'unlearning' universe concept. While powerful and well-retained, a slightly common opening phrase keeps it from the very top spot."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Rogue Worlds",
-        "title": "The Deep Space Oasis",
-        "word_count": 131,
-        "hook": "Scientists have theorized the existence of \"dark wanderers\" \u2013 rogue planets drifting through interst...",
-        "score": 9.35,
-        "critique": "This script paints a wondrous vision of deep-space oases and redefines the potential for life with engaging descriptions and a strong sense of hope. While inspiring, it leans more into theoretical possibility than immediate, unsettling paradox, and uses a slightly common descriptive trope."
-      }
-    ],
-    "winning_script": {
-      "title": "Cosmic Echoes: Past or Future?",
-      "text": "A distant galaxy, billions of light-years away, might exist in a perpetual state of quantum uncertainty until its light finally reaches our telescopes. This means its past isn't fixed, but a probabilistic wave, collapsing into a definite history only upon observation. Imagine a supernova explosion, its light traveling for eons, yet quantum mechanics suggests its exact timing or even its existence isn't truly settled until photons collide with our detectors. This creates a mind-bending temporal paradox: did the event truly occur at that specific moment in cosmic time, or did our interaction with its light retroactively define its history? This challenges the fundamental nature of cosmic chronology, implying the universe's grand narrative isn't written, but continuously being observed into existence. It suggests an unsettling interplay between the observer and the observed on scales far beyond human comprehension:",
-      "score": 9.75,
-      "critique": "This variant excels by tackling a profound quantum paradox with exceptional clarity and escalating tension, crafting a truly mind-bending premise that challenges reality itself. Its philosophical depth and perfect adherence to all criteria make it the strongest contender, inviting profound reflection."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Astronomy",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "galaxy cluster",
-      "quantum physics visualization",
-      "cosmic dust",
-      "space telescope",
-      "shimmering nebula",
-      "light distortion"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Scary Space Mysteries Theme)"
-  },
-  {
     "id": "run-37663707126",
     "github_run_number": 241,
     "github_run_id": 37663707126,
@@ -7422,6 +7339,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThis tiny ocean vertebrate carries internal organs so lethal they rank among the most poisonous on Earth. Pufferfish concentrate mucus tetrodotoxin inside their liver and skin, making them intensely toxic to nearly any animal that eats them.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/L8gW9QY7Hk8\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The World's Most Poisonous Feast \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-47604834186",
+    "github_run_number": 337,
+    "github_run_id": 47604834186,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/47604834186",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-06T03:49:34.770104Z",
+    "category": "Deep Sea & Prehistoric Survivors",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Crushing Pressure Adaptations",
+        "title": "This Ancient Skull Never Breaks",
+        "word_count": 89,
+        "hook": "This eighty centimeter reptile delivers a crushing bite using a second row of teeth anchored directl...",
+        "score": 9.65,
+        "critique": "Delivers an exceptionally visceral biological hook centered on the dual-row biting mechanism and fused temporal bar. The seamless grammatical loop back into the opening sentence and concise biomechanical escalation make it the decisive front-runner."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Prehistoric Living Fossils",
+        "title": "The Reptile That Outlived Dinosaurs",
+        "word_count": 85,
+        "hook": "This greenish brown reptile survived two hundred forty million years of global extinctions without l...",
+        "score": 8.85,
+        "critique": "Solid historical context detailing the Mesozoic lineage and morphological persistence over two hundred forty million years. However, its opening lacks the immediate physical shock value found in Variant 1."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Deep Trench Giants",
+        "title": "The Giant That Island Isolation Saved",
+        "word_count": 84,
+        "hook": "This eighty centimeter island giant represents the last surviving titan of an otherwise extinct preh...",
+        "score": 8.4,
+        "critique": "Features clean pacing and vivid island geography, but exaggerates the scale by labeling an eighty-centimeter reptile an 'island giant' and 'titan'. The rat eradication narrative slightly slows down the biomechanical tension."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Abyssal Zone Nightmares",
+        "title": "The Spiny Survivor That Defied Rats",
+        "word_count": 83,
+        "hook": "Invasive rats almost eradicated this spiny prehistoric predator until isolated offshore sanctuaries ...",
+        "score": 8.25,
+        "critique": "Maintains solid factual integrity regarding gastralia and acoustic morphology, but the hook misplaces viewer focus onto invasive rats rather than the creature itself. Redundant mentions of Polynesian rats across the middle and conclusion dampen retention pacing."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Alien Ocean Anatomy",
+        "title": "The Reptile With Double Upper Teeth",
+        "word_count": 87,
+        "hook": "This grey and greenish brown creature conceals an alien skeletal design found in no other living rep...",
+        "score": 8.1,
+        "critique": "Presents strong anatomical specifics including the fused temporal bar and palate dentition. It suffers in tournament ranking because the closing connector 'whenever' stumbles into an awkward grammatical loop back to the hook."
+      }
+    ],
+    "winning_script": {
+      "title": "This Ancient Skull Never Breaks",
+      "text": "This eighty centimeter reptile delivers a crushing bite using a second row of teeth anchored directly to the roof of its mouth. Endemic to New Zealand, the tuatara withstands violent mechanical force thanks to a completely fused temporal bar bracing the back of its skull. Unlike modern lizards, this survivor from the order Rhynchocephalia possesses gastralia within its belly and ancient proatlas neck bones. Weighing up to one point three kilograms, it slices food effortlessly despite lacking any external ears, which is why evolutionary biologists still marvel at how:",
+      "score": 9.65,
+      "critique": "Delivers an exceptionally visceral biological hook centered on the dual-row biting mechanism and fused temporal bar. The seamless grammatical loop back into the opening sentence and concise biomechanical escalation make it the decisive front-runner."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/7MAcR1aUTps",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Tuatara",
+    "music_track": "slowed_reverb_void.mp3",
+    "search_keywords": [
+      "tuatara reptile",
+      "lizard close up",
+      "reptile skull macro",
+      "reptile scales texture",
+      "greenish brown reptile",
+      "new zealand forest",
+      "rocky island coastline",
+      "reptile eye macro"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)",
+    "social_posts": {
+      "x_post": "This eighty centimeter reptile delivers a crushing bite using a second row of teeth anchored directly to the roof of its mouth.\n\nEndemic to New Zealand, the tuatara withstands violent mechanical force thanks to a completely fused temporal bar bracing the back of its skull.\n\nWatch",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThis eighty centimeter reptile delivers a crushing bite using a second row of teeth anchored directly to the roof of its mouth. Endemic to New Zealand, the tuatara withstands violent mechanical force thanks to a completely fused temporal bar bracing the back of its skull.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/7MAcR1aUTps\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "This Ancient Skull Never Breaks \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
