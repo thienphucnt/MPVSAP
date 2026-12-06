@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-37663707126",
-    "github_run_number": 241,
-    "github_run_id": 37663707126,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/37663707126",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-07T18:12:31.694952Z",
-    "category": "Scary Space Mysteries",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 3,
-        "angle": "Quantum Paradox",
-        "title": "Orbiting The Vanishing World",
-        "word_count": 107,
-        "hook": "An astronaut became \"the last citizen of the U.S.S.R.\" while orbiting Earth, enduring a quantum para...",
-        "score": 9.42,
-        "critique": "This variant excels in originality and emotional depth, crafting a unique narrative around Krikalev's profound human experience as a 'quantum paradox.' Its evocative title and precise, non-tropey language create a deeply thought-provoking hook and maintain exceptional narrative tension through psychological and temporal speculation."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Hidden Physics",
-        "title": "What If Physics Lied About Space?",
-        "word_count": 113,
-        "hook": "Sergei Krikalev spent over eight hundred days suspended above a world undergoing seismic change, but...",
-        "score": 9.3,
-        "critique": "This variant powerfully hooks the viewer by connecting a compelling human story (Krikalev) with a grand scientific 'what if,' excellently setting the stage with its direct and challenging title. The narrative ambitiously yet cohesively weaves together disparate spaceflight achievements into a single, intriguing theory of hidden physics."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Astronomical Mystery",
-        "title": "Pluto Trip Was Too Easy?",
-        "word_count": 114,
-        "hook": "New Horizons raced to Pluto in just nine years, an unprecedented journey, yet some obscure cosmic me...",
-        "score": 9.24,
-        "critique": "This script boasts an incredibly punchy and curiosity-inducing title that perfectly primes the viewer for its focused mystery. It skillfully builds a plausible, yet speculative, case for a 'ghost' assistance aiding the New Horizons mission, maintaining strong narrative retention around this single, intriguing anomaly."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Deep Void Anomaly",
-        "title": "Space Itself Hides A Secret",
-        "word_count": 107,
-        "hook": "New Horizons hibernated for years during its Pluto voyage, but the true reason might be far more omi...",
-        "score": 9.22,
-        "critique": "This variant masterfully transforms a simple operational fact (hibernation) into an 'ominous' and intrinsic property of deep space, building a coherent and intriguing theory. Its focus on a subtle, pervasive anomaly provides a compelling reason to 'constantly wonder' about the void."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Rogue Worlds",
-        "title": "Chilling Worlds Drift The Void",
-        "word_count": 108,
-        "hook": "New Horizons flew past Pluto and a Kuiper Belt object, but its journey through the outer darkness hi...",
-        "score": 9.14,
-        "critique": "The script effectively creates a sense of cosmic dread with its vivid imagery of 'rogue worlds' and escalating speculation, hinting at lost civilizations. While the hook is strong, the CTA feels slightly less integrated than others, preventing a higher score."
-      }
-    ],
-    "winning_script": {
-      "title": "Orbiting The Vanishing World",
-      "text": "An astronaut became \"the last citizen of the U.S.S.R.\" while orbiting Earth, enduring a quantum paradox no physics equation can fully explain. Sergei Krikalev spent three hundred eleven days on Mir as his homeland dissolved beneath him. Imagine floating in detachment, observing a nation vanish, while your own physical reality remains perfectly stable. This profound disjunction\u2014experiencing historical collapse without direct sensory input\u2014could have triggered a subtle quantum dissociation within his mind. Was his perception of time stretched, or did the absence of Earth-bound context create a unique temporal bubble around him? His extended isolation above a shifting political landscape forces a chilling question that makes us ask:",
-      "score": 9.42,
-      "critique": "This variant excels in originality and emotional depth, crafting a unique narrative around Krikalev's profound human experience as a 'quantum paradox.' Its evocative title and precise, non-tropey language create a deeply thought-provoking hook and maintain exceptional narrative tension through psychological and temporal speculation."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Spaceflight",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "astronaut helmet reflection",
-      "Earth from space",
-      "isolated figure",
-      "abstract time distortion",
-      "fractured mirror image",
-      "space station interior"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Scary Space Mysteries Theme)"
-  },
-  {
     "id": "run-37821424532",
     "github_run_number": 242,
     "github_run_id": 37821424532,
@@ -7442,6 +7359,58 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThis eighty centimeter reptile delivers a crushing bite using a second row of teeth anchored directly to the roof of its mouth. Endemic to New Zealand, the tuatara withstands violent mechanical force thanks to a completely fused temporal bar bracing the back of its skull.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/7MAcR1aUTps\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "This Ancient Skull Never Breaks \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-47619438183",
+    "github_run_number": 32,
+    "github_run_id": 47619438183,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/47619438183",
+    "workflow_type": "WEEKLY_LONGFORM",
+    "timestamp": "2026-12-06T07:00:28.336169Z",
+    "category": "Deep Sea & Prehistoric Survivors",
+    "status": "SUCCESS",
+    "generation_mode": "LONGFORM_COMPILATION",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "Broadcast LUFS (-14 LUFS)",
+    "script_variants": [],
+    "winning_script": {
+      "title": "Secrets of the Giant Oarfish: Sea Serpent Revealed",
+      "text": "What monstrous creature inspired centuries of terrified sailors to record tales of colossal sea serpents? Gliding through the ocean's twilight zone, the giant oarfish reaches an astounding eight meters in length, making it the longest living bony fish on Earth. Known scientifically as Regalecus glesne, this ribbon-shaped pelagic wanderer haunts temperate and tropical waters across the globe. Emerging rarely from the pelagic depths, its immense, laterally compressed silver body and undulating movements convinced ancient mariners that mythical dragons inhabited the open seas, forever blurring the line between marine biology and oceanic folklore."
+    },
+    "youtube_url": "https://www.youtube.com/watch?v=QuVXLCe8ygU",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Oarfish",
+    "music_track": "deep_void_drone.mp3",
+    "search_keywords": [
+      "oarfish pelvic fins",
+      "pelagic ocean depth",
+      "oarfish sensory rays",
+      "deep sea underwater",
+      "crab ocean floor",
+      "shark dark water"
+    ],
+    "voice_actor": "am_michael (Kokoro-82M)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)",
+    "social_posts": {
+      "x_post": "What monstrous creature inspired centuries of terrified sailors to record tales of colossal sea serpents?\n\nGliding through the ocean's twilight zone, the giant oarfish reaches an astounding eight meters in length, making it the longest living bony fish on Earth.\n\nWatch the 35s br",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nWhat monstrous creature inspired centuries of terrified sailors to record tales of colossal sea serpents? Gliding through the ocean's twilight zone, the giant oarfish reaches an astounding eight meters in length, making it the longest living bony fish on Earth.\n\nWatch the 35s breakdown: https://www.youtube.com/watch?v=QuVXLCe8ygU\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Secrets of the Giant Oarfish: Sea Serpent Revealed \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
