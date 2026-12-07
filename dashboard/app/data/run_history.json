@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-37967587669",
-    "github_run_number": 243,
-    "github_run_id": 37967587669,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/37967587669",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-09T17:41:37.886597Z",
-    "category": "Morbid or Silly History Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "Tragic Miscalculations",
-        "title": "The Bridge That Danced to Death!",
-        "word_count": 105,
-        "hook": "A bridge nicknamed \"Galloping Gertie\" twisted itself apart in a mere four months! In Nineteen Forty,...",
-        "score": 9.85,
-        "critique": "This variant delivers a visually dramatic and tragic historical account, expertly combining a captivating nickname with a fascinating engineering failure. Its poetic title and strong narrative retention make it a standout, ensuring high viewer engagement and memorability."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Everyday Absurdities",
-        "title": "5-Second Rule? TOTAL MYTH!",
-        "word_count": 98,
-        "hook": "Dropped your food? The \"five second rule\" is a total myth, and here's why you're wrong! Scientific s...",
-        "score": 9.78,
-        "critique": "This variant excels by directly challenging a widely held belief with scientific evidence, making it highly engaging and informative. Its strong, myth-busting title and specific open loop CTA make it particularly effective at sparking viewer interest."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Untold Historical Irony",
-        "title": "Luddites' TRUE Fight Revealed!",
-        "word_count": 101,
-        "hook": "Luddites weren't actually against machines; they were fighting for economic justice! In the early Ei...",
-        "score": 9.73,
-        "critique": "The script masterfully debunks a common historical misconception about the Luddites, offering a compelling narrative of economic justice. Its clear explanation and reflective CTA make viewers question established historical narratives."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Bizarre Laws",
-        "title": "Drunk In a Pub? That's ILLEGAL!",
-        "word_count": 102,
-        "hook": "Imagine being fined for being drunk *inside* a pub in England! It sounds absurd, but Section Twelve ...",
-        "score": 9.72,
-        "critique": "Its hook about being fined for being drunk *inside* a pub is incredibly relatable and counter-intuitive, fostering immediate curiosity. The seamless loop CTA effectively brings the audience back to ponder the enduring absurdity of historical laws."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Forgotten Cover-Ups",
-        "title": "London's Silent Stink Cover-Up!",
-        "word_count": 105,
-        "hook": "London's air became so toxic in Eighteen Fifty-Eight, Parliament almost moved, but it took years of ...",
-        "score": 9.7,
-        "critique": "The dramatic historical account of London's 'Great Stink' provides a strong hook with significant real-world implications. While powerful, the narrative's 'cover-up' angle is slightly less unique than other top contenders."
-      }
-    ],
-    "winning_script": {
-      "title": "The Bridge That Danced to Death!",
-      "text": "A bridge nicknamed \"Galloping Gertie\" twisted itself apart in a mere four months! In Nineteen Forty, the Tacoma Narrows Bridge, a marvel of modern engineering in Washington State, spectacularly collapsed due to aeroelastic flutter. Engineers underestimated the wind's power to create self-oscillating vibrations in its slender design. The bridge's unprecedented flexibility, intended to save costs, instead turned it into a massive, twisting roller coaster. News footage captured the horrifying moment the structure tore itself apart, but miraculously, only one dog perished. This monumental failure became a critical lesson in aerodynamics and structural integrity, forever changing how engineers approach bridge design, which makes us constantly remember:",
-      "score": 9.85,
-      "critique": "This variant delivers a visually dramatic and tragic historical account, expertly combining a captivating nickname with a fascinating engineering failure. Its poetic title and strong narrative retention make it a standout, ensuring high viewer engagement and memorability."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:History",
-    "music_track": "alchemists_tower.mp3",
-    "search_keywords": [
-      "old bridge footage",
-      "wind tunnels",
-      "engineering blueprints",
-      "collapsing structure",
-      "stormy sky",
-      "calm water"
-    ],
-    "voice_actor": "af_heart (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Morbid or Silly History Facts Theme)"
-  },
-  {
     "id": "run-38067780172",
     "github_run_number": 244,
     "github_run_id": 38067780172,
@@ -7427,6 +7344,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nA massive rubbery mouth emerges from the ocean abyss, swallowing whole clouds of deep sea prey. The megamouth shark stretches up to five point five meters long, using a gargantuan head and distended jaws to perform ram feeding.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/MWJMruxF-uY\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "Ocean Nightmare With Rubbery Lips \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-47746847961",
+    "github_run_number": 339,
+    "github_run_id": 47746847961,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/47746847961",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-07T04:16:30.708452Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 4,
+        "angle": "Cellular Regeneration",
+        "title": "Squirting Blood From Its Own Eyes",
+        "word_count": 84,
+        "hook": "This lizard deliberately ruptures its own ocular blood vessels to shoot a stream of targeted blood s...",
+        "score": 9.65,
+        "critique": "Showcases an unbeatable visceral hook focused on ocular autohemorrhaging that commands instant viewer retention with zero filler. The biological escalation of cranial pressure and predator repulsion is masterfully paced and supported by a punchy, organic title."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Physics-Defying Anatomy",
+        "title": "Drinking Water Through Its Own Skin",
+        "word_count": 93,
+        "hook": "Can a desert reptile drink water directly through its skin without ever opening its mouth? The Texas...",
+        "score": 9.35,
+        "critique": "Features an exceptionally smooth seamless loop that flows directly into the opening question, paired with a fascinating capillary biomechanics breakdown. It narrowly misses first place solely because its hook lacks the jaw-dropping visceral impact of the eye-squirting defense."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Microscopic Titans",
+        "title": "The Lizard That Locks Itself Into The Dirt",
+        "word_count": 88,
+        "hook": "This squat desert reptile drives its own body into the dirt to completely block hungry predators. Th...",
+        "score": 8.7,
+        "critique": "Delivers an engaging kinetic breakdown of physical flattening and horn-shielding defenses within the target word range. However, the closing connective preposition stumbles slightly on the loop replay and the hook is comparatively tame."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Evolutionary Cheat Codes",
+        "title": "The Visual Acuity Glitch",
+        "word_count": 85,
+        "hook": "How does a slow-moving toad-bodied lizard trick the fast visual perception of desert predators? When...",
+        "score": 8.15,
+        "critique": "Presents an intriguing analysis of the sprint-stop motion-dazzle mechanism, but relies slightly on gameified AI-adjacent terminology like 'cheat code' and 'glitch'. Additionally, the loop transition fails grammatically when joining 'whenever' directly to an interrogative hook."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Biological Immortality",
+        "title": "Survival Secrets of the Bladderless Lizard",
+        "word_count": 84,
+        "hook": "How does a cold-blooded desert survivor thrive without ever possessing a urinary bladder? At least f...",
+        "score": 7.4,
+        "critique": "Focuses on an odd metabolic angle that feels less dynamic than physical anti-predator adaptations. Furthermore, the final line creates an awkward grammatical clash with the opening question upon looping."
+      }
+    ],
+    "winning_script": {
+      "title": "Squirting Blood From Its Own Eyes",
+      "text": "This lizard deliberately ruptures its own ocular blood vessels to shoot a stream of targeted blood straight from its eyes! At least eight species of horned lizards restrict blood flow leaving their heads, spiking cranial pressure until tiny blood vessels around their eyelids explode. They spray an aimed stream of foul-tasting blood up to five feet away, targeting feline and canine predators directly. The chemical-laden blood causes immediate confusion and disgust in attackers, allowing the reptile to escape, creating a horrifying biological nightmare where:",
+      "score": 9.65,
+      "critique": "Showcases an unbeatable visceral hook focused on ocular autohemorrhaging that commands instant viewer retention with zero filler. The biological escalation of cranial pressure and predator repulsion is masterfully paced and supported by a punchy, organic title."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/pzwDz1GPfNQ",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Horned_lizard",
+    "music_track": "dark_space_abyss.mp3",
+    "search_keywords": [
+      "horned lizard eye close up",
+      "ocular blood spray defense",
+      "coyote running desert",
+      "wild bobcat hunting",
+      "reptile eyelid macro",
+      "horned lizard strike position",
+      "desert sand predator",
+      "horned toad defensive stance"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "This lizard deliberately ruptures its own ocular blood vessels to shoot a stream of targeted blood straight from its eyes!\n\nAt least eight species of horned lizards restrict blood flow leaving their heads, spiking cranial pressure until tiny blood vessels around their eyelids exp",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThis lizard deliberately ruptures its own ocular blood vessels to shoot a stream of targeted blood straight from its eyes! At least eight species of horned lizards restrict blood flow leaving their heads, spiking cranial pressure until tiny blood vessels around their eyelids explode.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/pzwDz1GPfNQ\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Squirting Blood From Its Own Eyes \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
