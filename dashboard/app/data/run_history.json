@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-38067780172",
-    "github_run_number": 244,
-    "github_run_id": 38067780172,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/38067780172",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-10T16:32:57.592493Z",
-    "category": "Morbid or Silly History Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "Untold Historical Irony",
-        "title": "Buried Alive... Safely?",
-        "word_count": 121,
-        "hook": "Imagine being so terrified of being buried alive that you engineered your own coffin with a literal ...",
-        "score": 9.72,
-        "critique": "This script excels with an unforgettable, visceral hook and a title that perfectly captures its unique blend of horror and irony. The narrative masterfully builds to a poignant twist, and its CTA perfectly cycles back to the core psychological dread of the story, making it the clear winner."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Bizarre Laws",
-        "title": "Illegal To Eat Ice Cream?!",
-        "word_count": 128,
-        "hook": "Believe it or not, eating ice cream on Sundays was once illegal in some places, but that\u2019s not the w...",
-        "score": 9.36,
-        "critique": "Features an incredibly strong, nested hook that immediately promises a deeper absurdity, delivered with a surprising and humorous explanation, supported by a perfectly aligned and highly clickable title. It narrowly misses the top spot due to a CTA that, while engaging, doesn't perfectly re-loop the specific video content."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Wartime Secrets",
-        "title": "Flood That Won a War?",
-        "word_count": 119,
-        "hook": "A wall of water, not bullets, once halted an entire army in its tracks. During World War One, as Ger...",
-        "score": 9.3,
-        "critique": "This script boasts an excellent title and a strong hook that immediately grabs attention with a unique historical event. The narrative is concise and effectively conveys the strategic brilliance of the operation, though its CTA is more of a concluding thought than a seamless re-loop."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Everyday Absurdities",
-        "title": "Humans Were Once Alarm Clocks?!",
-        "word_count": 131,
-        "hook": "Imagine paying someone just to bang on your window at dawn. Before alarm clocks were mass-produced, ...",
-        "score": 9.18,
-        "critique": "The imaginative hook immediately transports the viewer to a bizarre historical profession, and the script clearly explains the 'knocker-upper' role and its societal context. However, its CTA broadens the topic too much to achieve a perfectly seamless content loop."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Secret Conspiracies",
-        "title": "The Hidden Gold Rush Shadow!",
-        "word_count": 123,
-        "hook": "A whisper suggests a shocking truth behind the great Californian Gold Rush. Imagine if the actual sc...",
-        "score": 9.06,
-        "critique": "This variant presents a compelling conspiracy narrative with good pacing and intriguing details, while the title effectively sets a mysterious tone. However, its hook is slightly less visceral than others, and the CTA generalizes rather than creating a tight content loop."
-      }
-    ],
-    "winning_script": {
-      "title": "Buried Alive... Safely?",
-      "text": "Imagine being so terrified of being buried alive that you engineered your own coffin with a literal doorbell. The nineteenth century saw a macabre obsession with \"safety coffins,\" devices designed to prevent premature burial. These elaborate caskets featured bells, flags, or even breathing tubes, allowing supposed cadavers to signal from beneath the earth. Ironically, while intended to offer peace of mind, these inventions often fueled greater public paranoia about accidental burial, leading to more extreme and sometimes dangerous measures. Instead of comfort, they instilled a deeper fear, prompting people to go to absurd lengths, creating a grim market for increasingly bizarre precautions. The ultimate irony was that the very solution amplified the problem it sought to solve, causing people to dread:",
-      "score": 9.72,
-      "critique": "This script excels with an unforgettable, visceral hook and a title that perfectly captures its unique blend of horror and irony. The narrative masterfully builds to a poignant twist, and its CTA perfectly cycles back to the core psychological dread of the story, making it the clear winner."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:History",
-    "music_track": "alchemists_tower.mp3",
-    "search_keywords": [
-      "vintage coffin",
-      "bell on grave",
-      "Victorian funeral procession",
-      "skeptical doctor",
-      "candlelit room (somber)",
-      "old medical illustration"
-    ],
-    "voice_actor": "af_heart (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Morbid or Silly History Facts Theme)"
-  },
-  {
     "id": "run-38157292267",
     "github_run_number": 245,
     "github_run_id": 38157292267,
@@ -6343,7 +6260,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/MGkgE-H00v0",
     "youtube_stats": {
-      "views": 1258,
+      "views": 1259,
       "likes": 20,
       "comments": 0,
       "outlier_multiplier": 1.24
@@ -7318,8 +7235,8 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/MWJMruxF-uY",
     "youtube_stats": {
-      "views": 809,
-      "likes": 14,
+      "views": 812,
+      "likes": 16,
       "comments": 0,
       "outlier_multiplier": 0.8
     },
@@ -7455,5 +7372,30 @@
         ]
       }
     }
+  },
+  {
+    "id": "run-47990042719",
+    "github_run_number": 340,
+    "github_run_id": 47990042719,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/47990042719",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-08T04:53:59Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "CANCELLED",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 0.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [],
+    "winning_script": null,
+    "youtube_url": null,
+    "youtube_stats": null,
+    "error_traceback": "Workflow run was cancelled before completion.",
+    "source_url": null,
+    "music_track": null,
+    "search_keywords": [],
+    "voice_actor": "am_fenrir (Kokoro-82M)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine"
   }
 ]
