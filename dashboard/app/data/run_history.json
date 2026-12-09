@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-38304618610",
-    "github_run_number": 246,
-    "github_run_id": 38304618610,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/38304618610",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-12T20:34:01.527879Z",
-    "category": "Morbid or Silly History Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "5-Forgotten Cover-Ups",
-        "title": "Royal Secret: Hero Erased?",
-        "word_count": 101,
-        "hook": "The mystery surrounding England's first naval hero might be a royal family's darkest, deliberately b...",
-        "score": 9.7,
-        "critique": "This variant stands out by immediately positing a 'darkest, deliberately buried secret,' creating an incredibly potent curiosity gap from the very start. Its strong conspiratorial angle, combined with excellent pacing and a powerful open-loop CTA, makes it the most captivating and the clear winner."
-      },
-      {
-        "variant_id": 2,
-        "angle": "2-Secret Conspiracies",
-        "title": "Naval Hero Vanished. Why?",
-        "word_count": 108,
-        "hook": "The true fate of England's first naval hero might be hidden behind a veil of royal intrigue and conv...",
-        "score": 9.64,
-        "critique": "This variant excels at building intrigue around a vanished hero, leveraging 'royal intrigue and convenient absences' to create a powerful mystery. Its seamless narrative progression from triumph to disappearance, coupled with a strong questioning CTA, makes it highly engaging and one of the top contenders."
-      },
-      {
-        "variant_id": 4,
-        "angle": "4-Everyday Absurdities",
-        "title": "Vanished: England's First Naval Hero?!",
-        "word_count": 104,
-        "hook": "Imagine winning a monumental battle, becoming a national hero, only to completely disappear from all...",
-        "score": 9.6,
-        "critique": "With its direct address and emphasis on the 'absurd fate,' this script crafts a highly relatable and curious hook around a historical anomaly. The narrative successfully magnifies the inexplicable nature of the hero's disappearance, making it uniquely compelling and a strong second-tier competitor."
-      },
-      {
-        "variant_id": 1,
-        "angle": "1-Tragic Miscalculations",
-        "title": "King's Holy Trip Backfired?!",
-        "word_count": 111,
-        "hook": "A king's pious journey unexpectedly triggered a royal family's power struggle, throwing his kingdom ...",
-        "score": 9.56,
-        "critique": "This script delivers a compelling narrative about a king's well-intentioned actions leading to internal strife, making it a strong contender for historical drama. The title and CTA effectively frame the core question of the king's tragic misjudgment, creating a thought-provoking historical inquiry that ranks highly."
-      },
-      {
-        "variant_id": 3,
-        "angle": "3-Untold Historical Irony",
-        "title": "His Piety Led To Betrayal!",
-        "word_count": 109,
-        "hook": "A mighty king's quest for spiritual salvation ended with betrayal from the very heir he appointed. K...",
-        "score": 9.44,
-        "critique": "This script effectively highlights the central irony of a king's piety leading to personal betrayal, painting a clear picture of internal conflict. While strong, its hook and CTA are slightly less potent than others in terms of driving immediate, intense curiosity, positioning it as a solid but not leading option."
-      }
-    ],
-    "winning_script": {
-      "title": "Royal Secret: Hero Erased?",
-      "text": "The mystery surrounding England's first naval hero might be a royal family's darkest, deliberately buried secret. \u00c6thelstan, King \u00c6thelwulf's eldest son, achieved a monumental victory against the Vikings in eight hundred and fifty, the first recorded sea battle in English history. But then, he completely disappears from historical records, merely \"not recorded afterwards.\" Was his unceremonious vanishing an accident of history, or a deliberate omission? Coming just as his younger brother, \u00c6thelbald, was positioned to take the throne, it suggests a swift, quiet, and very effective cover-up of a royal power struggle or elimination, and that is why people still question:",
-      "score": 9.7,
-      "critique": "This variant stands out by immediately positing a 'darkest, deliberately buried secret,' creating an incredibly potent curiosity gap from the very start. Its strong conspiratorial angle, combined with excellent pacing and a powerful open-loop CTA, makes it the most captivating and the clear winner."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:History",
-    "music_track": "alchemists_tower.mp3",
-    "search_keywords": [
-      "sealed ancient scroll",
-      "shadowy castle walls",
-      "whispering courtier",
-      "burial mound at dusk",
-      "forgotten royal insignia",
-      "archivist discovering secrets"
-    ],
-    "voice_actor": "af_heart (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Morbid or Silly History Facts Theme)"
-  },
-  {
     "id": "run-38447900682",
     "github_run_number": 247,
     "github_run_id": 38447900682,
@@ -3184,7 +3101,7 @@
       "views": 1082,
       "likes": 30,
       "comments": 0,
-      "outlier_multiplier": 1.07
+      "outlier_multiplier": 1.06
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Komodo_dragon",
@@ -4379,7 +4296,7 @@
       "views": 1000,
       "likes": 25,
       "comments": 0,
-      "outlier_multiplier": 0.99
+      "outlier_multiplier": 0.98
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
@@ -5782,7 +5699,7 @@
       "views": 1082,
       "likes": 20,
       "comments": 1,
-      "outlier_multiplier": 1.07
+      "outlier_multiplier": 1.06
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Star-nosed_mole",
@@ -5983,7 +5900,7 @@
       "views": 533,
       "likes": 6,
       "comments": 0,
-      "outlier_multiplier": 0.53
+      "outlier_multiplier": 0.52
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Portuguese_man_o'_war",
@@ -6186,7 +6103,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/MGkgE-H00v0",
     "youtube_stats": {
-      "views": 1259,
+      "views": 1260,
       "likes": 20,
       "comments": 0,
       "outlier_multiplier": 1.24
@@ -6598,7 +6515,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Q_PU7LoGXx4",
     "youtube_stats": {
-      "views": 1041,
+      "views": 1044,
       "likes": 25,
       "comments": 0,
       "outlier_multiplier": 1.03
@@ -6701,10 +6618,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/TGk4Q7MnaR8",
     "youtube_stats": {
-      "views": 1559,
+      "views": 1599,
       "likes": 35,
       "comments": 0,
-      "outlier_multiplier": 1.54
+      "outlier_multiplier": 1.57
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Snow_leopard",
@@ -6804,7 +6721,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Tzb_9y809t8",
     "youtube_stats": {
-      "views": 1146,
+      "views": 1145,
       "likes": 16,
       "comments": 1,
       "outlier_multiplier": 1.13
@@ -6907,7 +6824,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/L8gW9QY7Hk8",
     "youtube_stats": {
-      "views": 1115,
+      "views": 1121,
       "likes": 23,
       "comments": 1,
       "outlier_multiplier": 1.1
@@ -7161,10 +7078,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/MWJMruxF-uY",
     "youtube_stats": {
-      "views": 812,
+      "views": 1021,
       "likes": 16,
       "comments": 0,
-      "outlier_multiplier": 0.8
+      "outlier_multiplier": 1.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Megamouth_shark",
@@ -7264,10 +7181,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/pzwDz1GPfNQ",
     "youtube_stats": {
-      "views": 917,
+      "views": 1039,
       "likes": 9,
       "comments": 0,
-      "outlier_multiplier": 0.9
+      "outlier_multiplier": 1.02
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Horned_lizard",
@@ -7306,6 +7223,31 @@
     "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/47990042719",
     "workflow_type": "DAILY_SHORTS",
     "timestamp": "2026-12-08T04:53:59Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "CANCELLED",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 0.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [],
+    "winning_script": null,
+    "youtube_url": null,
+    "youtube_stats": null,
+    "error_traceback": "Workflow run was cancelled before completion.",
+    "source_url": null,
+    "music_track": null,
+    "search_keywords": [],
+    "voice_actor": "am_fenrir (Kokoro-82M)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine"
+  },
+  {
+    "id": "run-48016102254",
+    "github_run_number": 341,
+    "github_run_id": 48016102254,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/48016102254",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-08T08:04:06Z",
     "category": "Bizarre Biological Superpowers",
     "status": "CANCELLED",
     "generation_mode": "5_VARIANT_TOURNAMENT",
@@ -7394,7 +7336,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Slow_loris",
