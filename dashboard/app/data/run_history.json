@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-38447900682",
-    "github_run_number": 247,
-    "github_run_id": 38447900682,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/38447900682",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-13T18:39:45.267267Z",
-    "category": "Morbid or Silly History Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 3,
-        "angle": "Secret Conspiracies",
-        "title": "Ancient Map Hides Antarctica Secret?",
-        "word_count": 140,
-        "hook": "An ancient map reveals Antarctica's coastline... *without ice.* The Piri Reis Map, meticulously draw...",
-        "score": 9.78,
-        "critique": "With an unparalleled hook and a narrative that masterfully escalates mystery and poses mind-bending possibilities, this variant is the strongest contender, offering maximum intrigue and rewatchability."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Wartime Secrets",
-        "title": "Deaf Codebreakers Won World War Two?!",
-        "word_count": 141,
-        "hook": "The most critical World War Two codebreakers were often deaf, uncovering secrets few others could. I...",
-        "score": 9.65,
-        "critique": "This script presents a highly counter-intuitive and compelling historical secret, leveraging a strong hook and a clear explanation of 'why' to create a powerful, informative narrative that ranks second in overall impact."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Untold Historical Irony",
-        "title": "Unbreakable Wall, Unbreakable Prison?",
-        "word_count": 144,
-        "hook": "The Walls of Monts\u00e9gur, a Cathar stronghold in thirteenth-century France, were famously impregnable,...",
-        "score": 9.5,
-        "critique": "This variant delivers a strong paradox right from the hook and maintains excellent narrative tension by showing how a strength became a fatal flaw, making it a compelling historical irony piece ranking third overall."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Bizarre Laws",
-        "title": "Drunk AND Cow? Jail Time!",
-        "word_count": 138,
-        "hook": "In one ancient English town, being drunk with a cow was a crime punishable by law. Imagine yourself ...",
-        "score": 9.21,
-        "critique": "The 'bizarre law' angle and title are fantastic attention-grabbers, though the script's narrative arc is more anecdotal explanation than escalating conflict, positioning it solidly in the middle of the pack."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Everyday Absurdities",
-        "title": "Human Alarm Clocks Were REAL!",
-        "word_count": 157,
-        "hook": "Imagine being paid to tap on windows with a stick every morning, come rain or shine, through thick f...",
-        "score": 9.19,
-        "critique": "While the title and hook are engaging, the script functions more as a vivid description of an unusual job than a narrative with escalating conflict, placing it towards the lower end of this highly competitive lineup."
-      }
-    ],
-    "winning_script": {
-      "title": "Ancient Map Hides Antarctica Secret?",
-      "text": "An ancient map reveals Antarctica's coastline... *without ice.* The Piri Reis Map, meticulously drawn in fifteen nineteen by an Ottoman admiral, depicts coastlines eerily similar to Antarctica, thousands of years before its official discovery by Europeans. What's more baffling, the map shows regions of Antarctica's Queen Maud Land completely free of ice, a geographical condition last seen over ten thousand years ago, long before any known human civilization could possibly have accurately charted such lands. This profound geographical anomaly suggests either a highly forgotten ancient civilization once possessed remarkably advanced cartography, or that Piri Reis somehow accessed lost knowledge from a vast, perhaps suppressed, historical library dating back to a truly ancient epoch. The map remains a tantalizing enigma, hinting at a truly hidden past and a secret, unknown understanding of our world. And that is why people still question:",
-      "score": 9.78,
-      "critique": "With an unparalleled hook and a narrative that masterfully escalates mystery and poses mind-bending possibilities, this variant is the strongest contender, offering maximum intrigue and rewatchability."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://www.worldhistory.org/",
-    "music_track": "grave_matters.mp3",
-    "search_keywords": [
-      "ancient map",
-      "navigation instruments",
-      "library scrolls",
-      "icy landscape",
-      "forgotten ruins",
-      "hidden symbols"
-    ],
-    "voice_actor": "af_heart (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Morbid or Silly History Facts Theme)"
-  },
-  {
     "id": "run-38594809499",
     "github_run_number": 248,
     "github_run_id": 38594809499,
@@ -7360,6 +7277,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThis wide-eyed primate carries a lethal biochemical weapon synthesized directly on its own fur. The nocturnal slow loris licks a sweat gland located on its arm, mixing the oily secretion with its saliva to activate a toxic cocktail unique among all primates.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/v18qLnl_sRg\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Venomous Primate Armed With Toxic Sweat \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-48252952084",
+    "github_run_number": 343,
+    "github_run_id": 48252952084,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/48252952084",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-09T07:41:45.562566Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 3,
+        "angle": "Parasitic Body Snatchers",
+        "title": "Why This Giant Spider Hides in Your Bananas",
+        "word_count": 84,
+        "hook": "Termite mounds and domestic homes become lethal ambush chambers when Brazilian wandering spiders mov...",
+        "score": 9.65,
+        "critique": "Excels with an intensely relatable, high-stakes hook coupled to an irresistible title that taps directly into everyday primal fear. The narrative maintains flawless escalation through real-world microhabitats, concluding on an exceptionally clean and seamless loop transition."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Neural Host Hijacking",
+        "title": "The Jungle Murderess That Doesn't Spin Webs",
+        "word_count": 87,
+        "hook": "Armed wandering spiders dominate the pitch-black South American jungle as relentless nocturnal execu...",
+        "score": 9.4,
+        "critique": "Delivers an evocative, punchy opening hook and balances rich biomechanical anatomical details with strong pacing throughout. The ending seamlessly cycles back into the opening subject, held back only by a slightly less organic connection at the exact looping seam."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Lethal Neurotoxin Cocktail",
+        "title": "The Heaviest Hunting Spider on Earth",
+        "word_count": 85,
+        "hook": "Eighteen-centimeter wandering murderess spiders roam South America wielding the heaviest bodies in t...",
+        "score": 9.25,
+        "critique": "Features formidable biological metrics right from the first syllable and covers the distinction between nocturnal wandering and diurnal refuge effectively. The loop transition is smooth and natural, though the title lacks the distinct viral intrigue of Variant 3."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Chemical Warfare",
+        "title": "The Armed Spider That Never Retreats",
+        "word_count": 84,
+        "hook": "Medically significant armed spiders enforce absolute biological terror across Central and South Amer...",
+        "score": 8.8,
+        "critique": "Contains excellent taxonomic and physical descriptions of carapace patterns and ctenid threat posture. However, the opening relies on hyperbolic exposition ('absolute biological terror') rather than immediate, sensory-driven action."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Biochemical Mind Control",
+        "title": "The Swaying Spider That Terrifies the Amazon",
+        "word_count": 83,
+        "hook": "Psychological intimidation reaches terrifying heights when the armed spider unleashes its swaying th...",
+        "score": 8.55,
+        "critique": "Features accurate historical taxonomy and vivid threat display mechanics, but suffers from an overly abstract, essay-like opening sentence that lacks visceral punch. The loop transition works grammatically, though the pacing feels somewhat slowed by conceptual phrasing."
+      }
+    ],
+    "winning_script": {
+      "title": "Why This Giant Spider Hides in Your Bananas",
+      "text": "Termite mounds and domestic homes become lethal ambush chambers when Brazilian wandering spiders move inside. Rather than spinning a traditional web, Phoneutria nigriventer actively prowls northern South America after dark and commandeers sheltered microhabitats by day. It slips beneath fallen logs, bromeliads, and commercial banana plants, camouflaged by dark dorsal carapace stripes. Dense scopulae hairs on its pedipalps provide flawless grip as it invades dark, moist human settlements during its mating season from April to June. Unwary victims stumble into occupied shelters unaware that:",
+      "score": 9.65,
+      "critique": "Excels with an intensely relatable, high-stakes hook coupled to an irresistible title that taps directly into everyday primal fear. The narrative maintains flawless escalation through real-world microhabitats, concluding on an exceptionally clean and seamless loop transition."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/aZQTpMChN_I",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Brazilian_wandering_spider",
+    "music_track": "tech_house_pulse.mp3",
+    "search_keywords": [
+      "tropical banana plant leaves",
+      "spider hiding under log",
+      "termite mound tropical forest",
+      "spider crawling wooden wall",
+      "rainforest bromeliad plant macro",
+      "giant spider macro legs",
+      "amazon jungle floor soil",
+      "spider stalking through shadows"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "Termite mounds and domestic homes become lethal ambush chambers when Brazilian wandering spiders move inside.\n\nRather than spinning a traditional web, Phoneutria nigriventer actively prowls northern South America after dark and commandeers sheltered microhabitats by day.\n\nWatch t",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nTermite mounds and domestic homes become lethal ambush chambers when Brazilian wandering spiders move inside. Rather than spinning a traditional web, Phoneutria nigriventer actively prowls northern South America after dark and commandeers sheltered microhabitats by day.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/aZQTpMChN_I\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Why This Giant Spider Hides in Your Bananas \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
