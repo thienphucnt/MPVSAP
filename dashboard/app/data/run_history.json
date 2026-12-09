@@ -1,79 +1,5 @@
 [
   {
-    "id": "run-38157292267",
-    "github_run_number": 245,
-    "github_run_id": 38157292267,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/38157292267",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-11T16:56:53.620081Z",
-    "category": "Morbid or Silly History Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 4,
-        "angle": "Forgotten Cover-Ups",
-        "title": "The Dreadnought's Hidden Shame",
-        "word_count": 128,
-        "hook": "A one hundred million dollar warship, Germany's dreadnought S.M.S. Helgoland, built for dominance, m...",
-        "score": 9.58,
-        "critique": "With an incredibly potent title and a hook that immediately introduces mystery and potential scandal, this script masterfully creates a strong curiosity gap. The narrative builds excellent suspense around a 'forgotten cover-up,' leading to a highly engaging open-ended conclusion."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Untold Historical Irony",
-        "title": "Naval Giant's Shocking Boredom",
-        "word_count": 137,
-        "hook": "A one hundred million dollar warship, Germany's dreadnought S.M.S. Helgoland, was engineered for unp...",
-        "score": 9.54,
-        "critique": "This script boasts a strong hook contrasting immense power with surprising inactivity, captured perfectly by its punchy title. Its narrative expertly highlights the irony of unutilized might, setting up a compelling open loop for further exploration."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Bizarre Laws",
-        "title": "The Official History Lie",
-        "word_count": 129,
-        "hook": "Imagine a past where the very recounting of history was subject to official decree, legally demandin...",
-        "score": 8.94,
-        "critique": "The script presents an intriguing 'what if' scenario about officially mandated historical narratives with a provocative title. While effective, the initial 'imagine a past where' hook feels slightly less direct and common than other variants."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Everyday Absurdities",
-        "title": "Ancient Eras Erased By Memory",
-        "word_count": 130,
-        "hook": "Entire eras of human experience could vanish from memory, not by conflict or catastrophe, but by the...",
-        "score": 8.7,
-        "critique": "This variant offers a thought-provoking angle on the fragility of pre-academic history and the loss of knowledge. However, its hook is more contemplative than immediately shocking, and the narrative has less inherent conflict compared to the dreadnought-focused options."
-      }
-    ],
-    "winning_script": {
-      "title": "The Dreadnought's Hidden Shame",
-      "text": "A one hundred million dollar warship, Germany's dreadnought S.M.S. Helgoland, built for dominance, mysteriously saw shockingly limited action during World War One. Its powerful thirty point five centimeter guns were mostly silent. Launched in one thousand nine hundred nine, this pinnacle of naval engineering seemed destined for glory. Yet, official records downplayed its inactivity, perhaps to protect national morale or high-ranking reputations. Was it strategic cowardice, a series of failed secret missions, or simply gross incompetence that prevented this formidable vessel from engaging Britain\u2019s Royal Navy more aggressively? The truth of its underutilization, shrouded in wartime secrecy, became a forgotten cover-up. Historians now comb through fragmented evidence, searching for answers, compelling naval historians to tirelessly search for the true, forgotten reasons why this formidable dreadnought ultimately achieved so...",
-      "score": 9.58,
-      "critique": "With an incredibly potent title and a hook that immediately introduces mystery and potential scandal, this script masterfully creates a strong curiosity gap. The narrative builds excellent suspense around a 'forgotten cover-up,' leading to a highly engaging open-ended conclusion."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:History",
-    "music_track": "grave_matters.mp3",
-    "search_keywords": [
-      "vintage battleship",
-      "smoke on water",
-      "naval officer",
-      "old battle maps",
-      "sealed documents",
-      "stormy sky"
-    ],
-    "voice_actor": "af_heart (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Morbid or Silly History Facts Theme)"
-  },
-  {
     "id": "run-38304618610",
     "github_run_number": 246,
     "github_run_id": 38304618610,
@@ -7397,5 +7323,107 @@
     "voice_actor": "am_fenrir (Kokoro-82M)",
     "visual_asset_types": "Salience-Zoomed 4K Clips",
     "ass_subtitle_engine": "FFmpeg ASS Engine"
+  },
+  {
+    "id": "run-48207463550",
+    "github_run_number": 342,
+    "github_run_id": 48207463550,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/48207463550",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-09T01:51:59.795410Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Chemical Warfare",
+        "title": "The Venomous Primate Armed With Toxic Sweat",
+        "word_count": 90,
+        "hook": "This wide-eyed primate carries a lethal biochemical weapon synthesized directly on its own fur. The ...",
+        "score": 9.55,
+        "critique": "Variant 1 delivers an exceptional declarative hook with vivid, visceral imagery and perfectly captures the biomechanical reality of brachial gland activation and intrasexual combat. Its pacing is rapid and dense within the ideal word count, flowing naturally into a clean, seamless audio loop back to the opening statement."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Neural Host Hijacking",
+        "title": "The Venomous Primate With a Deadly Secretion",
+        "word_count": 85,
+        "hook": "Why is this big-eyed primate the only member of its order packing venom? The nocturnal slow loris co...",
+        "score": 8.85,
+        "critique": "This variant achieves an exceptionally clever question-based loop where the final setup phrase bridges seamlessly into the opening line. However, the opening question itself is slightly more conventional and less viscerally arresting than the direct declarative shock of Variant 1."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Biochemical Mind Control",
+        "title": "The Toxic Primate That Paralyzes Its Rivals",
+        "word_count": 87,
+        "hook": "How does a seemingly defenseless forest primate enforce absolute territorial domination? The nocturn...",
+        "score": 7.6,
+        "critique": "The script features solid descriptions of the activation process, but its claim of paralysis overstates the venom's physiological effects, which primarily cause severe necrosis and anaphylactic shock. Additionally, ending on 'where:' creates a jarring grammatical clash when looping into the opening question."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Zombie Behavior Manipulation",
+        "title": "The Living Statue That Freezes When Hunted",
+        "word_count": 88,
+        "hook": "What happens when a nocturnal predator stalks an animal that instantly turns into stone? When threat...",
+        "score": 7.4,
+        "critique": "Focusing on thanatosis and crypsis provides an interesting angle, accurately citing known predators like hawk-eagles. Nevertheless, the pacing drags in the middle and the dangling relative clause 'where:' fails to connect cleanly back to the opening question hook."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Parasitic Body Snatchers",
+        "title": "The Pincer Predator Lurking in the Canopy",
+        "word_count": 86,
+        "hook": "Can an innocent-looking primate morph into a lethal arboreal clamp? The nocturnal slow loris possess...",
+        "score": 7.15,
+        "critique": "Framing the slow loris as a predatory pincer trap misses the core biological fascination of its unique chemical defenses. The narrative feels disjointed between grasping locomotion and venom delivery, while the terminal connector fails to loop fluidly into the rhetorical question."
+      }
+    ],
+    "winning_script": {
+      "title": "The Venomous Primate Armed With Toxic Sweat",
+      "text": "This wide-eyed primate carries a lethal biochemical weapon synthesized directly on its own fur. The nocturnal slow loris licks a sweat gland located on its arm, mixing the oily secretion with its saliva to activate a toxic cocktail unique among all primates. Containing compounds related to cat allergens, this venomous mixture turns a bite into a punishing strike used primarily against rival males during ferocious territorial disputes. Encroaching intruders face agonizing punctures from an arboreal creature moving silently through the canopy, leaving rival fighters overwhelmed by an evolutionary weapon where:",
+      "score": 9.55,
+      "critique": "Variant 1 delivers an exceptional declarative hook with vivid, visceral imagery and perfectly captures the biomechanical reality of brachial gland activation and intrasexual combat. Its pacing is rapid and dense within the ideal word count, flowing naturally into a clean, seamless audio loop back to the opening statement."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/v18qLnl_sRg",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Slow_loris",
+    "music_track": "cyber_drift_phonk.mp3",
+    "search_keywords": [
+      "slow loris night branch",
+      "primate licking arm gland",
+      "slow loris glowing eyes",
+      "rainforest canopy nocturnal",
+      "primate sharp teeth macro",
+      "tropical jungle mist night",
+      "slow loris crawling slow",
+      "forest canopy foliage dark"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "This wide-eyed primate carries a lethal biochemical weapon synthesized directly on its own fur.\n\nThe nocturnal slow loris licks a sweat gland located on its arm, mixing the oily secretion with its saliva to activate a toxic cocktail unique among all primates.\n\nWatch the 35s break",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThis wide-eyed primate carries a lethal biochemical weapon synthesized directly on its own fur. The nocturnal slow loris licks a sweat gland located on its arm, mixing the oily secretion with its saliva to activate a toxic cocktail unique among all primates.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/v18qLnl_sRg\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Venomous Primate Armed With Toxic Sweat \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
   }
 ]
