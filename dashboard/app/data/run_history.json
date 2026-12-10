@@ -1,79 +1,5 @@
 [
   {
-    "id": "run-38594809499",
-    "github_run_number": 248,
-    "github_run_id": 38594809499,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/38594809499",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-14T16:12:07.227344Z",
-    "category": "Morbid or Silly History Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 4,
-        "angle": "Wartime Secrets",
-        "title": "The Corpse That Won a War!",
-        "word_count": 119,
-        "hook": "During World War Two, a dead body delivered a message that completely fooled Adolf Hitler's high com...",
-        "score": 9.9,
-        "critique": "This script is a masterclass in immediate engagement, boasting an exceptionally audacious hook and a title that instantly demands attention. The narrative is tightly paced and the strategic loop CTA solidifies its position as the most click-worthy and memorable of the group."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Forgotten Cover-Ups",
-        "title": "Rome's Erased Emperors Exposed!",
-        "word_count": 123,
-        "hook": "Imagine being so hated, an entire empire decided you never even existed. Ancient Rome practiced \"Dam...",
-        "score": 9.75,
-        "critique": "This variant excels with an incredibly unique historical concept and a brilliantly intriguing hook that immediately captures attention. The seamless loop CTA perfectly reinforces the central mystery, making it a truly standout entry."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Tragic Miscalculations",
-        "title": "Canal of Death: France's Fatal Error!",
-        "word_count": 128,
-        "hook": "France tried to carve a canal through a continent, but instead carved an early grave for twenty-two ...",
-        "score": 9.6,
-        "critique": "The script powerfully conveys human cost and tragic miscalculation, driven by a highly impactful hook and title. Its narrative is strong, though the CTA is slightly more atmospheric than directly inquisitive, placing it just behind the top contenders."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Untold Historical Irony",
-        "title": "Venice's Self-Inflicted Doom!",
-        "word_count": 121,
-        "hook": "Venice thought they'd secured endless wealth, but their greed set a trap for their own empire. In 12...",
-        "score": 9.45,
-        "critique": "This variant delivers a compelling narrative of historical irony with a well-crafted hook and title synergy. While strong, its core conflict feels slightly less immediate than other candidates, leading to a fractional dip in overall punch."
-      }
-    ],
-    "winning_script": {
-      "title": "The Corpse That Won a War!",
-      "text": "During World War Two, a dead body delivered a message that completely fooled Adolf Hitler's high command. In one of history's most audacious deceptions, the British undertook 'Operation Mincemeat.' In 1943, intelligence officers obtained a corpse, dressed him as fictional 'Major William Martin' of the Royal Marines, and planted meticulously forged secret documents on his person. These papers falsely suggested Allied invasion targets for Greece and Sardinia, not Sicily, the true objective. The body was then released off the Spanish coast, where it was discovered and the documents passed to German intelligence. This elaborate ruse convinced Hitler to divert crucial troops, critically weakening Sicily's defenses and ensuring a far less bloody Allied invasion... which makes military strategists still study:",
-      "score": 9.9,
-      "critique": "This script is a masterclass in immediate engagement, boasting an exceptionally audacious hook and a title that instantly demands attention. The narrative is tightly paced and the strategic loop CTA solidifies its position as the most click-worthy and memorable of the group."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://www.worldhistory.org/",
-    "music_track": "grave_matters.mp3",
-    "search_keywords": [
-      "vintage maps",
-      "naval charts",
-      "old military uniform",
-      "spy documents",
-      "coastline",
-      "wartime briefing room"
-    ],
-    "voice_actor": "af_heart (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Morbid or Silly History Facts Theme)"
-  },
-  {
     "id": "run-38764014217",
     "github_run_number": 249,
     "github_run_id": 38764014217,
@@ -7380,6 +7306,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nTermite mounds and domestic homes become lethal ambush chambers when Brazilian wandering spiders move inside. Rather than spinning a traditional web, Phoneutria nigriventer actively prowls northern South America after dark and commandeers sheltered microhabitats by day.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/aZQTpMChN_I\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "Why This Giant Spider Hides in Your Bananas \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-48485245734",
+    "github_run_number": 344,
+    "github_run_id": 48485245734,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/48485245734",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-10T06:15:29.351260Z",
+    "category": "Deep Sea & Prehistoric Survivors",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Abyssal Zone Nightmares",
+        "title": "Largest Leg Span in the Ocean",
+        "word_count": 89,
+        "hook": "The Japanese giant spider crab commands a massive leg span of three point seven five meters across t...",
+        "score": 9.62,
+        "critique": "Delivers an exceptional 89-word biomechanical escalation depicting the crab tearing and grafting living sponges directly onto its carapace. The loop transition flows seamlessly back into the opening hook with flawless grammatical and narrative cohesion."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Crushing Pressure Adaptations",
+        "title": "Dangerous 100-Minute Molting Process",
+        "word_count": 80,
+        "hook": "An armored exoskeleton protects the Japanese giant spider crab from fierce ocean predators like octo...",
+        "score": 8.85,
+        "critique": "Features a high-stakes, suspenseful narrative centered on the crab's vulnerable 100-minute molting process. However, the opening line is somewhat generic compared to the visceral, active imagery of Variant 1."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Bioluminescent Lures",
+        "title": "How Giant Crabs Disguise Themselves",
+        "word_count": 82,
+        "hook": "Slender chelipeds allow the Japanese giant spider crab to decorate its own exoskeleton with living o...",
+        "score": 8.4,
+        "critique": "Provides strong biomechanical detail on decoration behavior, but opens from a passive anatomical standpoint rather than a high-impact hook. The title is also slightly mundane compared to the more arresting titles in the lineup."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Prehistoric Living Fossils",
+        "title": "Prehistoric Giant Still Survives",
+        "word_count": 81,
+        "hook": "The Japanese giant spider crab is the sole surviving member of the ancient genus Macrocheira. While ...",
+        "score": 7.65,
+        "critique": "Bogged down by dry taxonomic cataloging of extinct species that stalls pacing and retention. While factually accurate, it lacks visceral biomechanical tension and has an academic rather than captivating tone."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Alien Ocean Anatomy",
+        "title": "Ocean Monster With Massive Claws",
+        "word_count": 83,
+        "hook": "Does any living arthropod on Earth possess longer limbs than the giant Japanese spider crab? Reachin...",
+        "score": 7.1,
+        "critique": "Relies on a weak rhetorical question hook and stumbles into a disjointed list of anatomical traits like pleopods and larvae. The final transition also fails to connect smoothly back into the opening question."
+      }
+    ],
+    "winning_script": {
+      "title": "Largest Leg Span in the Ocean",
+      "text": "The Japanese giant spider crab commands a massive leg span of three point seven five meters across the dark ocean floor. To shield its nineteen kilogram body from octopus attacks, this colossal marine arthropod tears live sponges and worm tubes from substrate using slender chelipeds, carefully shaping them with mouthparts before bonding them directly onto its bumpy armored carapace. These attached living organisms regenerate and colonize the shell, transforming a gentle giant into a living piece of camouflaged ocean reef. Predators pass right over this disguised titan without realizing:",
+      "score": 9.62,
+      "critique": "Delivers an exceptional 89-word biomechanical escalation depicting the crab tearing and grafting living sponges directly onto its carapace. The loop transition flows seamlessly back into the opening hook with flawless grammatical and narrative cohesion."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/NqyqCvj5TUg",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Japanese_spider_crab",
+    "music_track": "dark_space_abyss.mp3",
+    "search_keywords": [
+      "japanese spider crab",
+      "deep sea floor",
+      "giant crab claws",
+      "ocean bottom marine life",
+      "marine camouflage",
+      "underwater reef",
+      "sea sponge macro",
+      "deep sea creature"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)",
+    "social_posts": {
+      "x_post": "The Japanese giant spider crab commands a massive leg span of three point seven five meters across the dark ocean floor.\n\nTo shield its nineteen kilogram body from octopus attacks, this colossal marine arthropod tears live sponges and worm tubes from substrate using slender cheli",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThe Japanese giant spider crab commands a massive leg span of three point seven five meters across the dark ocean floor. To shield its nineteen kilogram body from octopus attacks, this colossal marine arthropod tears live sponges and worm tubes from substrate using slender chelipeds, carefully shaping them with mouthparts before bonding them directly onto its bumpy armored carapace.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/NqyqC",
+      "youtube_community_poll": {
+        "question": "Largest Leg Span in the Ocean \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
