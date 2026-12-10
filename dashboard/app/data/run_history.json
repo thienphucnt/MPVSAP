@@ -2851,7 +2851,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/t1Ms4857TLY",
     "youtube_stats": {
-      "views": 1119,
+      "views": 1120,
       "likes": 15,
       "comments": 0,
       "outlier_multiplier": 1.1
@@ -3121,7 +3121,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/BVT7pQvHbpI",
     "youtube_stats": {
-      "views": 397,
+      "views": 399,
       "likes": 11,
       "comments": 0,
       "outlier_multiplier": 0.39
@@ -6667,10 +6667,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/L8gW9QY7Hk8",
     "youtube_stats": {
-      "views": 1122,
+      "views": 1132,
       "likes": 23,
       "comments": 1,
-      "outlier_multiplier": 1.1
+      "outlier_multiplier": 1.11
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Pufferfish",
@@ -6770,7 +6770,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/7MAcR1aUTps",
     "youtube_stats": {
-      "views": 1015,
+      "views": 1016,
       "likes": 12,
       "comments": 0,
       "outlier_multiplier": 1.0
@@ -7024,7 +7024,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/pzwDz1GPfNQ",
     "youtube_stats": {
-      "views": 1039,
+      "views": 1040,
       "likes": 9,
       "comments": 0,
       "outlier_multiplier": 1.02
@@ -7177,10 +7177,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/v18qLnl_sRg",
     "youtube_stats": {
-      "views": 175,
+      "views": 195,
       "likes": 4,
       "comments": 1,
-      "outlier_multiplier": 0.17
+      "outlier_multiplier": 0.19
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Slow_loris",
@@ -7280,10 +7280,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/aZQTpMChN_I",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 233,
+      "likes": 5,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.23
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Brazilian_wandering_spider",
@@ -7385,7 +7385,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Japanese_spider_crab",
