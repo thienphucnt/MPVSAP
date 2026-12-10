@@ -6481,7 +6481,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Tzb_9y809t8",
     "youtube_stats": {
-      "views": 1147,
+      "views": 1148,
       "likes": 16,
       "comments": 1,
       "outlier_multiplier": 1.13
@@ -7094,7 +7094,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/v18qLnl_sRg",
     "youtube_stats": {
-      "views": 195,
+      "views": 196,
       "likes": 4,
       "comments": 1,
       "outlier_multiplier": 0.19
@@ -7197,7 +7197,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/aZQTpMChN_I",
     "youtube_stats": {
-      "views": 233,
+      "views": 235,
       "likes": 5,
       "comments": 0,
       "outlier_multiplier": 0.23
@@ -7300,10 +7300,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/NqyqCvj5TUg",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 1012,
+      "likes": 23,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 1.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Japanese_spider_crab",
@@ -7405,7 +7405,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Cookiecutter_shark",
