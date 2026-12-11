@@ -6672,10 +6672,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/MWJMruxF-uY",
     "youtube_stats": {
-      "views": 1021,
+      "views": 1022,
       "likes": 16,
       "comments": 0,
-      "outlier_multiplier": 1.0
+      "outlier_multiplier": 1.01
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Megamouth_shark",
@@ -7031,10 +7031,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/aZQTpMChN_I",
     "youtube_stats": {
-      "views": 258,
+      "views": 265,
       "likes": 5,
       "comments": 0,
-      "outlier_multiplier": 0.25
+      "outlier_multiplier": 0.26
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Brazilian_wandering_spider",
@@ -7237,10 +7237,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/RLZAW1qtfEI",
     "youtube_stats": {
-      "views": 594,
-      "likes": 16,
+      "views": 601,
+      "likes": 17,
       "comments": 0,
-      "outlier_multiplier": 0.58
+      "outlier_multiplier": 0.59
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Cookiecutter_shark",
@@ -7340,10 +7340,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/4-ffQSAJlRY",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 238,
+      "likes": 8,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.23
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
@@ -7445,7 +7445,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Sea_cucumber",
