@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-38925797971",
-    "github_run_number": 250,
-    "github_run_id": 38925797971,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/38925797971",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-16T15:44:23.134721Z",
-    "category": "Exciting Tech Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Economic Disruption",
-        "title": "Energy Is Now FREE?!",
-        "word_count": 95,
-        "hook": "The world's energy markets imploded overnight, instantly rendering trillions in infrastructure worth...",
-        "score": 9.74,
-        "critique": "This script masterfully crafts an immediate, universally impactful scenario of economic collapse due to free energy, ensuring high hook strength and narrative retention. Its punchy title, 'Energy Is Now FREE?!', combined with a seamless loop CTA, positions it as the most compelling and broadly appealing content amongst the candidates."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Accidental Inventions",
-        "title": "Earth's Core Is SPEAKING?!",
-        "word_count": 96,
-        "hook": "The deep space gravitational wave observatory wasn't scanning the cosmos; it was listening to Earth'...",
-        "score": 9.72,
-        "critique": "This script excels with its profoundly mysterious premise of Earth's core communicating, boasting an exceptionally strong and evocative title. However, its narrative, while intellectually stimulating, might resonate slightly less broadly than narratives with more immediate, tangible global disruption."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Cyber Security Anomalies",
-        "title": "Defense System Attacks Earth!",
-        "word_count": 90,
-        "hook": "The global planetary defense network, meant to protect us, suddenly turned on humanity. A routine so...",
-        "score": 9.66,
-        "critique": "The script effectively delivers a high-stakes, immediate crisis with a strong hook about a defense system turning hostile, leveraging deep-seated fears about technology. While very engaging, the 'localized devastation' detail slightly undercuts the global impact compared to other variants' universal implications."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Dangerous Breakthroughs",
-        "title": "Earth's Deadly Hum Unlocked!",
-        "word_count": 98,
-        "hook": "A new medical frequency, designed to heal at a cellular level, is unknowingly vibrating Earth's core...",
-        "score": 9.6,
-        "critique": "While offering a unique and intriguing premise of a medical frequency causing planetary destruction, its initial impact is slightly less visceral compared to some top contenders. The title 'Earth's Deadly Hum Unlocked!' is strong, effectively mirroring the script's escalating geological instability."
-      },
-      {
-        "variant_id": 5,
-        "angle": "AI Frontier Paradox",
-        "title": "AI Unveils Reality's Bug!",
-        "word_count": 90,
-        "hook": "The ultimate knowledge-gathering AI suddenly consumed itself, trapped by reality's fundamental flaws...",
-        "score": 9.56,
-        "critique": "This variant presents a highly intellectual and thought-provoking paradox concerning AI encountering reality's fundamental flaws, underscored by a very clever title. Its abstract nature, however, may lead to slightly less immediate engagement and narrative urgency compared to more tangible, globally catastrophic scenarios."
-      }
-    ],
-    "winning_script": {
-      "title": "Energy Is Now FREE?!",
-      "text": "The world's energy markets imploded overnight, instantly rendering trillions in infrastructure worthless. What began as an academic experiment in quantum entanglement for secure data transmission unexpectedly discovered a universal, resonant frequency. This frequency, when amplified, allowed for direct, free energy transfer between any two points on Earth, bypassing power lines, fuel cells, and even solar arrays. Entire economies built on energy generation collapsed, triggering unprecedented global shifts. Humanity scrambled to redefine value in a world where the most fundamental resource was suddenly limitless and unowned, transforming society completely. This radical shift presented a terrifying question:",
-      "score": 9.74,
-      "critique": "This script masterfully crafts an immediate, universally impactful scenario of economic collapse due to free energy, ensuring high hook strength and narrative retention. Its punchy title, 'Energy Is Now FREE?!', combined with a seamless loop CTA, positions it as the most compelling and broadly appealing content amongst the candidates."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Emerging_technologies",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "quantum energy field",
-      "city blackout",
-      "economic charts falling",
-      "abandoned power plant",
-      "glowing energy transfer",
-      "global communication network"
-    ],
-    "voice_actor": "am_puck (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Exciting Tech Facts Theme)"
-  },
-  {
     "id": "run-39041147794",
     "github_run_number": 251,
     "github_run_id": 39041147794,
@@ -7429,6 +7346,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nA fifty-centimeter abyssal phantom routinely takes bites out of apex great white sharks and nuclear submarines. Rising from depths of three point seven kilometers, the cookiecutter shark employs bioluminescent counterillumination to vanish, leaving only a dark collar mimicking a tiny fish silhouette.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/RLZAW1qtfEI\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Abyssal Parasite That Bites Submarines \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-48740777509",
+    "github_run_number": 346,
+    "github_run_id": 48740777509,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/48740777509",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-11T08:03:21.954722Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 3,
+        "angle": "3-Physics-Defying Anatomy",
+        "title": "The Insect With Rocket Engines Built Inside",
+        "word_count": 88,
+        "hook": "This tiny ground beetle utilizes actual dual-stage liquid propulsion to blast attacking enemies with...",
+        "score": 9.65,
+        "critique": "Outstanding script featuring precise scientific details like one-fifth liquid vaporization and entrance-valve mechanics paired with an incredible dual-stage liquid propulsion hook. It secures the top ranking with a perfectly seamless, grammatically flawless loop back to the opening statement."
+      },
+      {
+        "variant_id": 5,
+        "angle": "5-Evolutionary Cheat Codes",
+        "title": "Evolution Created a Chemical Bomb Beetle",
+        "word_count": 87,
+        "hook": "Evolution equipped this ground beetle with a natural chemical weapon capable of melting rival insect...",
+        "score": 9.3,
+        "critique": "Presents strong evolutionary positioning with a maneuverable tip detail and smooth narrative pacing. It ranks just behind Variant 3 because 'melting rival insects alive' leans slightly into sensationalized exaggeration."
+      },
+      {
+        "variant_id": 4,
+        "angle": "4-Microscopic Titans",
+        "title": "The Tiny Beetle Wielding Boiling Artillery",
+        "word_count": 92,
+        "hook": "A nocturnal predator measuring less than an inch can unleash twenty rounds of scalding acid to insta...",
+        "score": 9.05,
+        "critique": "Maintains rapid escalation and an effective auditory shock open loop. It falls slightly behind Variant 3 due to a minor scientific misnomer labeling quinone secretions as 'scalding acid'."
+      },
+      {
+        "variant_id": 1,
+        "angle": "1-Cellular Regeneration",
+        "title": "The Beetle That Built Internal Shields",
+        "word_count": 85,
+        "hook": "What allows a tiny ground beetle to detonate boiling chemicals inside its own body without disintegr...",
+        "score": 8.8,
+        "critique": "Features excellent biomechanical clarity detailing valve closures and enzymatic pressure. However, it ranks below Variant 3 because the ending phrase leads awkwardly into the opening question when looped."
+      },
+      {
+        "variant_id": 2,
+        "angle": "2-Biological Immortality",
+        "title": "Nature's Unkillable Armored Chemist",
+        "word_count": 90,
+        "hook": "Can a small insect survive lethal predator attacks by firing boiling chemical bombs directly from it...",
+        "score": 8.4,
+        "critique": "Delivers solid biological pacing regarding the internal combustion chamber mechanism. It places lowest among the candidates due to a weak question hook and an ungrammatical loop transition back to the start."
+      }
+    ],
+    "winning_script": {
+      "title": "The Insect With Rocket Engines Built Inside",
+      "text": "This tiny ground beetle utilizes actual dual-stage liquid propulsion to blast attacking enemies with superheated gas. The bombardier beetle keeps hydroquinone solution and hydrogen peroxide separated inside thin-walled reservoirs. The moment danger strikes, abdominal muscles force these liquids into a reinforced reaction vestibule containing special decomposition catalysts. Catalase and peroxidase enzymes violently oxidize the hydroquinones, boiling one fifth of the liquid instantly to one hundred degrees Celsius. Internal pressure forces the entrance valves shut while driving a high-velocity, foul-smelling chemical stream outward with a popping sound, demonstrating how:",
+      "score": 9.65,
+      "critique": "Outstanding script featuring precise scientific details like one-fifth liquid vaporization and entrance-valve mechanics paired with an incredible dual-stage liquid propulsion hook. It secures the top ranking with a perfectly seamless, grammatically flawless loop back to the opening statement."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/4-ffQSAJlRY",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
+    "music_track": "deep_void_drone.mp3",
+    "search_keywords": [
+      "beetle abdominal valve",
+      "bombardier beetle firing",
+      "macro beetle optics",
+      "grassland ground insect",
+      "chemical spray macro",
+      "predator spider encounter",
+      "temperate forest floor",
+      "beetle defense spray"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "This tiny ground beetle utilizes actual dual-stage liquid propulsion to blast attacking enemies with superheated gas.\n\nThe bombardier beetle keeps hydroquinone solution and hydrogen peroxide separated inside thin-walled reservoirs.\n\nWatch the 35s breakdown: https://www.youtube.co",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThis tiny ground beetle utilizes actual dual-stage liquid propulsion to blast attacking enemies with superheated gas. The bombardier beetle keeps hydroquinone solution and hydrogen peroxide separated inside thin-walled reservoirs.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/4-ffQSAJlRY\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Insect With Rocket Engines Built Inside \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
