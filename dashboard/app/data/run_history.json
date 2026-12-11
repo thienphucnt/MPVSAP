@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-39041147794",
-    "github_run_number": 251,
-    "github_run_id": 39041147794,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/39041147794",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-17T14:36:07.247585Z",
-    "category": "Exciting Tech Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 3,
-        "angle": "AI Frontier Paradox",
-        "title": "AI: Smart or Just Mimicking?",
-        "word_count": 110,
-        "hook": "A I is generating text and images so real, but does it truly understand anything, or just mimic us? ...",
-        "score": 9.95,
-        "critique": "This script is a masterclass in current relevance, delivering an immediate and profound philosophical paradox that deeply engages the audience. Its title and loop CTA are perfectly aligned with the central theme, creating an exceptionally cohesive and thought-provoking piece."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Dangerous Breakthroughs",
-        "title": "Fire: Our Brain's Secret Fuel?",
-        "word_count": 107,
-        "hook": "Fire built human brains, but how could such a dangerous breakthrough be the key? Control of fire was...",
-        "score": 9.8,
-        "critique": "This script masterfully weaves a primal human story with a compelling paradox, delivering an exceptional hook and a narrative that highlights both the benefits and dangers of fire. Its title is perfectly synergistic, and the loop CTA reinforces the deep, ongoing question."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Cyber Security Anomalies",
-        "title": "Chip's Secret Math Error!",
-        "word_count": 129,
-        "hook": "A nearly invisible bug in Intel's processor once threatened to silently corrupt calculations for mil...",
-        "score": 9.7,
-        "critique": "Offering a fascinating deep dive into a specific technical anomaly, this script boasts a strong, precise hook and a well-paced narrative that effectively explains complex implications. The title is punchy and the unique CTA perfectly leverages the historical context to reinforce the lasting debate."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Invisible Takeovers",
-        "title": "The Internet's Silent Empire!",
-        "word_count": 105,
-        "hook": "The internet didn't conquer us with armies, but silently reshaped civilization \u2013 how did this invisi...",
-        "score": 9.65,
-        "critique": "This script excels with an intriguing analogy for its hook and a strong narrative detailing the internet's subtle, pervasive transformation of civilization. The title is evocative and the content resonates deeply, although its CTA provides a slightly broader, rather than specific, loop."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Physical Impossibilities",
-        "title": "Bullet Train's Impossible Lean!",
-        "word_count": 109,
-        "hook": "How does a bullet train defy physics, speeding at three hundred kilometers per hour through stations...",
-        "score": 9.44,
-        "critique": "This variant offers a clear explanation of an engineering marvel with a solid, curiosity-driven hook and a punchy, accurate title. While effective, the narrative's inherent conflict is less dramatic, and the loop CTA isn't as tightly interwoven with the initial paradox as other candidates."
-      }
-    ],
-    "winning_script": {
-      "title": "AI: Smart or Just Mimicking?",
-      "text": "A I is generating text and images so real, but does it truly understand anything, or just mimic us? Chat G P T, developed by Open A I, ignited an A I boom, generating text, speech, and images with startling human-like quality. This generative pre-trained transformer leverages vast datasets to predict and produce content. The paradox lies in its capability: it doesn't \"think\" or \"comprehend\" in a conscious way, yet its output is indistinguishable from human creation. It processes patterns, not meaning, blurring the lines between true intelligence and sophisticated simulation. This raises profound questions about creativity, consciousness, and the future of human intellectual endeavor, leaving researchers to constantly question:",
-      "score": 9.95,
-      "critique": "This script is a masterclass in current relevance, delivering an immediate and profound philosophical paradox that deeply engages the audience. Its title and loop CTA are perfectly aligned with the central theme, creating an exceptionally cohesive and thought-provoking piece."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Technology",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "abstract data patterns",
-      "glowing neural network",
-      "digital code",
-      "conceptual AI brain",
-      "generated art",
-      "virtual interface"
-    ],
-    "voice_actor": "am_puck (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Exciting Tech Facts Theme)"
-  },
-  {
     "id": "run-39138402192",
     "github_run_number": 252,
     "github_run_id": 39138402192,
@@ -7449,6 +7366,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThis tiny ground beetle utilizes actual dual-stage liquid propulsion to blast attacking enemies with superheated gas. The bombardier beetle keeps hydroquinone solution and hydrogen peroxide separated inside thin-walled reservoirs.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/4-ffQSAJlRY\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Insect With Rocket Engines Built Inside \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-48777888104",
+    "github_run_number": 347,
+    "github_run_id": 48777888104,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/48777888104",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-11T12:25:11.038960Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 4,
+        "angle": "Evolutionary Cheat Codes",
+        "title": "How Sea Cucumbers Eat With Their Feet",
+        "word_count": 89,
+        "hook": "Echinoderms spent millions of years building rigid spiny shells, but sea cucumbers broke the rules b...",
+        "score": 9.72,
+        "critique": "Delivers an exceptional, visceral hook with immediate evolutionary drama and a wildly engaging organic title. The narrative escalation of podial metamorphosis into retractable mouth tentacles is perfectly paced and loops seamlessly."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Microscopic Titans",
+        "title": "Microscopic Armor Inside Sea Cucumbers",
+        "word_count": 88,
+        "hook": "Microscopic skeletal crystals turn this squishy ocean bottom feeder into a living armored tank. Insi...",
+        "score": 9.15,
+        "critique": "Opens with an energetic visual hook framing the animal as an armored tank and maintains tight biomechanical tension throughout. The word 'microscopic' is slightly overused across consecutive sentences, minimally dampening lexical variety."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Cellular Regeneration",
+        "title": "The Ocean Floor Armor Secret",
+        "word_count": 86,
+        "hook": "Living sea cucumbers transform their leathery bodies into fortified armor using microscopic skeletal...",
+        "score": 8.85,
+        "critique": "Features an accurate biomechanical breakdown of ossicles and catch connective tissue with a solid loop transition. However, the sudden inclusion of the single branched gonad feels disjointed from the core armor narrative."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Sonic & Thermal Weapons",
+        "title": "Deep Sea Creature Without a Skeleton",
+        "word_count": 83,
+        "hook": "Pelagic sea cucumbers conquer extreme abyssal marine depths by completely ditching their rigid calci...",
+        "score": 8.7,
+        "critique": "Strong focus on the fascinating pelagic adaptation of Pelagothuria natatrix, backed by crisp pacing within the ideal word-count range. Its looping connector word creates a slightly awkward grammatical bridge back to the opening hook."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Extreme Survival Limits",
+        "title": "The Three Meter Ocean Floor Monster",
+        "word_count": 86,
+        "hook": "Giant three meter sea serpents and microscopic seabed crawlers belong to the exact same bizarre biol...",
+        "score": 8.25,
+        "critique": "Captures extreme biological size variations effectively, but relies heavily on spelled-out catalog numbers and species names that slow narrative momentum. The progression feels closer to a comparative taxonomy list than a continuous biomechanical escalation."
+      }
+    ],
+    "winning_script": {
+      "title": "How Sea Cucumbers Eat With Their Feet",
+      "text": "Echinoderms spent millions of years building rigid spiny shells, but sea cucumbers broke the rules by morphing their feet into mouth tentacles. Instead of relying on a brittle stone fortress, holothuroids utilize five rows of tube feet called podia for survival. On their backs, these podia transform into specialized sensory papillae, while the front feet morph into an intricate crown of feeding tentacles surrounding a rounded mouth. When danger approaches, this entire crown pulls completely inside the leathery body, leaving confused reef predators facing a featureless, armored cylinder because:",
+      "score": 9.72,
+      "critique": "Delivers an exceptional, visceral hook with immediate evolutionary drama and a wildly engaging organic title. The narrative escalation of podial metamorphosis into retractable mouth tentacles is perfectly paced and loops seamlessly."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/hGiqi6Tr_oY",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Sea_cucumber",
+    "music_track": "deep_void_drone.mp3",
+    "search_keywords": [
+      "sea cucumber tentacles feeding",
+      "tube feet underwater macro",
+      "coral reef creature feeding",
+      "sea cucumber crawling sand",
+      "underwater invertebrate mouth",
+      "tropical coral reef macro",
+      "marine biology seafloor",
+      "ocean bottom creature moving"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "Echinoderms spent millions of years building rigid spiny shells, but sea cucumbers broke the rules by morphing their feet into mouth tentacles.\n\nInstead of relying on a brittle stone fortress, holothuroids utilize five rows of tube feet called podia for survival.\n\nWatch the 35s b",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nEchinoderms spent millions of years building rigid spiny shells, but sea cucumbers broke the rules by morphing their feet into mouth tentacles. Instead of relying on a brittle stone fortress, holothuroids utilize five rows of tube feet called podia for survival.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/hGiqi6Tr_oY\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "How Sea Cucumbers Eat With Their Feet \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
