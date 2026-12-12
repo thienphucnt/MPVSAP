@@ -6609,7 +6609,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/pzwDz1GPfNQ",
     "youtube_stats": {
-      "views": 1041,
+      "views": 1045,
       "likes": 9,
       "comments": 0,
       "outlier_multiplier": 1.03
@@ -7071,10 +7071,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/RLZAW1qtfEI",
     "youtube_stats": {
-      "views": 633,
+      "views": 642,
       "likes": 17,
       "comments": 0,
-      "outlier_multiplier": 0.62
+      "outlier_multiplier": 0.63
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Cookiecutter_shark",
@@ -7174,10 +7174,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/4-ffQSAJlRY",
     "youtube_stats": {
-      "views": 374,
+      "views": 424,
       "likes": 12,
       "comments": 0,
-      "outlier_multiplier": 0.37
+      "outlier_multiplier": 0.42
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
@@ -7277,7 +7277,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/hGiqi6Tr_oY",
     "youtube_stats": {
-      "views": 198,
+      "views": 200,
       "likes": 6,
       "comments": 0,
       "outlier_multiplier": 0.2
@@ -7380,10 +7380,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/JHljuAf7V7c",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 832,
+      "likes": 27,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.82
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Tasmanian_devil",
@@ -7485,7 +7485,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Jaguar",
