@@ -1205,7 +1205,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/3mt6hLibGLE",
     "youtube_stats": {
-      "views": 693,
+      "views": 694,
       "likes": 27,
       "comments": 1,
       "outlier_multiplier": 0.68
@@ -2612,7 +2612,7 @@
       "views": 1082,
       "likes": 30,
       "comments": 0,
-      "outlier_multiplier": 1.06
+      "outlier_multiplier": 1.07
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Komodo_dragon",
@@ -3807,7 +3807,7 @@
       "views": 1000,
       "likes": 25,
       "comments": 0,
-      "outlier_multiplier": 0.98
+      "outlier_multiplier": 0.99
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
@@ -4558,7 +4558,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/ufm86_yMxrI",
     "youtube_stats": {
-      "views": 1206,
+      "views": 1207,
       "likes": 33,
       "comments": 1,
       "outlier_multiplier": 1.19
@@ -5210,7 +5210,7 @@
       "views": 1082,
       "likes": 20,
       "comments": 1,
-      "outlier_multiplier": 1.06
+      "outlier_multiplier": 1.07
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Star-nosed_mole",
@@ -5411,7 +5411,7 @@
       "views": 533,
       "likes": 6,
       "comments": 0,
-      "outlier_multiplier": 0.52
+      "outlier_multiplier": 0.53
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Portuguese_man_o'_war",
@@ -6589,7 +6589,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/MWJMruxF-uY",
     "youtube_stats": {
-      "views": 1022,
+      "views": 1023,
       "likes": 16,
       "comments": 0,
       "outlier_multiplier": 1.01
@@ -6692,10 +6692,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/pzwDz1GPfNQ",
     "youtube_stats": {
-      "views": 1040,
+      "views": 1041,
       "likes": 9,
       "comments": 0,
-      "outlier_multiplier": 1.02
+      "outlier_multiplier": 1.03
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Horned_lizard",
@@ -6948,7 +6948,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/aZQTpMChN_I",
     "youtube_stats": {
-      "views": 265,
+      "views": 264,
       "likes": 5,
       "comments": 0,
       "outlier_multiplier": 0.26
@@ -7051,7 +7051,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/NqyqCvj5TUg",
     "youtube_stats": {
-      "views": 1066,
+      "views": 1067,
       "likes": 25,
       "comments": 0,
       "outlier_multiplier": 1.05
@@ -7154,10 +7154,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/RLZAW1qtfEI",
     "youtube_stats": {
-      "views": 601,
+      "views": 633,
       "likes": 17,
       "comments": 0,
-      "outlier_multiplier": 0.59
+      "outlier_multiplier": 0.62
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Cookiecutter_shark",
@@ -7257,10 +7257,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/4-ffQSAJlRY",
     "youtube_stats": {
-      "views": 238,
-      "likes": 8,
+      "views": 374,
+      "likes": 12,
       "comments": 0,
-      "outlier_multiplier": 0.23
+      "outlier_multiplier": 0.37
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
@@ -7360,10 +7360,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/hGiqi6Tr_oY",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 198,
+      "likes": 6,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.2
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Sea_cucumber",
@@ -7465,7 +7465,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Tasmanian_devil",
