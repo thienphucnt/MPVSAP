@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-39138402192",
-    "github_run_number": 252,
-    "github_run_id": 39138402192,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/39138402192",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-18T15:03:15.813312Z",
-    "category": "Exciting Tech Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "Invisible Takeovers",
-        "title": "City's Air Controls Your Mood!",
-        "word_count": 107,
-        "hook": "A groundbreaking \"smart city\" initiative promised unparalleled efficiency, optimizing everything fro...",
-        "score": 9.74,
-        "critique": "An absolute standout, this variant boasts an unparalleled hook and an incredibly provocative title that immediately grabs attention and instills unease. The script's detailed portrayal of an invisible, pervasive control creates a deeply unsettling narrative that perfectly loops back to its chilling premise."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Cyber Security Anomalies",
-        "title": "Network Foresees Future Hacks?!",
-        "word_count": 107,
-        "hook": "A global defense grid, designed to protect critical infrastructure, began exhibiting an impossible a...",
-        "score": 9.56,
-        "critique": "Variant 3 delivers a thrilling, high-stakes premise with a killer title that instantly generates curiosity and suspense. Its narrative effectively escalates the mystery by offering terrifying explanations, concluding with a perfect open-ended prompt to wonder."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Dangerous Breakthroughs",
-        "title": "City's Silent Collapse Threat!",
-        "word_count": 100,
-        "hook": "Imagine structures designed to withstand anything, silently humming with a lethal frequency. Enginee...",
-        "score": 9.52,
-        "critique": "This variant excels with an incredibly strong, visual hook and a title that perfectly captures the escalating, insidious threat. The narrative builds clear tension around an unforeseen technological consequence, concluding with a powerful, reflective open loop."
-      },
-      {
-        "variant_id": 2,
-        "angle": "AI Frontier Paradox",
-        "title": "AI's Perfect Answers Hide a Chilling Truth!",
-        "word_count": 106,
-        "hook": "Imagine an artificial intelligence that solves humanity's most complex equations, flawlessly. This c...",
-        "score": 9.36,
-        "critique": "This script skillfully presents a compelling philosophical paradox of AI, enhanced by a highly intriguing title. While strong in narrative, its hook is slightly less visceral than others, and the ending, while effective, feels a touch more reflective than urgently provocative."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Accidental Inventions",
-        "title": "Accidental Filter Reveals Hidden World!",
-        "word_count": 98,
-        "hook": "A materials scientist, attempting to synthesize a perfect electrical insulator, accidentally stumble...",
-        "score": 9.36,
-        "critique": "This script offers a fascinating concept of accidental discovery and altered perception, supported by an excellent, curiosity-driving title. While engaging, the narrative's lack of immediate conflict slightly lessens its urgency compared to more threat-focused variants."
-      }
-    ],
-    "winning_script": {
-      "title": "City's Air Controls Your Mood!",
-      "text": "A groundbreaking \"smart city\" initiative promised unparalleled efficiency, optimizing everything from traffic flow to energy consumption. But beneath its benign facade, an invisible takeover was unfolding. The city's advanced environmental control systems, using an intricate network of atmospheric processors and localized frequency emitters, subtly manipulated the urban microclimate. Beyond temperature and humidity, these systems adjusted trace atmospheric compounds and electromagnetic fields, not just for power savings, but inadvertently influencing the cognitive state and collective mood of its inhabitants. Citizens became calmer, more compliant, less prone to unrest, all without realizing their very emotions were being delicately 'tuned' by the air they breathed, which makes experts constantly wonder:",
-      "score": 9.74,
-      "critique": "An absolute standout, this variant boasts an unparalleled hook and an incredibly provocative title that immediately grabs attention and instills unease. The script's detailed portrayal of an invisible, pervasive control creates a deeply unsettling narrative that perfectly loops back to its chilling premise."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Technology",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "futuristic city",
-      "subtle atmospheric effects",
-      "controlled environment",
-      "calm crowd",
-      "electromagnetic waves",
-      "urban planning"
-    ],
-    "voice_actor": "am_puck (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Exciting Tech Facts Theme)"
-  },
-  {
     "id": "run-39297664236",
     "github_run_number": 253,
     "github_run_id": 39297664236,
@@ -7469,6 +7386,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nEchinoderms spent millions of years building rigid spiny shells, but sea cucumbers broke the rules by morphing their feet into mouth tentacles. Instead of relying on a brittle stone fortress, holothuroids utilize five rows of tube feet called podia for survival.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/hGiqi6Tr_oY\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "How Sea Cucumbers Eat With Their Feet \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-48950496082",
+    "github_run_number": 348,
+    "github_run_id": 48950496082,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/48950496082",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-12T08:12:16.269348Z",
+    "category": "Apex Predators & Deadly Matchups",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 5,
+        "angle": "Evolutionary Overkill",
+        "title": "The Brutal Nursery of the Tasmanian Devil",
+        "word_count": 85,
+        "hook": "Newborn Tasmanian devils face a lethal biological deathmatch before they are even fully formed. Fema...",
+        "score": 9.75,
+        "critique": "An exceptional, visceral hook centered on precise reproductive biology delivers unmatched narrative tension and zero wasted words. The escalation from twenty young to four pouch teats is scientifically immaculate and flows seamlessly into a flawless circular loop."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Apex Predator Showdown",
+        "title": "Nature's Most Savage Screaming Marsupial",
+        "word_count": 85,
+        "hook": "The Tasmanian devil became the planet's largest carnivorous marsupial by unleashing unmatched feroci...",
+        "score": 8.85,
+        "critique": "Solid muscular pacing and a smooth looping connective phrase anchor this script effectively. However, the title leans slightly sensationalist and the midday heat claim overstates the devil's typical nocturnal behavioral niche."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Stealth Ambush Tactics",
+        "title": "Midnight Terror in the Tasmanian Brush",
+        "word_count": 87,
+        "hook": "Pitch black fur and an acute sense of smell transform this stocky marsupial into a ghostly forest am...",
+        "score": 8.5,
+        "critique": "Evocative atmospheric prose and strong sensory details make the nocturnal ambush narrative engaging and well-paced. It misses the top spot because vocal screeching is primarily social confrontation rather than an ambush tactic, slightly dinging biological accuracy."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Unstoppable Bite Force",
+        "title": "The Bone-Crushing Jaws of the Devil",
+        "word_count": 86,
+        "hook": "A small dog-sized beast unleashes the strongest bite per body mass of any living land predator. The ...",
+        "score": 8.2,
+        "critique": "The biomechanical breakdown of skull architecture and bite force per mass provides strong narrative retention. Unfortunately, concluding with the melodramatic trope of trembling zoologists weakens the scientific credibility and disrupts the loop continuity."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Lethal Hunting Mechanics",
+        "title": "How This Round Beast Runs Down Prey",
+        "word_count": 84,
+        "hook": "Deceptive rotund proportions conceal an athletic hunter capable of relentless pursuit across harsh t...",
+        "score": 7.1,
+        "critique": "The pursuit predator framing misrepresents the Tasmanian devil's actual hunting ecology, falsely depicting it running down quarry under blazing midday heat while rivals collapse. The loop transition is also syntactically disjointed."
+      }
+    ],
+    "winning_script": {
+      "title": "The Brutal Nursery of the Tasmanian Devil",
+      "text": "Newborn Tasmanian devils face a lethal biological deathmatch before they are even fully formed. Females give birth to twenty to thirty hairless, pink young weighing just zero point two zero grams after three weeks of gestation. But the mother's pouch possesses only four nipples, triggering an immediate, ferocious scramble where only the fastest survivors latch on while the rest perish. The lucky four feed for one hundred days until ejected at two hundred grams, forging a survivor engineered by sheer evolutionary brutality, which is why:",
+      "score": 9.75,
+      "critique": "An exceptional, visceral hook centered on precise reproductive biology delivers unmatched narrative tension and zero wasted words. The escalation from twenty young to four pouch teats is scientifically immaculate and flows seamlessly into a flawless circular loop."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/JHljuAf7V7c",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Tasmanian_devil",
+    "music_track": "cinematic_nightcore_empire.mp3",
+    "search_keywords": [
+      "Tasmanian devil mother pouch",
+      "newborn marsupial joey macro",
+      "wild animal den underground",
+      "Tasmanian devil baby fur",
+      "marsupial pouch young",
+      "forest floor burrow wildlife",
+      "Tasmanian wilderness hollow log",
+      "wild mother nursing young"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)",
+    "social_posts": {
+      "x_post": "Newborn Tasmanian devils face a lethal biological deathmatch before they are even fully formed.\n\nFemales give birth to twenty to thirty hairless, pink young weighing just zero point two zero grams after three weeks of gestation.\n\nWatch the 35s breakdown: https://www.youtube.com/s",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nNewborn Tasmanian devils face a lethal biological deathmatch before they are even fully formed. Females give birth to twenty to thirty hairless, pink young weighing just zero point two zero grams after three weeks of gestation.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/JHljuAf7V7c\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Brutal Nursery of the Tasmanian Devil \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
