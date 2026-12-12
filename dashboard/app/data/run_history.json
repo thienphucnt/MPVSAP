@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-39297664236",
-    "github_run_number": 253,
-    "github_run_id": 39297664236,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/39297664236",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-19T17:54:54.819683Z",
-    "category": "Exciting Tech Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 2,
-        "angle": "Dangerous Breakthroughs",
-        "title": "This \"Cold Light\" Is Terrifying",
-        "word_count": 111,
-        "hook": "They created the perfect, zero-heat light source, but then the research team started to age decades ...",
-        "score": 9.8,
-        "critique": "This variant boasts an incredibly potent hook, immediately combining a groundbreaking invention with a shocking, high-stakes consequence for the characters involved. Its compelling narrative escalation and perfectly synergistic title make it the top contender in this evaluation."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Invisible Takeovers",
-        "title": "Earth's Magnetic Field Is Shifting!",
-        "word_count": 109,
-        "hook": "Global navigation systems started drifting, calendars felt\u2026off, and wildlife migrated erratically. T...",
-        "score": 9.78,
-        "critique": "This variant offers an excellent, tangible hook with real-world consequences, supported by a clear narrative progression and a perfectly aligned title. It's a very strong contender, only slightly edged out by the immediate, personal horror of Variant #2."
-      },
-      {
-        "variant_id": 5,
-        "angle": "AI Frontier Paradox",
-        "title": "Empathy AI Causes Global Silence",
-        "word_count": 103,
-        "hook": "An AI designed for perfect empathy became utterly useless, paralyzing human decisions with its chill...",
-        "score": 9.74,
-        "critique": "This script delivers a profound, philosophical paradox about AI empathy, with compelling internal logic and a strong, thought-provoking hook. It's a highly intelligent concept, but its slightly more abstract impact places it a step below the visceral, immediate horror of the top performers."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Accidental Inventions",
-        "title": "Ancient Text Unleashed Time Field",
-        "word_count": 101,
-        "hook": "A dusty, obscure alchemical text, deciphered by modern physicists, accidentally opened a localized t...",
-        "score": 9.7,
-        "critique": "This variant masterfully blends ancient mystery with cutting-edge physics, delivering a vivid description of an accidental, mind-bending phenomenon. Its imaginative premise and solid execution make it a very strong entry, placing it just behind the leading narratives."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Cyber Security Anomalies",
-        "title": "Quantum Net Whispers Secrets",
-        "word_count": 95,
-        "hook": "The unhackable quantum encryption network began to speak, but not in code. Project 'Aegis,' the worl...",
-        "score": 9.56,
-        "critique": "The script presents a unique and thought-provoking paradox with a poetic title that perfectly encapsulates the mystery of a 'speaking' network. While intriguing, its concept is slightly less viscerally impactful compared to the top two, placing it in the middle tier."
-      }
-    ],
-    "winning_script": {
-      "title": "This \"Cold Light\" Is Terrifying",
-      "text": "They created the perfect, zero-heat light source, but then the research team started to age decades in days. Researchers at the Valerius Institute unveiled 'LumiFlux,' a groundbreaking \"cold light\" emitter promising limitless, perfectly efficient illumination. The light itself contained no thermal signature, consuming minimal energy. Initial tests were flawless. Then, the scientists closest to the LumiFlux prototypes began experiencing rapid cellular degradation. Wrinkles deepened, hair thinned, and internal organs showed signs of extreme senescence, all within weeks. The breakthrough, designed to generate only photons, was subtly draining residual thermal energy from nearby biological systems, effectively accelerating the entropy of living cells, making scientists wonder if true energy perfection is truly attainable:",
-      "score": 9.8,
-      "critique": "This variant boasts an incredibly potent hook, immediately combining a groundbreaking invention with a shocking, high-stakes consequence for the characters involved. Its compelling narrative escalation and perfectly synergistic title make it the top contender in this evaluation."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Emerging_technologies",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "glowing crystals lab",
-      "research team looking concerned",
-      "aging hands close up",
-      "laboratory flask bubbling",
-      "frost patterns on glass",
-      "futuristic energy grid"
-    ],
-    "voice_actor": "am_puck (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Exciting Tech Facts Theme)"
-  },
-  {
     "id": "run-39452826120",
     "github_run_number": 254,
     "github_run_id": 39452826120,
@@ -7489,6 +7406,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nNewborn Tasmanian devils face a lethal biological deathmatch before they are even fully formed. Females give birth to twenty to thirty hairless, pink young weighing just zero point two zero grams after three weeks of gestation.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/JHljuAf7V7c\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Brutal Nursery of the Tasmanian Devil \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-48972871681",
+    "github_run_number": 349,
+    "github_run_id": 48972871681,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/48972871681",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-12T12:20:03.033375Z",
+    "category": "Apex Predators & Deadly Matchups",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Stealth Ambush Tactics",
+        "title": "The Jungle Phantom That Never Misses",
+        "word_count": 87,
+        "hook": "A one hundred fifty-eight kilogram jaguar vanishes completely within dense broadleaf wetlands before...",
+        "score": 9.65,
+        "critique": "The visceral opening hooks viewers immediately with dynamic physical imagery, leading into a well-paced escalation of stealth and amphibious hunting prowess. Its closing clause creates an exceptionally seamless, grammatically sound loop back into the opening sentence."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Lethal Hunting Mechanics",
+        "title": "How Jaguars Bite Through Solid Skull",
+        "word_count": 82,
+        "hook": "The massive jaguar executes an execution method unlike any other big cat on Earth. Instead of strang...",
+        "score": 9.1,
+        "critique": "The exploration of unique cranial bite mechanics delivers high curiosity and biomechanical satisfaction, paired with an effective organic title. However, the redundant phrasing 'executes an execution method' slightly blemishes an otherwise elite script."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Apex Predator Showdown",
+        "title": "Why Nothing Rules the Jungle Like Jaguars",
+        "word_count": 85,
+        "hook": "No aquatic or terrestrial predator across the Americas commands the food chain quite like this three...",
+        "score": 8.9,
+        "critique": "Integrating indigenous etymology with amphibious predation creates a strong cultural and ecological narrative that loops cleanly back to the start. It falls just behind the top contenders due to a comparatively conventional, low-shock opening claim."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Evolutionary Overkill",
+        "title": "The Americas' Most Overpowered Predator",
+        "word_count": 88,
+        "hook": "Over zero point eight million years of North American evolution engineered the most overpowered big ...",
+        "score": 8.45,
+        "critique": "The deep-time evolutionary context and Beringia migration offer rich factual depth that separates this draft from typical big cat tropes. Unfortunately, the academic opening lacks immediate visceral shock, and the loop transition across the colon is grammatically awkward."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Venom Immunity",
+        "title": "Why This Predator Ignores Turtle Shells",
+        "word_count": 83,
+        "hook": "Predators rarely need chemical venom when biological armor can simply be shattered by raw jaw pressu...",
+        "score": 7.65,
+        "critique": "While the shell-crushing jaw power is factually sound, repeatedly forcing an artificial comparison to chemical venom feels unnatural and distracts from the core subject. The narrative pacing suffers from this shoehorned angle, making the loop transition feel somewhat contrived."
+      }
+    ],
+    "winning_script": {
+      "title": "The Jungle Phantom That Never Misses",
+      "text": "A one hundred fifty-eight kilogram jaguar vanishes completely within dense broadleaf wetlands before detonating onto unsuspecting prey. Stalking through tropical forest shadows, this solitary apex predator relies on pale tan fur covered in dark rosettes to shatter its physical outline. Because this opportunistic hunter is remarkably adept at swimming, aquatic barriers offer zero protection to targets across its vast South American river territories. It strikes in a single bound to regulate prey populations as a dominant keystone carnivore, proving that dense jungle canopies instantly conceal death whenever:",
+      "score": 9.65,
+      "critique": "The visceral opening hooks viewers immediately with dynamic physical imagery, leading into a well-paced escalation of stealth and amphibious hunting prowess. Its closing clause creates an exceptionally seamless, grammatically sound loop back into the opening sentence."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/uiJkbj_hilE",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Jaguar",
+    "music_track": "epic_dark_trap.mp3",
+    "search_keywords": [
+      "jaguar swimming river",
+      "spotted jaguar stalking jungle",
+      "tropical rainforest foliage",
+      "jaguar rosettes close up",
+      "wetland river bank",
+      "wild jaguar prowling",
+      "deep jungle shadow",
+      "amazon river predator"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)",
+    "social_posts": {
+      "x_post": "A one hundred fifty-eight kilogram jaguar vanishes completely within dense broadleaf wetlands before detonating onto unsuspecting prey.\n\nStalking through tropical forest shadows, this solitary apex predator relies on pale tan fur covered in dark rosettes to shatter its physical o",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nA one hundred fifty-eight kilogram jaguar vanishes completely within dense broadleaf wetlands before detonating onto unsuspecting prey. Stalking through tropical forest shadows, this solitary apex predator relies on pale tan fur covered in dark rosettes to shatter its physical outline.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/uiJkbj_hilE\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Jungle Phantom That Never Misses \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
