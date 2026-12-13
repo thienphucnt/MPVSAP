@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-39811707601",
-    "github_run_number": 256,
-    "github_run_id": 39811707601,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/39811707601",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-22T16:14:57.459844Z",
-    "category": "Scary Space Mysteries",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Deep Void Anomaly",
-        "title": "Universe's Silence Hides This",
-        "word_count": 133,
-        "hook": "The cosmos hums with unseen terror, but nothing prepares you for the absolute silence of the Percept...",
-        "score": 9.65,
-        "critique": "Excellently crafted, this script presents a unique astronomical mystery with a powerful hook and escalating narrative, perfectly fitting an astronomy-focused channel. Its ability to create sustained curiosity makes it the top contender."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Rogue Worlds",
-        "title": "These Planets Break All Rules!",
-        "word_count": 127,
-        "hook": "Imagine a planet thriving without a star, not frozen, but glowing with inner fire. Astronomers detec...",
-        "score": 9.5,
-        "critique": "A very strong contender with an imaginative and scientifically intriguing concept, perfectly suited for astronomy content. The narrative builds well, creating a compelling sense of discovery and challenge."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Astronomical Mystery",
-        "title": "Star's Signal Defies All Logic!",
-        "word_count": 121,
-        "hook": "A distant star just sent a signal that breaks every rule of stellar evolution. For centuries, Tau Ce...",
-        "score": 9.45,
-        "critique": "Solid and compelling, this variant presents a classic astronomical anomaly with good scientific detail and a strong narrative arc. It offers a strong, if slightly more conventional, mystery for an astronomy audience."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Hidden Physics",
-        "title": "Found: Gravity's Inverse Secret!",
-        "word_count": 112,
-        "hook": "What if the force keeping you grounded could be inverted, creating true weightlessness? Decades ago,...",
-        "score": 8.9,
-        "critique": "While well-written and engaging, its primary focus on materials science and localized lab experiments makes it a less direct fit for an 'Portal:Astronomy' channel. The title's slight awkwardness further contributes to its lower comparative ranking."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Quantum Paradox",
-        "title": "This Particle Rewrites Its Past!",
-        "word_count": 107,
-        "hook": "Imagine observing something today, only to realize your act retroactively changed its past. Quantum ...",
-        "score": 8.8,
-        "critique": "This script boasts an exceptionally strong hook and a mind-bending narrative, making it incredibly engaging in isolation. However, its core quantum physics subject matter significantly reduces its suitability and comparative ranking for an 'Portal:Astronomy' channel."
-      }
-    ],
-    "winning_script": {
-      "title": "Universe's Silence Hides This",
-      "text": "The cosmos hums with unseen terror, but nothing prepares you for the absolute silence of the Perceptual Abyss. Astronomers initially dismissed the region near Tau Ceti as a normal stellar void, a mere gap between distant nebulae. However, methodical observations from advanced observatories revealed something impossible: light from behind this area was not just distorted, but significantly delayed, yet no detectable mass, dark or otherwise, accounted for it. Instruments registered a complete absence of all known electromagnetic radiation, even neutrinos seemed to vanish upon entry. It wasn't just empty; it was actively consuming the universe's fundamental signals. Scientists theorized a localized spacetime collapse, or perhaps a pocket where the speed of light itself dropped to zero, creating an inverse event horizon where perception itself becomes trapped, threatening to rewrite cosmology, making everyone question:",
-      "score": 9.65,
-      "critique": "Excellently crafted, this script presents a unique astronomical mystery with a powerful hook and escalating narrative, perfectly fitting an astronomy-focused channel. Its ability to create sustained curiosity makes it the top contender."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Astronomy",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "cosmic void",
-      "distorted stars",
-      "dark nebula",
-      "space anomaly",
-      "celestial distortion",
-      "quantum energy field"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Scary Space Mysteries Theme)"
-  },
-  {
     "id": "run-39983131582",
     "github_run_number": 257,
     "github_run_id": 39983131582,
@@ -7558,6 +7475,58 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nParasitic Gordian worms rewire the vision of praying mantises to force fatal plunges into deep water. Entering the host with specialized rings of cuticular hooks and terminal stylets, the growing larva develops silently within the insect body cavity without any functional gut.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/Y4ZF696_lCE\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "This Parasite Blinds Mantises With Light \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-49110500712",
+    "github_run_number": 33,
+    "github_run_id": 49110500712,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/49110500712",
+    "workflow_type": "WEEKLY_LONGFORM",
+    "timestamp": "2026-12-13T12:55:21.751870Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "LONGFORM_COMPILATION",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "Broadcast LUFS (-14 LUFS)",
+    "script_variants": [],
+    "winning_script": {
+      "title": "Earth's Most Extreme Biomechanical Superweapons",
+      "text": "Can a microscopic single-celled parasite breach virtually any warm-blooded animal on Earth? Toxoplasma gondii employs a microscopic piercing apparatus called the apical complex to breach host cellular defenses. Positioned at the cell's conical tip, specialized secretome organelles known as micronemes and rhoptries discharge cascades of adhesive proteins and invasion effectors. These biochemical enzymes actively puncture the host plasma membrane, allowing the protozoan to glide inside an enclosed vacuole without triggering an immediate immune alarm. Confined to felids for complete sexual reproduction, this pervasive organism colonizes cellular environments with unmatched evolutionary biochemical efficiency and lethal precision."
+    },
+    "youtube_url": "https://www.youtube.com/watch?v=BTvoz9zK2DU",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Toxoplasma_gondii",
+    "music_track": "tech_house_pulse.mp3",
+    "search_keywords": [
+      "hoatzin bird amazon rainforest",
+      "hoatzin perched on branch",
+      "tropical river flooded forest",
+      "wasp macro",
+      "scorpion closeup",
+      "spider web macro"
+    ],
+    "voice_actor": "am_michael (Kokoro-82M)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "Can a microscopic single-celled parasite breach virtually any warm-blooded animal on Earth?\n\nToxoplasma gondii employs a microscopic piercing apparatus called the apical complex to breach host cellular defenses.\n\nWatch the 35s breakdown: https://www.youtube.com/watch?v=BTvoz9zK2D",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nCan a microscopic single-celled parasite breach virtually any warm-blooded animal on Earth? Toxoplasma gondii employs a microscopic piercing apparatus called the apical complex to breach host cellular defenses.\n\nWatch the 35s breakdown: https://www.youtube.com/watch?v=BTvoz9zK2DU\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Earth's Most Extreme Biomechanical Superweapons \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
