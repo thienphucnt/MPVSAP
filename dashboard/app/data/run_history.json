@@ -1,79 +1,5 @@
 [
   {
-    "id": "run-39452826120",
-    "github_run_number": 254,
-    "github_run_id": 39452826120,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/39452826120",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-20T15:59:10.475203Z",
-    "category": "Exciting Tech Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 3,
-        "angle": "Invisible Takeovers",
-        "title": "Who Controls Your Thoughts?",
-        "word_count": 108,
-        "hook": "What if the silence wasn't empty, but filled with commands you couldn't hear? A new wave of sublimin...",
-        "score": 9.85,
-        "critique": "This variant excels with an incredibly personal and unsettling hook, immediately drawing the viewer into a chilling 'what if' scenario. Its narrative masterfully builds paranoia and mystery, securing its position as the strongest entry."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Dangerous Breakthroughs",
-        "title": "Fusion's Silent Threat?",
-        "word_count": 105,
-        "hook": "Humanity has finally harnessed limitless fusion energy, but at a terrifying cost. The 'Project Prome...",
-        "score": 9.7,
-        "critique": "A compelling blend of triumph and terror, this variant presents a high-stakes scenario with a strong hook and clear narrative escalation. The title perfectly encapsulates the central conflict, making it a powerful contender."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Physical Impossibilities",
-        "title": "Gravity's Secret Glitch?",
-        "word_count": 88,
-        "hook": "Imagine a waterfall that flows upwards, against every law of physics. For decades, the local phenome...",
-        "score": 9.45,
-        "critique": "This variant boasts a highly visual and intriguing hook, immediately challenging scientific norms. Its narrative effectively builds mystery around an impossible phenomenon, though the CTA is slightly less pointed than the top contenders."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Accidental Inventions",
-        "title": "The Quantum Spill That Changed Everything?",
-        "word_count": 107,
-        "hook": "The most groundbreaking discovery in communication began with a simple, forgotten spill in a researc...",
-        "score": 9.1,
-        "critique": "While providing an engaging story of accidental discovery, this variant's hook and narrative lack the same visceral urgency and direct personal impact as the others. The title is effective but slightly less universally captivating."
-      }
-    ],
-    "winning_script": {
-      "title": "Who Controls Your Thoughts?",
-      "text": "What if the silence wasn't empty, but filled with commands you couldn't hear? A new wave of subliminal auditory technology, disguised as background noise in public spaces, is subtly influencing behavior. Experts call it 'Project Whisper,' a system leveraging advanced psychoacoustic frequencies transmitted through everyday public address systems, impacting everything from consumer choices to stress levels. Originating from a covert research initiative, its existence only surfaced when a strange pattern of synchronized public reactions was noticed during the semiconductor crisis. This invisible takeover operates without a single conscious thought, leaving us to wonder about the unseen architects of our everyday reality, and that is why people still question:",
-      "score": 9.85,
-      "critique": "This variant excels with an incredibly personal and unsettling hook, immediately drawing the viewer into a chilling 'what if' scenario. Its narrative masterfully builds paranoia and mystery, securing its position as the strongest entry."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Technology",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "urban surveillance camera",
-      "city traffic flow",
-      "smart home automation",
-      "invisible data streams",
-      "crowd walking city",
-      "brain waves abstract"
-    ],
-    "voice_actor": "am_puck (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Exciting Tech Facts Theme)"
-  },
-  {
     "id": "run-39632663177",
     "github_run_number": 255,
     "github_run_id": 39632663177,
@@ -7509,6 +7435,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nA one hundred fifty-eight kilogram jaguar vanishes completely within dense broadleaf wetlands before detonating onto unsuspecting prey. Stalking through tropical forest shadows, this solitary apex predator relies on pale tan fur covered in dark rosettes to shatter its physical outline.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/uiJkbj_hilE\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Jungle Phantom That Never Misses \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-49076027581",
+    "github_run_number": 350,
+    "github_run_id": 49076027581,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/49076027581",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-13T06:24:23.211504Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 4,
+        "angle": "Zombie Behavior Manipulation",
+        "title": "The Fish That Starves Itself to Death",
+        "word_count": 84,
+        "hook": "Adult noncarnivorous lampreys completely abandon feeding to live as starving, zombie-like ghosts unt...",
+        "score": 9.55,
+        "critique": "Delivers an extraordinary biological curiosity gap by subverting the typical bloodsucker trope with the startling reality of non-parasitic starvation morphs. The title is irresistible, the 88-word pacing escalates cleanly, and the ending syntax loops flawlessly back to the opening line."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Parasitic Body Snatchers",
+        "title": "Nature's Ultimate Aquatic Vampire",
+        "word_count": 88,
+        "hook": "Parasitic lampreys latch onto living ocean giants and drill straight into their flesh while they swi...",
+        "score": 9.15,
+        "critique": "Features an exceptional, high-velocity hook describing physical bore feeding with great kinetic rhythm throughout the midsection. The loop transition flows seamlessly, though the title leaning on 'Nature's Ultimate' borders on familiar YouTube trope territory."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Lethal Neurotoxin Cocktail",
+        "title": "The Ancient Monster With No Jaw",
+        "word_count": 91,
+        "hook": "Carnivorous lampreys bypass lethal neurotoxin cocktails entirely by relying on three hundred sixty m...",
+        "score": 8.85,
+        "critique": "The biomechanical description of jawless rasping is intensely visceral and paces briskly to an effective loop. However, framing the hook around avoiding neurotoxins feels slightly contrived compared to highlighting the lamprey's intrinsic predatory adaptations."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Neural Host Hijacking",
+        "title": "How Sea Lampreys Hitchhike Across Oceans",
+        "word_count": 85,
+        "hook": "Oceanic lampreys effectively hijack migrating fish to traverse thousands of miles across open seas. ...",
+        "score": 8.6,
+        "critique": "The ecological hitchhiking concept provides an interesting perspective supported by precise species nomenclature. However, the final loop connection using 'where:' creates a slightly awkward grammatical handoff back to the hook."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Chemical Warfare",
+        "title": "Prehistoric Survivors in British Rivers",
+        "word_count": 82,
+        "hook": "Industrial chemical pollution nearly eradicated one of Earth's oldest living vertebrates from Europe...",
+        "score": 8.1,
+        "critique": "A scientifically grounded conservation narrative that accurately details ammocoete ecology and river recovery. Unfortunately, it reads more like a standard environmental documentary and lacks the immediate visceral shock required for maximum short-form viewer retention."
+      }
+    ],
+    "winning_script": {
+      "title": "The Fish That Starves Itself to Death",
+      "text": "Adult noncarnivorous lampreys completely abandon feeding to live as starving, zombie-like ghosts until they reproduce and die. While infamous carnivorous species bore into ocean prey, over half of the world's thirty-eight known lamprey species evolve into freshwater adults that never eat a single meal. Having spent years burrowed inside dark sediment as filter-feeding ammocoetes, these freshwater survivors exhaust their stored larval reserves entirely during adulthood. They navigate river currents solely to breed, driven by an ancient reproductive ritual that operates like biological clockwork because:",
+      "score": 9.55,
+      "critique": "Delivers an extraordinary biological curiosity gap by subverting the typical bloodsucker trope with the startling reality of non-parasitic starvation morphs. The title is irresistible, the 88-word pacing escalates cleanly, and the ending syntax loops flawlessly back to the opening line."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/vGsbSECZv6c",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Lamprey",
+    "music_track": "tech_house_pulse.mp3",
+    "search_keywords": [
+      "river lamprey swimming",
+      "freshwater stream gravel",
+      "ammocoete larva burrowing",
+      "murky riverbed sediment",
+      "underwater freshwater fish",
+      "clear mountain river",
+      "school of river fish",
+      "underwater nature macro"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "Adult noncarnivorous lampreys completely abandon feeding to live as starving, zombie-like ghosts until they reproduce and die.\n\nWhile infamous carnivorous species bore into ocean prey, over half of the world's thirty-eight known lamprey species evolve into freshwater adults that ",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nAdult noncarnivorous lampreys completely abandon feeding to live as starving, zombie-like ghosts until they reproduce and die. While infamous carnivorous species bore into ocean prey, over half of the world's thirty-eight known lamprey species evolve into freshwater adults that never eat a single meal.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/vGsbSECZv6c\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Fish That Starves Itself to Death \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
