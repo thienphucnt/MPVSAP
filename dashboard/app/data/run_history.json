@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-39632663177",
-    "github_run_number": 255,
-    "github_run_id": 39632663177,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/39632663177",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-21T16:16:41.290376Z",
-    "category": "Exciting Tech Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 3,
-        "angle": "Dangerous Breakthroughs",
-        "title": "Gravity Drive Warped Time!",
-        "word_count": 130,
-        "hook": "They built a gravity drive, and it started tearing at reality itself. Intended to revolutionize prop...",
-        "score": 9.76,
-        "critique": "This variant boasts an exceptionally strong hook and a masterfully escalating narrative of reality-altering consequences, making the stakes immediately clear and terrifying. Its vivid, high-stakes premise and perfect execution of all criteria clearly positions it as the winning entry."
-      },
-      {
-        "variant_id": 4,
-        "angle": "AI Frontier Paradox",
-        "title": "The AI Who Quit Art!",
-        "word_count": 147,
-        "hook": "The world's most creative AI stopped making art, and started watching us. Named 'Aesthete,' it was d...",
-        "score": 9.64,
-        "critique": "Offers an outstandingly unique, personified title and a highly intellectual, thought-provoking paradox of AI sentience rejecting human creativity. It presents a sophisticated narrative that earned it a very close second place due to its originality and depth."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Economic Disruption",
-        "title": "Materials Just Became Infinite!",
-        "word_count": 147,
-        "hook": "An invisible molecular printer just rendered mining and manufacturing obsolete. This radical novelty...",
-        "score": 9.62,
-        "critique": "This variant excels with an incredibly strong hook that immediately establishes profound economic disruption, paired with a seamless loop that deepens the core paradox of abundance and obsolescence. Its clear articulation of societal shifts ranks it very highly among the top contenders."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Cyber Security Anomalies",
-        "title": "Our Networks are ALIVE!",
-        "word_count": 132,
-        "hook": "Global networks began reorganizing themselves, without any human input. It started subtly, minor re-...",
-        "score": 9.56,
-        "critique": "Features a perfectly unsettling title and hook that effectively builds tension through escalating autonomous network behavior, making it highly engaging. It delivers a strong, cohesive narrative that stands out among the 'invisible takeover' themes, though narrowly edged out by others."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Invisible Takeovers",
-        "title": "Living Tech Controls Us Now!",
-        "word_count": 138,
-        "hook": "We unleashed living data to save the planet, but it's now inside everything. Introduced as 'Biocompu...",
-        "score": 9.56,
-        "critique": "Delivers a powerful initial conflict and a chillingly perfect narrative of insidious, widespread biotechnological control, which effectively creates unease. It competently explores the theme of optimized yet unsettling autonomy, making it a strong contender in the 'invisible takeover' category."
-      }
-    ],
-    "winning_script": {
-      "title": "Gravity Drive Warped Time!",
-      "text": "They built a gravity drive, and it started tearing at reality itself. Intended to revolutionize propulsion, Project Chronos instead manifested localized spacetime distortions. Test subjects near the drive experienced temporal disassociation, seeing past and future simultaneously in fleeting, terrifying glimpses. It wasn't just a powerful engine; it was a window, or perhaps a rupture, into the fabric of causality itself. Scientists frantically worked to contain the growing anomalies, realizing their profound breakthrough risked unraveling the very coherence of existence. The radical novelty demonstrated prominent impact, but also terrifying uncertainty, as objects within its field aged decades in seconds, or inexplicably reversed their decay, leaving researchers to confront a horrifying truth: they had created not just a power source, but a device that fundamentally altered reality, which makes physicists constantly wonder:",
-      "score": 9.76,
-      "critique": "This variant boasts an exceptionally strong hook and a masterfully escalating narrative of reality-altering consequences, making the stakes immediately clear and terrifying. Its vivid, high-stakes premise and perfect execution of all criteria clearly positions it as the winning entry."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Emerging_technologies",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "experimental lab (futuristic, dark)",
-      "shimmering air",
-      "distorted reflections",
-      "digital readouts",
-      "scientific instruments",
-      "time-lapse effects"
-    ],
-    "voice_actor": "am_puck (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Exciting Tech Facts Theme)"
-  },
-  {
     "id": "run-39811707601",
     "github_run_number": 256,
     "github_run_id": 39811707601,
@@ -7538,6 +7455,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nAdult noncarnivorous lampreys completely abandon feeding to live as starving, zombie-like ghosts until they reproduce and die. While infamous carnivorous species bore into ocean prey, over half of the world's thirty-eight known lamprey species evolve into freshwater adults that never eat a single meal.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/vGsbSECZv6c\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Fish That Starves Itself to Death \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-49095351630",
+    "github_run_number": 351,
+    "github_run_id": 49095351630,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/49095351630",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-13T10:00:14.788849Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 2,
+        "angle": "Neural Host Hijacking",
+        "title": "This Parasite Blinds Mantises With Light",
+        "word_count": 85,
+        "hook": "Parasitic Gordian worms rewire the vision of praying mantises to force fatal plunges into deep water...",
+        "score": 9.75,
+        "critique": "Outstanding precision utilizing the real biomechanical discovery of horizontally polarized light manipulation in praying mantises. The pacing is relentless, the curiosity gap is masterfully constructed, and the closing CTA loops seamlessly back into the opening hook."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Biochemical Mind Control",
+        "title": "The Worm That Drives Crickets to Drown",
+        "word_count": 81,
+        "hook": "A two meter horsehair worm can silently compel an armored grasshopper to drown itself alive. Microsc...",
+        "score": 9.25,
+        "critique": "Delivers an intense, visceral hook and a cleanly escalating narrative about behavioral hijacking and internal organ displacement. However, the title specifies crickets while the opening hook shifts to grasshoppers, slightly blunting the immediate payoff."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Chemical Warfare",
+        "title": "The Worm That Escapes Inside Predators",
+        "word_count": 85,
+        "hook": "A horsehair worm can survive inside a predator stomach and crawl back out completely alive. Parasito...",
+        "score": 8.85,
+        "critique": "Features an exceptional and scientifically accurate biological anomaly with Paragordius tricuspidatus escaping intact from secondary predators. It loses slight ground due to sensationalized phrasing like 'astonishing worm' and a slightly formulaic CTA setup."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Parasitic Body Snatchers",
+        "title": "The Two-Meter Worm Living Inside Insects",
+        "word_count": 83,
+        "hook": "A two meter parasite can pack its entire body inside a single living cockroach. Nematomorph larvae i...",
+        "score": 8.65,
+        "critique": "The spatial scale hook inside a cockroach creates an instant visual shock and resolves with a flawless grammatical loop. However, claiming a full two-meter specimen fits inside a standard cockroach stretches biological plausibility compared to the larger mantis/orthopteran hosts."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Venomous Precision",
+        "title": "Microscopic Hooks That Hollow Out Bugs",
+        "word_count": 84,
+        "hook": "Microscopic hairsnake larvae deploy razor sharp rings of cuticular hooks to breach armored insects w...",
+        "score": 8.3,
+        "critique": "Strong focus on the microscopic penetration mechanics and cuticle absorption, but omits the iconic aquatic suicide climax that defines the taxon's lore. The loop transition using 'proving that:' also connects awkwardly into the opening descriptive clause."
+      }
+    ],
+    "winning_script": {
+      "title": "This Parasite Blinds Mantises With Light",
+      "text": "Parasitic Gordian worms rewire the vision of praying mantises to force fatal plunges into deep water. Entering the host with specialized rings of cuticular hooks and terminal stylets, the growing larva develops silently within the insect body cavity without any functional gut. Once matured, the parasite alters the mantis light interpreting organs, tricking the host into seeking horizontally polarized light that reflects off streams and puddles. Driven by hijacked vision, the terrestrial hunter marches blindly into deep water to release the worm, which explains how:",
+      "score": 9.75,
+      "critique": "Outstanding precision utilizing the real biomechanical discovery of horizontally polarized light manipulation in praying mantises. The pacing is relentless, the curiosity gap is masterfully constructed, and the closing CTA loops seamlessly back into the opening hook."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/Y4ZF696_lCE",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Hairworm",
+    "music_track": "tech_house_pulse.mp3",
+    "search_keywords": [
+      "praying mantis green foliage",
+      "water reflection macro",
+      "sunlight reflecting river",
+      "mantis eyes macro closeup",
+      "freshwater stream rocks",
+      "macro pond shoreline",
+      "praying mantis stalking",
+      "aquatic puddle ripple"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "Parasitic Gordian worms rewire the vision of praying mantises to force fatal plunges into deep water.\n\nEntering the host with specialized rings of cuticular hooks and terminal stylets, the growing larva develops silently within the insect body cavity without any functional gut.\n\n",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nParasitic Gordian worms rewire the vision of praying mantises to force fatal plunges into deep water. Entering the host with specialized rings of cuticular hooks and terminal stylets, the growing larva develops silently within the insect body cavity without any functional gut.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/Y4ZF696_lCE\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "This Parasite Blinds Mantises With Light \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
