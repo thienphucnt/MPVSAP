@@ -5600,7 +5600,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/zooub2XF7Lk",
     "youtube_stats": {
-      "views": 150,
+      "views": 151,
       "likes": 2,
       "comments": 0,
       "outlier_multiplier": 0.15
@@ -6934,10 +6934,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/4-ffQSAJlRY",
     "youtube_stats": {
-      "views": 549,
+      "views": 564,
       "likes": 14,
       "comments": 0,
-      "outlier_multiplier": 0.54
+      "outlier_multiplier": 0.56
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
@@ -7037,10 +7037,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/hGiqi6Tr_oY",
     "youtube_stats": {
-      "views": 230,
+      "views": 242,
       "likes": 8,
       "comments": 0,
-      "outlier_multiplier": 0.23
+      "outlier_multiplier": 0.24
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Sea_cucumber",
@@ -7140,7 +7140,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/JHljuAf7V7c",
     "youtube_stats": {
-      "views": 1215,
+      "views": 1221,
       "likes": 29,
       "comments": 0,
       "outlier_multiplier": 1.2
@@ -7243,10 +7243,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/uiJkbj_hilE",
     "youtube_stats": {
-      "views": 1212,
+      "views": 1226,
       "likes": 20,
       "comments": 1,
-      "outlier_multiplier": 1.19
+      "outlier_multiplier": 1.21
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Jaguar",
@@ -7346,7 +7346,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/vGsbSECZv6c",
     "youtube_stats": {
-      "views": 1039,
+      "views": 1040,
       "likes": 15,
       "comments": 0,
       "outlier_multiplier": 1.02
@@ -7449,10 +7449,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Y4ZF696_lCE",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 879,
+      "likes": 27,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.87
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hairworm",
@@ -7492,7 +7492,7 @@
     "workflow_type": "WEEKLY_LONGFORM",
     "timestamp": "2026-12-13T12:55:21.751870Z",
     "category": "Mind-Control Parasites & Venom",
-    "status": "SUCCESS",
+    "status": "FAILED",
     "generation_mode": "LONGFORM_COMPILATION",
     "daily_volume": 1,
     "render_time_seconds": 30.0,
@@ -7502,13 +7502,9 @@
       "title": "Earth's Most Extreme Biomechanical Superweapons",
       "text": "Can a microscopic single-celled parasite breach virtually any warm-blooded animal on Earth? Toxoplasma gondii employs a microscopic piercing apparatus called the apical complex to breach host cellular defenses. Positioned at the cell's conical tip, specialized secretome organelles known as micronemes and rhoptries discharge cascades of adhesive proteins and invasion effectors. These biochemical enzymes actively puncture the host plasma membrane, allowing the protozoan to glide inside an enclosed vacuole without triggering an immediate immune alarm. Confined to felids for complete sexual reproduction, this pervasive organism colonizes cellular environments with unmatched evolutionary biochemical efficiency and lethal precision."
     },
-    "youtube_url": "https://www.youtube.com/watch?v=BTvoz9zK2DU",
-    "youtube_stats": {
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "error_traceback": null,
+    "youtube_url": null,
+    "youtube_stats": null,
+    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
     "source_url": "https://en.wikipedia.org/wiki/Toxoplasma_gondii",
     "music_track": "tech_house_pulse.mp3",
     "search_keywords": [
