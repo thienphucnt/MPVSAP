@@ -6748,7 +6748,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/RLZAW1qtfEI",
     "youtube_stats": {
-      "views": 653,
+      "views": 655,
       "likes": 17,
       "comments": 0,
       "outlier_multiplier": 0.64
@@ -6851,10 +6851,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/4-ffQSAJlRY",
     "youtube_stats": {
-      "views": 564,
+      "views": 563,
       "likes": 14,
       "comments": 0,
-      "outlier_multiplier": 0.56
+      "outlier_multiplier": 0.55
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
@@ -6954,10 +6954,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/hGiqi6Tr_oY",
     "youtube_stats": {
-      "views": 242,
+      "views": 254,
       "likes": 8,
       "comments": 0,
-      "outlier_multiplier": 0.24
+      "outlier_multiplier": 0.25
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Sea_cucumber",
@@ -7057,10 +7057,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/JHljuAf7V7c",
     "youtube_stats": {
-      "views": 1221,
+      "views": 1234,
       "likes": 29,
       "comments": 0,
-      "outlier_multiplier": 1.2
+      "outlier_multiplier": 1.21
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Tasmanian_devil",
@@ -7160,10 +7160,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/uiJkbj_hilE",
     "youtube_stats": {
-      "views": 1226,
-      "likes": 20,
+      "views": 1250,
+      "likes": 21,
       "comments": 1,
-      "outlier_multiplier": 1.21
+      "outlier_multiplier": 1.23
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Jaguar",
@@ -7263,10 +7263,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/vGsbSECZv6c",
     "youtube_stats": {
-      "views": 1040,
+      "views": 1060,
       "likes": 15,
       "comments": 0,
-      "outlier_multiplier": 1.02
+      "outlier_multiplier": 1.04
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Lamprey",
@@ -7366,10 +7366,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Y4ZF696_lCE",
     "youtube_stats": {
-      "views": 879,
-      "likes": 27,
+      "views": 1786,
+      "likes": 34,
       "comments": 0,
-      "outlier_multiplier": 0.87
+      "outlier_multiplier": 1.76
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hairworm",
@@ -7519,7 +7519,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Giant_tube_worm",
