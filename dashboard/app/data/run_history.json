@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-39983131582",
-    "github_run_number": 257,
-    "github_run_id": 39983131582,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/39983131582",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-23T16:05:06.072396Z",
-    "category": "Scary Space Mysteries",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "Deep Void Anomaly",
-        "title": "Void's Hidden Signal",
-        "word_count": 108,
-        "hook": "Beyond the brightest stars, the cosmic void harbors an anomaly whispering secrets of dark energy. We...",
-        "score": 9.71,
-        "critique": "This variant is a masterclass in scientific mystery, delivering an incredibly potent hook and title that immediately capture intrigue. Its narrative is exceptional, weaving in a tangible scientific reference (pulsar timing data) to ground the anomaly, driving superior retention and aligning perfectly with the 'NASA Science' subject."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Cosmic Terror",
-        "title": "The Void's Chilling Hum",
-        "word_count": 105,
-        "hook": "The universe's emptiness isn't just silent; it\u2019s humming with a deep, unsettling resonance we can't ...",
-        "score": 9.7,
-        "critique": "Featuring an exceptionally strong and chilling hook, this variant masterfully sets an unsettling tone from the outset, perfectly complemented by its highly organic title. The narrative skillfully builds a sense of pervasive, inaudible terror, ensuring deep viewer retention through its evocative language."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Hidden Physics",
-        "title": "Andromeda's Secret Pull",
-        "word_count": 104,
-        "hook": "Our galaxy isn't just colliding with Andromeda; something far stranger subtly guides its entire cosm...",
-        "score": 9.58,
-        "critique": "This variant excels with a compelling hook that immediately introduces a hidden mystery behind a known cosmic event, supported by a highly organic and intriguing title. Its narrative expertly escalates the concept of 'hidden physics,' maintaining high engagement throughout."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Existential Scale",
-        "title": "Our Tiny Cosmic Speck",
-        "word_count": 107,
-        "hook": "The Andromeda Galaxy, a distant fuzzy patch, dwarfs our entire existence in ways you can't imagine. ...",
-        "score": 9.32,
-        "critique": "This variant effectively uses an emotionally resonant hook to convey profound existential scale, supported by a perfectly aligned and impactful title. The narrative expertly unfolds the vastness of the cosmos, leading to a thoughtful and engaging call to personal reflection."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Rogue Worlds",
-        "title": "Drifting Galaxy's Threat",
-        "word_count": 98,
-        "hook": "Andromeda isn't just approaching; it's a cosmic rogue, drifting unbound by our universe's usual rule...",
-        "score": 9.18,
-        "critique": "This script delivers a solid hook with an intriguing 'rogue' galaxy concept, but its title's inclusion of 'Threat' feels marginally less organic for a scientific context. While the narrative flows well, the ending CTA is a bit passive, slightly reducing its overall punch compared to stronger contenders."
-      }
-    ],
-    "winning_script": {
-      "title": "Void's Hidden Signal",
-      "text": "Beyond the brightest stars, the cosmic void harbors an anomaly whispering secrets of dark energy. We observe galaxies, stellar nurseries, and vibrant nebulae, yet the universe is mostly empty space\u2014a vast cosmic void. But what if this void isn't truly empty? Recent pulsar timing data reveals subtle, inexplicable shifts in the arrival times of these cosmic beacons, hints of an anomaly within the emptiness. This isn't just noise; professional astronomers hypothesize it's a signature of the dark energy mystery, a barely detectable ripple in the fabric of the universe itself. Imagine an invisible, complex structure, a network of cosmic threads within the void, pushing experts to constantly investigate:",
-      "score": 9.71,
-      "critique": "This variant is a masterclass in scientific mystery, delivering an incredibly potent hook and title that immediately capture intrigue. Its narrative is exceptional, weaving in a tangible scientific reference (pulsar timing data) to ground the anomaly, driving superior retention and aligning perfectly with the 'NASA Science' subject."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://apod.nasa.gov/apod/astropix.html",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "deep space",
-      "dark void",
-      "pulsar waves",
-      "subtle energy",
-      "abstract anomaly",
-      "cosmic network"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Scary Space Mysteries Theme)"
-  },
-  {
     "id": "run-40104798159",
     "github_run_number": 258,
     "github_run_id": 40104798159,
@@ -7523,6 +7440,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nCan a microscopic single-celled parasite breach virtually any warm-blooded animal on Earth? Toxoplasma gondii employs a microscopic piercing apparatus called the apical complex to breach host cellular defenses.\n\nWatch the 35s breakdown: https://www.youtube.com/watch?v=BTvoz9zK2DU\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "Earth's Most Extreme Biomechanical Superweapons \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-49225620066",
+    "github_run_number": 352,
+    "github_run_id": 49225620066,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/49225620066",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-14T06:23:16.039267Z",
+    "category": "Deep Sea & Prehistoric Survivors",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Mass Extinction Survivors",
+        "title": "The Monster That Thrives on Pure Poison",
+        "word_count": 86,
+        "hook": "Massive ten-foot worms thrive inside pitch-black volcanic rifts where boiling toxic water snuffs out...",
+        "score": 9.72,
+        "critique": "Delivers an exceptionally visceral biological hook that immediately establishes scale and hostility without unnecessary fluff. The biomechanical progression across the 87-word span flows seamlessly into an airtight, grammatically flawless loop back to the opening sentence."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Alien Ocean Anatomy",
+        "title": "The Deep Sea Worm Built Like an Alien",
+        "word_count": 85,
+        "hook": "Alien anatomy thrives at the crushing floor of the East Pacific Rise. Riftia pachyptila possesses a ...",
+        "score": 9.4,
+        "critique": "Exceptional anatomical depth highlighting the vestimentum and obturaculum with accurate biological nuance. The loop transition flows naturally into the opening statement, trailing Variant 1 only slightly in immediate opening visceral punch."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Abyssal Zone Nightmares",
+        "title": "The Blood Plume Lurking in Ocean Vents",
+        "word_count": 83,
+        "hook": "Blood-red plumes emerging from pitch-black hydrothermal abysses look like an oceanic nightmare. Thes...",
+        "score": 8.85,
+        "critique": "Features evocative imagery and captures the extreme growth rate and metabolic mechanics of the Galapagos Rift populations effectively. The transition into the loop at the very end is slightly strained syntactically compared to top performers."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Crushing Pressure Adaptations",
+        "title": "Living Where Ocean Pressure Crushes Steel",
+        "word_count": 86,
+        "hook": "Crushing ocean depths harbor towering crimson giants that flourish under lethal hydrothermal pressur...",
+        "score": 8.65,
+        "critique": "Solid technical accuracy regarding chitinous tube mechanics and bacterial symbiosis within an ideal 85-word count. However, the ending loop phrasing feels grammatically awkward when wrapping directly back into the opening clause."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Prehistoric Living Fossils",
+        "title": "The Ancient Worm That Feeds on Poison",
+        "word_count": 85,
+        "hook": "Ancient deep-sea annelids dominate volcanic ocean floors without ever eating food. First found insid...",
+        "score": 8.5,
+        "critique": "Strong pacing with precise ecological details including temperature thresholds and dimensional growth rates over time. The terminal conjunction creates a clunky bridge back into the opening statement, weakening viewer retention on replay."
+      }
+    ],
+    "winning_script": {
+      "title": "The Monster That Thrives on Pure Poison",
+      "text": "Massive ten-foot worms thrive inside pitch-black volcanic rifts where boiling toxic water snuffs out normal ocean life. Riftia pachyptila completely lacks a digestive system, surviving entirely off internal chemotrophic sulfur-oxidising bacteria. Its bright red branchial plume absorbs deadly hydrogen sulfide from geothermal fluid between two and thirty degrees Celsius. Hemoglobin floods the vascularized lamellae to feed its microscopic symbionts, driving the fastest growth rate of any marine invertebrate on Earth. Whenever deep-sea predators strike, a rigid collagenous obturaculum slams shut like a vault door, ensuring that:",
+      "score": 9.72,
+      "critique": "Delivers an exceptionally visceral biological hook that immediately establishes scale and hostility without unnecessary fluff. The biomechanical progression across the 87-word span flows seamlessly into an airtight, grammatically flawless loop back to the opening sentence."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/Qe4nXDx3ZVI",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Giant_tube_worm",
+    "music_track": "dark_space_abyss.mp3",
+    "search_keywords": [
+      "deep sea hydrothermal vent",
+      "underwater volcanic plume",
+      "ocean floor geological rift",
+      "red tube worm colony",
+      "deep ocean abyssal zone",
+      "dark underwater hydrothermal smoke",
+      "marine invertebrate underwater macro",
+      "pacific ocean trench floor"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)",
+    "social_posts": {
+      "x_post": "Massive ten-foot worms thrive inside pitch-black volcanic rifts where boiling toxic water snuffs out normal ocean life.\n\nRiftia pachyptila completely lacks a digestive system, surviving entirely off internal chemotrophic sulfur-oxidising bacteria.\n\nWatch the 35s breakdown: https:",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nMassive ten-foot worms thrive inside pitch-black volcanic rifts where boiling toxic water snuffs out normal ocean life. Riftia pachyptila completely lacks a digestive system, surviving entirely off internal chemotrophic sulfur-oxidising bacteria.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/Qe4nXDx3ZVI\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Monster That Thrives on Pure Poison \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
