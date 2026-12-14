@@ -1,79 +1,5 @@
 [
   {
-    "id": "run-40104798159",
-    "github_run_number": 258,
-    "github_run_id": 40104798159,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/40104798159",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-24T15:02:24.155383Z",
-    "category": "Scary Space Mysteries",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 4,
-        "angle": "Cosmic Terror",
-        "title": "Galaxy-Sized Destroyers Exist",
-        "word_count": 119,
-        "hook": "A single, distant beacon of unimaginable power rips holes through space-time, consuming everything. ...",
-        "score": 9.77,
-        "critique": "This variant stands out for its incredibly vivid and dramatic hook, immediately plunging the viewer into cosmic terror and awe. The escalating narrative and perfect title synergy make it the most viscerally engaging and memorable opening, positioning it as the strongest overall."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Existential Scale",
-        "title": "We're Just a Cosmic Blink?",
-        "word_count": 136,
-        "hook": "A star burns for trillions of years while our entire civilization barely flickers. Proxima Centauri,...",
-        "score": 9.73,
-        "critique": "This variant excels with a profoundly existential hook that immediately contrasts human scale with cosmic immensity. Its seamless loop CTA perfectly reinforces the title's core question, securing a very high ranking among the candidates."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Quantum Paradox",
-        "title": "Your Gaze Shapes Reality?",
-        "word_count": 118,
-        "hook": "Your very glance might rewrite reality. In the quantum realm, particles exist in multiple states sim...",
-        "score": 9.71,
-        "critique": "Featuring an incredibly personal and mind-bending hook, this variant effectively simplifies a complex quantum concept into a profound philosophical inquiry. While its hook is arguably the most captivating, the CTA provides a good, but slightly less direct, question loop compared to Variant #1."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Hidden Physics",
-        "title": "Universe Made of Ghost Energy?",
-        "word_count": 113,
-        "hook": "Our universe is governed by invisible forces we can barely detect, making up ninety-five percent of ...",
-        "score": 9.6,
-        "critique": "This script offers a strong, intriguing hook about the universe's invisible forces and maintains a clear, educational narrative about dark matter and energy. Though solid and informative, its hook is slightly less viscerally impactful than the top contenders."
-      }
-    ],
-    "winning_script": {
-      "title": "Galaxy-Sized Destroyers Exist",
-      "text": "A single, distant beacon of unimaginable power rips holes through space-time, consuming everything. These quasars, at the heart of nascent galaxies, unleash a torrent of energy brighter than an entire galaxy, powered by supermassive black holes devouring vast amounts of matter. Imagine a gamma-ray burst, a brief, hyper-energetic explosion from a collapsing star, capable of sterilizing planets across thousands of light-years with a devastating beam lasting mere seconds. These cosmic cataclysms unfold constantly across the universe, reminding us of the raw, untamed forces that operate far beyond our human scale and comprehension. The sheer, indifferent power of these events, completely oblivious to our existence, hints at a universe filled with forces beyond our control, which makes experts constantly wonder:",
-      "score": 9.77,
-      "critique": "This variant stands out for its incredibly vivid and dramatic hook, immediately plunging the viewer into cosmic terror and awe. The escalating narrative and perfect title synergy make it the most viscerally engaging and memorable opening, positioning it as the strongest overall."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Astronomy",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "quasar explosion",
-      "gamma ray burst",
-      "black hole accretion disk",
-      "supernova shockwave",
-      "colliding galaxies",
-      "chaotic space storm"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Scary Space Mysteries Theme)"
-  },
-  {
     "id": "run-40205523843",
     "github_run_number": 259,
     "github_run_id": 40205523843,
@@ -7543,6 +7469,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nMassive ten-foot worms thrive inside pitch-black volcanic rifts where boiling toxic water snuffs out normal ocean life. Riftia pachyptila completely lacks a digestive system, surviving entirely off internal chemotrophic sulfur-oxidising bacteria.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/Qe4nXDx3ZVI\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Monster That Thrives on Pure Poison \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-49266434509",
+    "github_run_number": 353,
+    "github_run_id": 49266434509,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/49266434509",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-14T10:44:43.944611Z",
+    "category": "Deep Sea & Prehistoric Survivors",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 3,
+        "angle": "Alien Ocean Anatomy",
+        "title": "The Only Animal With Mirror Eyes",
+        "word_count": 83,
+        "hook": "The ghostly spookfish Dolichopteryx longipes possesses the only biological mirrors ever discovered i...",
+        "score": 9.75,
+        "critique": "Delivers an irresistible, scientifically elite curiosity gap centered on the vertebrate world's only mirror-based optical system in Dolichopteryx longipes. The escalation from reflective physics to cone-free rod density is expertly calibrated, concluding with a grammatically seamless loop."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Crushing Pressure Adaptations",
+        "title": "The Fish With a Living Glass Skull",
+        "word_count": 85,
+        "hook": "A fluid dome of transparent soft tissue shields the protruding telescoping eyes of the deep-sea spoo...",
+        "score": 9.48,
+        "critique": "Features an exceptional title and visceral description of the refractive fluid shield counteracting siphonophore stings. The pacing is razor-sharp across 83 words, seamlessly connecting the biomechanical gizzard to a flawless circular loop."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Abyssal Zone Nightmares",
+        "title": "The Phantom That Robs Stinging Jellies",
+        "word_count": 84,
+        "hook": "Venomous siphonophore tentacles deliver zero harm to the bizarre food-stealing barreleye fish. Armed...",
+        "score": 9.35,
+        "critique": "Capitalizes on a dynamic kleptoparasitic hook detailing how the barreleye braves lethal nematocysts to steal food. The breakdown of the epibranchial crumenal organ is tight and punchy, though the ending loop is slightly less poetic than Variant 3's."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Bioluminescent Lures",
+        "title": "The Deep Sea Fish With Glowing Guts",
+        "word_count": 81,
+        "hook": "Living bacterial lanterns glow from inside the belly and rectal pouch of the deep-sea spookfish. Gen...",
+        "score": 9.15,
+        "critique": "Presents a fascinating counterillumination angle that accurately highlights the ventral sole and symbiotic Photobacterium colonies. While mechanically sound and well-paced at 82 words, the gut lantern hook lacks the immediate shock value of the mirror eye discovery."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Deep Trench Giants",
+        "title": "The Fish With Telescoping Eyes",
+        "word_count": 83,
+        "hook": "Giant green tubular eyes dominate the transparent skulls of deep-sea barreleye fish hunting thousand...",
+        "score": 8.85,
+        "critique": "A vivid description of the green tubular eyes and crumenal organ, though the title is slightly pedestrian compared to its competitors. At 77 words it falls just beneath the optimal 80-95 word narrative sweet spot, though the loop transition remains clean."
+      }
+    ],
+    "winning_script": {
+      "title": "The Only Animal With Mirror Eyes",
+      "text": "The ghostly spookfish Dolichopteryx longipes possesses the only biological mirrors ever discovered in vertebrate eyes. Unlike standard marine predators that rely exclusively on refractive lenses, this slender ocean phantom combines focusing lenses with true reflective mirrors to concentrate faint incoming light. These optical structures bounce minimal downwelling photons directly onto ultra-dense rhodopsin rod retinas lacking cone cells entirely. Its transparent white body drifts undetected through deep ocean currents, processing crystal-clear images in near-pitch darkness, proving that abyssal evolution manufactures alien optical machinery where:",
+      "score": 9.75,
+      "critique": "Delivers an irresistible, scientifically elite curiosity gap centered on the vertebrate world's only mirror-based optical system in Dolichopteryx longipes. The escalation from reflective physics to cone-free rod density is expertly calibrated, concluding with a grammatically seamless loop."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/eIx_n0Mju4g",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Barreleye",
+    "music_track": "deep_void_drone.mp3",
+    "search_keywords": [
+      "spookfish swimming abyssal zone",
+      "deep water fish macro lens",
+      "glowing underwater marine life",
+      "ocean trench dark water",
+      "bioluminescent plankton glowing",
+      "deep sea creature macro",
+      "transparent squid drifting",
+      "underwater sunlight rays fading"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)",
+    "social_posts": {
+      "x_post": "The ghostly spookfish Dolichopteryx longipes possesses the only biological mirrors ever discovered in vertebrate eyes.\n\nUnlike standard marine predators that rely exclusively on refractive lenses, this slender ocean phantom combines focusing lenses with true reflective mirrors to",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThe ghostly spookfish Dolichopteryx longipes possesses the only biological mirrors ever discovered in vertebrate eyes. Unlike standard marine predators that rely exclusively on refractive lenses, this slender ocean phantom combines focusing lenses with true reflective mirrors to concentrate faint incoming light.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/eIx_n0Mju4g\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Only Animal With Mirror Eyes \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
