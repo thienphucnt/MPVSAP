@@ -1,70 +1,5 @@
 [
   {
-    "id": "run-40205523843",
-    "github_run_number": 259,
-    "github_run_id": 40205523843,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/40205523843",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-25T15:11:59.406062Z",
-    "category": "Scary Space Mysteries",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Astronomical Mystery",
-        "title": "Shadow on an Alien World!",
-        "word_count": 127,
-        "hook": "A recent alien planet discovery now harbors an impossible, perfectly spherical shadow after a catacl...",
-        "score": 9.86,
-        "critique": "This variant excels with a uniquely mind-bending and visually powerful mystery, immediately hooking the viewer with a phenomenon that defies all known physics. Its narrative expertly escalates the cosmic anomaly's unsettling characteristics, making it the strongest contender for sustained intrigue."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Cosmic Terror",
-        "title": "The Asteroid With Intent",
-        "word_count": 123,
-        "hook": "A \"planet killer\" asteroid now races towards us, but its impossibly precise trajectory suggests some...",
-        "score": 9.8,
-        "critique": "Offering immediate high stakes and a chilling twist, this script masterfully builds cosmic terror with a sense of deliberate intent behind the threat. Its clear escalation and specific details create a compelling and urgent narrative that keeps the audience on edge."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Quantum Paradox",
-        "title": "Observing the Past into Existence",
-        "word_count": 130,
-        "hook": "After a massive solar storm warning, quantum entanglement experiments are revealing impossible tempo...",
-        "score": 9.64,
-        "critique": "This variant presents a profoundly intellectual paradox with a compelling title that explores the very fabric of reality. While its depth is admirable, the initial hook may require slightly more cognitive investment from a broad audience compared to the more visceral immediate mysteries of the other variants."
-      }
-    ],
-    "winning_script": {
-      "title": "Shadow on an Alien World!",
-      "text": "A recent alien planet discovery now harbors an impossible, perfectly spherical shadow after a cataclysmic supernova explosion, baffling astronomers worldwide. This mysterious dark void, observed on planet Kepler-one-hundred-eighty-six-f, doesn't shift with its star's rotation or stellar winds, defying all known physics. Scientists initially attributed the immense blackout to space debris, but orbiting observatories confirmed no physical obstruction. The shadow itself seems to be an absence of light, actively absorbing photons from the surrounding area with unnerving efficiency. It grows incrementally larger each century, a cosmic anomaly that shouldn't exist, a slow-moving darkness. Researchers are now hypothesizing it could be an exotic form of matter or perhaps something entirely unknown to science. The implications are profound, suggesting fundamental cosmic laws might be misunderstood, leaving astrophysicists to repeatedly ask:",
-      "score": 9.86,
-      "critique": "This variant excels with a uniquely mind-bending and visually powerful mystery, immediately hooking the viewer with a phenomenon that defies all known physics. Its narrative expertly escalates the cosmic anomaly's unsettling characteristics, making it the strongest contender for sustained intrigue."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Spaceflight",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "telescope view",
-      "deep space",
-      "celestial object",
-      "distant planet",
-      "cosmic dust",
-      "light anomaly"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Scary Space Mysteries Theme)"
-  },
-  {
     "id": "run-40371632035",
     "github_run_number": 260,
     "github_run_id": 40371632035,
@@ -7572,6 +7507,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThe ghostly spookfish Dolichopteryx longipes possesses the only biological mirrors ever discovered in vertebrate eyes. Unlike standard marine predators that rely exclusively on refractive lenses, this slender ocean phantom combines focusing lenses with true reflective mirrors to concentrate faint incoming light.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/eIx_n0Mju4g\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Only Animal With Mirror Eyes \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-49540777005",
+    "github_run_number": 354,
+    "github_run_id": 49540777005,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/49540777005",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-15T12:44:04.010860Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 2,
+        "angle": "Microscopic Titans",
+        "title": "How This Octopus Fakes Deadly Venom",
+        "word_count": 85,
+        "hook": "Microscopic pigment cells instantly convert this defenseless octopus into deadly marine serpents. By...",
+        "score": 9.68,
+        "critique": "Delivers an extraordinary, hyper-specific biomechanical breakdown of the sea snake posture with immaculate pacing and zero fluff. The title synergy is organic and compelling, culminating in a flawless syntactic loop."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Evolutionary Cheat Codes",
+        "title": "The Ocean's Ultimate Shapeshifter",
+        "word_count": 84,
+        "hook": "This two-foot mimic octopus effortlessly impersonates venomous ocean predators to deceive hungry car...",
+        "score": 9.35,
+        "critique": "Features an impressive quantitative escalation detailing the octopus's flatfish imitation rate alongside an effective loop CTA. It narrowly trails Variant 2 due to a slightly broader, less visceral opening hook."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Cellular Regeneration",
+        "title": "The Creature That Rebuilds Its Form",
+        "word_count": 86,
+        "hook": "Cellular shape-shifting allows this small soft-bodied cephalopod to physically reconstruct itself in...",
+        "score": 8.7,
+        "critique": "Presents strong visual diversity by showcasing lionfish and jellyfish postures across tightly timed sentences. However, phrasing its mimicry as cellular reconstruction into different animal phyla edges on biological hyperbole."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Physics-Defying Anatomy",
+        "title": "The Boneless Master of Disguise",
+        "word_count": 87,
+        "hook": "An elastic two-foot cephalopod warps its pencil-thin arms into completely impossible geometrical con...",
+        "score": 8.52,
+        "critique": "Effectively highlights the boneless geometry and distinct target shapes assumed across murky substrates. Inclusion of the discovery date stalls narrative momentum during the crucial mid-script escalation."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Sonic & Thermal Weapons",
+        "title": "This Jet-Powered Octopus Vanishes",
+        "word_count": 84,
+        "hook": "Pressurized water blasts through a specialized funnel to launch the mimic octopus across shallow est...",
+        "score": 8.2,
+        "critique": "Maintains accurate siphon hydrodynamics and estuary hunting context with clean opening grammar. However, framing the hook primarily around jet propulsion distracts from the core cognitive marvel of its deceptive mimicry."
+      }
+    ],
+    "winning_script": {
+      "title": "How This Octopus Fakes Deadly Venom",
+      "text": "Microscopic pigment cells instantly convert this defenseless octopus into deadly marine serpents. By firing specialized chromatophores beneath its skin, the mimic octopus shifts from its natural light beige camouflage into stark white and brown warning stripes. When threatened on shallow sand flats under fifteen meters deep, it buries six of its pencil-thin arms and extends the remaining two in parallel alignment, flawlessly copying a venomous sea snake. Confused predators retreat from the fake reptile, proving that survival on muddy silt beds relies entirely on how:",
+      "score": 9.68,
+      "critique": "Delivers an extraordinary, hyper-specific biomechanical breakdown of the sea snake posture with immaculate pacing and zero fluff. The title synergy is organic and compelling, culminating in a flawless syntactic loop."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/VSAfWnmDLcs",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Mimic_octopus",
+    "music_track": "cosmic_dark_techno.mp3",
+    "search_keywords": [
+      "mimic octopus macro",
+      "sea snake swimming",
+      "sandy seabed underwater",
+      "octopus chromatophores closeup",
+      "striped ocean predator",
+      "tropical marine life",
+      "shallow ocean water",
+      "underwater macro creature"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "Microscopic pigment cells instantly convert this defenseless octopus into deadly marine serpents.\n\nBy firing specialized chromatophores beneath its skin, the mimic octopus shifts from its natural light beige camouflage into stark white and brown warning stripes.\n\nWatch the 35s br",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nMicroscopic pigment cells instantly convert this defenseless octopus into deadly marine serpents. By firing specialized chromatophores beneath its skin, the mimic octopus shifts from its natural light beige camouflage into stark white and brown warning stripes.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/VSAfWnmDLcs\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "How This Octopus Fakes Deadly Venom \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
