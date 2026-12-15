@@ -676,7 +676,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/clX5NUrew0A",
     "youtube_stats": {
-      "views": 1084,
+      "views": 1085,
       "likes": 27,
       "comments": 0,
       "outlier_multiplier": 1.07
@@ -7050,7 +7050,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/vGsbSECZv6c",
     "youtube_stats": {
-      "views": 1075,
+      "views": 1077,
       "likes": 16,
       "comments": 0,
       "outlier_multiplier": 1.06
@@ -7153,7 +7153,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Y4ZF696_lCE",
     "youtube_stats": {
-      "views": 2032,
+      "views": 2033,
       "likes": 35,
       "comments": 0,
       "outlier_multiplier": 2.0
@@ -7304,7 +7304,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Qe4nXDx3ZVI",
     "youtube_stats": {
-      "views": 1081,
+      "views": 1082,
       "likes": 23,
       "comments": 0,
       "outlier_multiplier": 1.06
@@ -7407,7 +7407,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/eIx_n0Mju4g",
     "youtube_stats": {
-      "views": 217,
+      "views": 218,
       "likes": 8,
       "comments": 0,
       "outlier_multiplier": 0.21
@@ -7510,10 +7510,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/VSAfWnmDLcs",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 184,
+      "likes": 1,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.18
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Mimic_octopus",
@@ -7615,7 +7615,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
