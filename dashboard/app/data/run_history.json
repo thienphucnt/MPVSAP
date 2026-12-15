@@ -1,79 +1,5 @@
 [
   {
-    "id": "run-40371632035",
-    "github_run_number": 260,
-    "github_run_id": 40371632035,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/40371632035",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-26T17:49:08.704651Z",
-    "category": "Scary Space Mysteries",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 3,
-        "angle": "Astronomical Mystery",
-        "title": "Moons That Shouldn't Be There!",
-        "word_count": 120,
-        "hook": "Moons that shouldn't be there, like Neptune's colossal Triton, haunt the outer Solar System with an ...",
-        "score": 9.95,
-        "critique": "With its compelling focus on Triton's impossible origin, this script masterfully creates an astronomical mystery that is both specific and grand. The narrative expertly builds tension around a tangible anomaly, making it the strongest entry for immediate intrigue and factual depth."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Existential Scale",
-        "title": "Beyond Our Edge, A Frozen Ocean!",
-        "word_count": 128,
-        "hook": "Beyond our edge, a frozen ocean of celestial objects dwarfs our entire understanding of the Solar Sy...",
-        "score": 9.85,
-        "critique": "This variant crafts an immediately expansive and existentially profound narrative, effectively translating the Kuiper Belt's scale into a captivating hook. Its seamless open loop invites deep thought, ranking it highly among its peers for philosophical depth and broad appeal."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Hidden Physics",
-        "title": "Ice That Defies The Laws!",
-        "word_count": 113,
-        "hook": "Ice that defies the laws of physics might exist, frozen in the outer reaches of our own Solar System...",
-        "score": 9.7,
-        "critique": "Focusing on hidden physics, this script creates a unique curiosity gap around exotic materials, building a compelling case for undiscovered science. Its well-structured progression and clear theoretical angles position it as a strong contender for intellectually curious viewers seeking scientific theory."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Deep Void Anomaly",
-        "title": "The Impossible Cosmic Highway!",
-        "word_count": 121,
-        "hook": "The impossible cosmic highway slices through the deep void, a linear structure of dark matter that d...",
-        "score": 8.6,
-        "critique": "While possessing a highly imaginative hook and strong internal structure, this script's premise feels overly speculative and detached from established astronomical discourse from a 'Portal:Astronomy' context. Its conceptual leap weakens its organic appeal and retention for an audience expecting grounded astronomy."
-      }
-    ],
-    "winning_script": {
-      "title": "Moons That Shouldn't Be There!",
-      "text": "Moons that shouldn't be there, like Neptune's colossal Triton, haunt the outer Solar System with an impossible origin story. This moon orbits backward, against Neptune's rotation, a clear sign it was captured from elsewhere, likely the Kuiper Belt. But Triton is immense, nearly the size of Pluto. For Neptune's gravity to capture such a giant, a catastrophic, chaotic event would have unfolded, destabilizing the entire system. How did Triton slow down enough to be caught without spiraling into Neptune or being flung out entirely? The mechanics of such a massive capture are still poorly understood, hinting at ancient, gravitational dances or unknown cosmic interventions during our Solar System's violent youth, and that's why their erratic orbits still make astronomers ask:",
-      "score": 9.95,
-      "critique": "With its compelling focus on Triton's impossible origin, this script masterfully creates an astronomical mystery that is both specific and grand. The narrative expertly builds tension around a tangible anomaly, making it the strongest entry for immediate intrigue and factual depth."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Astronomy",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "neptune and moons",
-      "gravitational field anomaly",
-      "ancient cosmic event",
-      "orbital mechanics simulation",
-      "mysterious celestial body",
-      "telescope observing moon"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Scary Space Mysteries Theme)"
-  },
-  {
     "id": "run-40545768836",
     "github_run_number": 261,
     "github_run_id": 40545768836,
@@ -7610,6 +7536,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nMicroscopic pigment cells instantly convert this defenseless octopus into deadly marine serpents. By firing specialized chromatophores beneath its skin, the mimic octopus shifts from its natural light beige camouflage into stark white and brown warning stripes.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/VSAfWnmDLcs\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "How This Octopus Fakes Deadly Venom \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-49590770813",
+    "github_run_number": 355,
+    "github_run_id": 49590770813,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/49590770813",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-15T16:45:26.685483Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 5,
+        "angle": "Extreme Survival Limits",
+        "title": "The Rodent That Survives Without Oxygen",
+        "word_count": 86,
+        "hook": "This bizarre pink rodent can survive eighteen minutes in a zero oxygen environment without suffering...",
+        "score": 9.7,
+        "critique": "Delivers an elite biological shock hook paired with razor-sharp escalation of verifiable physiological stats (18-minute anoxia and 80% carbon dioxide tolerance). The narrative pacing maintains intense retention throughout and cycles into a grammatically flawless, addictive loop."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Physics-Defying Anatomy",
+        "title": "The Jaw That Digs Soil Without Swallowing",
+        "word_count": 83,
+        "hook": "This tiny burrowing rodent uses one fourth of its entire muscular system just to operate its digging...",
+        "score": 9.35,
+        "critique": "Features exceptional physical and anatomical imagery with the lips sealing behind incisors and bidirectional burrow mobility. The pacing is remarkably tight and escalates naturally into an effortless, seamless loop back to the opening hook."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Microscopic Titans",
+        "title": "The Mammal Immune to Cancer",
+        "word_count": 84,
+        "hook": "This tiny thirty gram rodent defies mammalian biology by remaining completely immune to lethal cellu...",
+        "score": 8.45,
+        "critique": "The cancer resistance narrative is inherently compelling and loops smoothly, but the immediate contradiction between 'thirty gram' and 'thirty five grams' in consecutive sentences hurts polish. It also leans on slight biological repetition regarding cellular decay rather than escalating distinct biomechanical mechanisms."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Evolutionary Cheat Codes",
+        "title": "The Underground Rodent Immune to Pain",
+        "word_count": 83,
+        "hook": "How does a small underground mammal evolve complete immunity to pain while building an insect like c...",
+        "score": 7.95,
+        "critique": "Attempting to stitch skin nociception together with eusocial queen hierarchies creates a disjointed narrative split rather than a singular focused escalation. The question-based hook also creates an awkward grammatical clash with the ending connector 'which explains why:'."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Sonic & Thermal Weapons",
+        "title": "The Cold-Blooded Mammal Below Earth",
+        "word_count": 84,
+        "hook": "Which mammal abandons internal warm body heat to survive beneath the scorching African earth? The na...",
+        "score": 7.8,
+        "critique": "The exploration of poikilothermy in mammals is scientifically solid, but opening with an overt question reduces visceral punch. Furthermore, transitioning from 'demonstrating why:' directly into a question format causes friction in the infinite loop structure."
+      }
+    ],
+    "winning_script": {
+      "title": "The Rodent That Survives Without Oxygen",
+      "text": "This bizarre pink rodent can survive eighteen minutes in a zero oxygen environment without suffering any damage. The naked mole rat possesses underdeveloped lungs paired with specialized hemoglobin that exhibits an extremely high affinity for oxygen. In subterranean tunnels, it endures five hours at just five percent oxygen and withstands eighty percent carbon dioxide. During extended hunger, its metabolic rate drops by twenty five percent. Even after losing consciousness in total anoxia, it revives completely unharmed. This unprecedented physiological tolerance redefines extreme mammalian survival, proving how:",
+      "score": 9.7,
+      "critique": "Delivers an elite biological shock hook paired with razor-sharp escalation of verifiable physiological stats (18-minute anoxia and 80% carbon dioxide tolerance). The narrative pacing maintains intense retention throughout and cycles into a grammatically flawless, addictive loop."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/K_BZhByiXhs",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
+    "music_track": "deep_void_drone.mp3",
+    "search_keywords": [
+      "naked mole rat underground tunnel",
+      "dark oxygen depleted burrow system",
+      "burrowing rodent macro shot",
+      "subterranean animal oxygen survival",
+      "microscopic blood cell animation",
+      "african soil underground network",
+      "naked mole rat resting tunnel",
+      "burrowing mammal deep underground"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "This bizarre pink rodent can survive eighteen minutes in a zero oxygen environment without suffering any damage.\n\nThe naked mole rat possesses underdeveloped lungs paired with specialized hemoglobin that exhibits an extremely high affinity for oxygen.\n\nWatch the 35s breakdown: ht",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThis bizarre pink rodent can survive eighteen minutes in a zero oxygen environment without suffering any damage. The naked mole rat possesses underdeveloped lungs paired with specialized hemoglobin that exhibits an extremely high affinity for oxygen.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/K_BZhByiXhs\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Rodent That Survives Without Oxygen \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
