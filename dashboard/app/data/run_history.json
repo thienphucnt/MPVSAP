@@ -6987,7 +6987,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Y4ZF696_lCE",
     "youtube_stats": {
-      "views": 2040,
+      "views": 2046,
       "likes": 35,
       "comments": 0,
       "outlier_multiplier": 2.01
@@ -7447,7 +7447,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/K_BZhByiXhs",
     "youtube_stats": {
-      "views": 22,
+      "views": 24,
       "likes": 1,
       "comments": 0,
       "outlier_multiplier": 0.02
@@ -7550,10 +7550,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/-SjfJG02ELg",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 787,
+      "likes": 23,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.77
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Polar_bear",
@@ -7655,7 +7655,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Goliath_birdeater",
