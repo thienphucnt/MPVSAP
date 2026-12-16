@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-40923668352",
-    "github_run_number": 263,
-    "github_run_id": 40923668352,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/40923668352",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-29T17:45:40.667539Z",
-    "category": "Morbid or Silly History Facts",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Forgotten Cover-Ups",
-        "title": "Mercia's Forgotten Horror",
-        "word_count": 120,
-        "hook": "A king's brutal punishment, officially sanctioned, erased a rival from power, but the full horror wa...",
-        "score": 9.62,
-        "critique": "This variant boasts an exceptionally strong hook by immediately promising a 'forgotten horror' and 'deliberately obscured' truth, which is highly compelling for a YouTube audience. Its title 'Mercia's Forgotten Horror' perfectly encapsulates this angle, making it the strongest overall contender."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Secret Conspiracies",
-        "title": "Mercian Throne Mystery",
-        "word_count": 113,
-        "hook": "A king's sudden, short reign ended abruptly, paving the way for another's rise, fueling whispers of ...",
-        "score": 9.58,
-        "critique": "With 'Mercian Throne Mystery,' this variant delivers an excellent conspiracy-theory hook, immediately piquing curiosity about a 'hidden coup' and swift power transfer. Its narrative skillfully interweaves historical details to support a 'coordinated effort,' making it a very close second to the winning entry."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Untold Historical Irony",
-        "title": "Pope's Twisted Blessing",
-        "word_count": 107,
-        "hook": "A spiritual leader's blessing once greenlit an act of brutal disfigurement, intending peace, but sec...",
-        "score": 9.52,
-        "critique": "This script presents a compelling central irony with a strong opening that highlights a 'twisted blessing' enabling brutal disfigurement. The narrative effectively builds on this paradox, though it narrowly misses the top spot due to slightly less mystery-driven language compared to the strongest variant."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Tragic Miscalculations",
-        "title": "King's Fatal Comeback",
-        "word_count": 116,
-        "hook": "A king's bold return from exile, meant to reclaim a throne, shockingly led to his permanent disfigur...",
-        "score": 9.52,
-        "critique": "This variant excels in crafting a personal tragedy with a potent hook emphasizing a 'devastating miscalculation' and 'permanent disfigurement.' Its narrative effectively details Eadberht's fatal decision, offering a strong emotional pull comparable to the top scripts."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Bizarre Laws",
-        "title": "Divine Curse: Ancient Law?",
-        "word_count": 114,
-        "hook": "A spiritual decree once turned a king into a pariah, legitimizing brutal conquest through divine cur...",
-        "score": 8.8,
-        "critique": "While addressing an interesting angle of 'bizarre laws,' this script's hook is slightly diluted by the common 'Imagine a time when...' trope, reducing its immediate impact. The narrative, though clear, lacks the escalating drama found in other variants, leading to a lower comparative score."
-      }
-    ],
-    "winning_script": {
-      "title": "Mercia's Forgotten Horror",
-      "text": "A king's brutal punishment, officially sanctioned, erased a rival from power, but the full horror was deliberately obscured by those in power. King Coenwulf of Mercia needed to secure his claim, facing a direct challenge from Eadberht Pr\u00e6n, who returned from Frankish exile to seize Kent. Coenwulf could not move without religious authority. Pope Leo the Third's anathematization provided the perfect legal and spiritual cover. Eadberht was captured, then brutally blinded, a common but horrific practice. While records laud Coenwulf's reign stability, the papally approved mutilation became a forgotten footnote, overshadowed by narratives of righteous conquest. This act of violence, vital for consolidating power, was systematically minimized, keeping a darker truth from subsequent historical accounts, which makes historians consistently wonder:",
-      "score": 9.62,
-      "critique": "This variant boasts an exceptionally strong hook by immediately promising a 'forgotten horror' and 'deliberately obscured' truth, which is highly compelling for a YouTube audience. Its title 'Mercia's Forgotten Horror' perfectly encapsulates this angle, making it the strongest overall contender."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:History",
-    "music_track": "grave_matters.mp3",
-    "search_keywords": [
-      "ancient decree",
-      "wax seals",
-      "monastic scriptorium",
-      "shadowed cloister",
-      "heavy chains",
-      "historical map"
-    ],
-    "voice_actor": "af_heart (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Morbid or Silly History Facts Theme)"
-  },
-  {
     "id": "run-41158662000",
     "github_run_number": 264,
     "github_run_id": 41158662000,
@@ -7679,6 +7596,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nA massive six ounce arachnid silently snatches venomous snakes from rainforest floors without ever spinning a web. Theraphosa blondi relies on sensitive tactile hairs across its thirty centimeter leg span instead of silk snares.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/LB0w2euO2ME\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The World's Heaviest Spider Hunts With... \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-49926476769",
+    "github_run_number": 358,
+    "github_run_id": 49926476769,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/49926476769",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-16T23:06:44.737346Z",
+    "category": "Apex Predators & Deadly Matchups",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 3,
+        "angle": "Evolutionary Overkill",
+        "title": "Nature Built the Ultimate Aerial Overkill",
+        "word_count": 84,
+        "hook": "Three hundred twenty-five million years of evolution engineered an insect designed for pure biologic...",
+        "score": 9.8,
+        "critique": "Variant #3 delivers a masterclass in high-stakes pacing, combining 325-million-year fossil records with the extreme 5-year nymph to 5-week adult lifespan contrast. Its title-to-script synergy is exceptional and the seamless loop back to the opening hook creates an elite viewer retention engine."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Lethal Hunting Mechanics",
+        "title": "The Motion Camouflage Aerial Ambush",
+        "word_count": 85,
+        "hook": "This flying assassin weaponizes optical illusions to execute virtually undetectable aerial ambushes....",
+        "score": 9.55,
+        "critique": "Variant #4 excels in visual sensory language by framing motion camouflage as optical illusion weaponization. It features crisp biomechanical escalation and flawless title alignment, finishing just behind Variant #3 only due to a slightly less dramatic time-scale perspective."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Venom Immunity",
+        "title": "The Aerial Killer That Ignores Venom",
+        "word_count": 84,
+        "hook": "Injecting deadly venom offers zero protection against an aerial predator that ambushes targets mid-f...",
+        "score": 9.35,
+        "critique": "Variant #1 sets up a captivating counter-intuitive premise around venom immunity and pairs it with precise biomechanical stats like the 24,000 ommatidia count. The concluding clause loops flawlessly back into the opening sentence, though the angle is slightly less visually dramatic than the evolutionary focus."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Unstoppable Bite Force",
+        "title": "Why Speed Beats Crushing Bite Force",
+        "word_count": 88,
+        "hook": "Crushing bite force means nothing when an aerial predator obliterates targets before they can react....",
+        "score": 9.3,
+        "critique": "Variant #5 presents a compelling hook subverting brute bite force in favor of aerodynamic velocity and instantaneous interception. The script maintains clean scientific rigor and transitions seamlessly into the looping prompt, providing a strong top-tier entry."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Pack Strategy Mastery",
+        "title": "Why This Solitary Hunter Beats the Pack",
+        "word_count": 91,
+        "hook": "Coordinated pack tactics cannot rival the solitary strike precision of an adult dragonfly. While soc...",
+        "score": 9.2,
+        "critique": "Variant #2 presents an engaging comparative angle contrasting solitary efficiency with social pack hunters while accurately explaining the Anisoptera wing structure. The narrative flows smoothly into a tight loop, though comparing an insect to social pack hunters feels slightly forced contextually."
+      }
+    ],
+    "winning_script": {
+      "title": "Nature Built the Ultimate Aerial Overkill",
+      "text": "Three hundred twenty-five million years of evolution engineered an insect designed for pure biological overkill. Upper Carboniferous fossils reveal ancient dragonfly relatives called Meganisoptera that commanded prehistoric skies with wingspans reaching thirty inches. Modern dragonflies preserve this extreme design, equipping their elongated bodies with multifaceted compound eyes containing nearly twenty-four thousand ommatidia each. Developing for up to five years underwater as predatory nymphs before flying for just five weeks, they execute ocean migrations and lethal aerial ambushes, proving that nature created ultimate overkill when:",
+      "score": 9.8,
+      "critique": "Variant #3 delivers a masterclass in high-stakes pacing, combining 325-million-year fossil records with the extreme 5-year nymph to 5-week adult lifespan contrast. Its title-to-script synergy is exceptional and the seamless loop back to the opening hook creates an elite viewer retention engine."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/utxflkodegk",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Dragonfly",
+    "music_track": "epic_dark_trap.mp3",
+    "search_keywords": [
+      "dragonfly fossil rock stone",
+      "dragonfly nymph underwater pond",
+      "giant dragonfly macro nature",
+      "wetland swamp ancient forest",
+      "dragonfly wings sunlight macro",
+      "pond nymph aquatic insect",
+      "dragonfly perched riverbank",
+      "freshwater wetland vegetation"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)",
+    "social_posts": {
+      "x_post": "Three hundred twenty-five million years of evolution engineered an insect designed for pure biological overkill.\n\nUpper Carboniferous fossils reveal ancient dragonfly relatives called Meganisoptera that commanded prehistoric skies with wingspans reaching thirty inches.\n\nWatch the",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThree hundred twenty-five million years of evolution engineered an insect designed for pure biological overkill. Upper Carboniferous fossils reveal ancient dragonfly relatives called Meganisoptera that commanded prehistoric skies with wingspans reaching thirty inches.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/utxflkodegk\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Nature Built the Ultimate Aerial Overkill \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
