@@ -6246,7 +6246,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/aZQTpMChN_I",
     "youtube_stats": {
-      "views": 264,
+      "views": 265,
       "likes": 5,
       "comments": 0,
       "outlier_multiplier": 0.26
@@ -6555,10 +6555,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/4-ffQSAJlRY",
     "youtube_stats": {
-      "views": 563,
+      "views": 571,
       "likes": 14,
       "comments": 0,
-      "outlier_multiplier": 0.55
+      "outlier_multiplier": 0.56
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
@@ -6761,7 +6761,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/JHljuAf7V7c",
     "youtube_stats": {
-      "views": 1280,
+      "views": 1276,
       "likes": 29,
       "comments": 0,
       "outlier_multiplier": 1.26
@@ -6864,7 +6864,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/uiJkbj_hilE",
     "youtube_stats": {
-      "views": 1259,
+      "views": 1261,
       "likes": 21,
       "comments": 1,
       "outlier_multiplier": 1.24
@@ -6967,10 +6967,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/vGsbSECZv6c",
     "youtube_stats": {
-      "views": 1077,
+      "views": 1083,
       "likes": 16,
       "comments": 0,
-      "outlier_multiplier": 1.06
+      "outlier_multiplier": 1.07
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Lamprey",
@@ -7070,10 +7070,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Y4ZF696_lCE",
     "youtube_stats": {
-      "views": 2033,
+      "views": 2040,
       "likes": 35,
       "comments": 0,
-      "outlier_multiplier": 2.0
+      "outlier_multiplier": 2.01
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hairworm",
@@ -7221,7 +7221,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Qe4nXDx3ZVI",
     "youtube_stats": {
-      "views": 1082,
+      "views": 1080,
       "likes": 23,
       "comments": 0,
       "outlier_multiplier": 1.06
@@ -7324,10 +7324,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/eIx_n0Mju4g",
     "youtube_stats": {
-      "views": 218,
+      "views": 219,
       "likes": 8,
       "comments": 0,
-      "outlier_multiplier": 0.21
+      "outlier_multiplier": 0.22
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Barreleye",
@@ -7427,10 +7427,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/VSAfWnmDLcs",
     "youtube_stats": {
-      "views": 184,
-      "likes": 1,
+      "views": 241,
+      "likes": 2,
       "comments": 0,
-      "outlier_multiplier": 0.18
+      "outlier_multiplier": 0.24
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Mimic_octopus",
@@ -7530,10 +7530,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/K_BZhByiXhs",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 22,
+      "likes": 1,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.02
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
@@ -7635,7 +7635,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Polar_bear",
