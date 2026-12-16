@@ -1147,7 +1147,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/oUMs-8Yvmvw",
     "youtube_stats": {
-      "views": 1083,
+      "views": 1084,
       "likes": 23,
       "comments": 0,
       "outlier_multiplier": 1.07
@@ -4746,7 +4746,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/MGkgE-H00v0",
     "youtube_stats": {
-      "views": 1262,
+      "views": 1264,
       "likes": 20,
       "comments": 0,
       "outlier_multiplier": 1.24
@@ -6389,10 +6389,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/4-ffQSAJlRY",
     "youtube_stats": {
-      "views": 571,
+      "views": 576,
       "likes": 14,
       "comments": 0,
-      "outlier_multiplier": 0.56
+      "outlier_multiplier": 0.57
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
@@ -6595,7 +6595,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/JHljuAf7V7c",
     "youtube_stats": {
-      "views": 1276,
+      "views": 1277,
       "likes": 29,
       "comments": 0,
       "outlier_multiplier": 1.26
@@ -6698,7 +6698,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/uiJkbj_hilE",
     "youtube_stats": {
-      "views": 1261,
+      "views": 1262,
       "likes": 21,
       "comments": 1,
       "outlier_multiplier": 1.24
@@ -6801,7 +6801,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/vGsbSECZv6c",
     "youtube_stats": {
-      "views": 1083,
+      "views": 1084,
       "likes": 16,
       "comments": 0,
       "outlier_multiplier": 1.07
@@ -6904,10 +6904,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Y4ZF696_lCE",
     "youtube_stats": {
-      "views": 2046,
+      "views": 2052,
       "likes": 35,
       "comments": 0,
-      "outlier_multiplier": 2.01
+      "outlier_multiplier": 2.02
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hairworm",
@@ -7055,7 +7055,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Qe4nXDx3ZVI",
     "youtube_stats": {
-      "views": 1080,
+      "views": 1082,
       "likes": 23,
       "comments": 0,
       "outlier_multiplier": 1.06
@@ -7158,7 +7158,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/eIx_n0Mju4g",
     "youtube_stats": {
-      "views": 219,
+      "views": 223,
       "likes": 8,
       "comments": 0,
       "outlier_multiplier": 0.22
@@ -7261,10 +7261,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/VSAfWnmDLcs",
     "youtube_stats": {
-      "views": 241,
-      "likes": 2,
+      "views": 312,
+      "likes": 3,
       "comments": 0,
-      "outlier_multiplier": 0.24
+      "outlier_multiplier": 0.31
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Mimic_octopus",
@@ -7364,10 +7364,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/K_BZhByiXhs",
     "youtube_stats": {
-      "views": 24,
+      "views": 37,
       "likes": 1,
       "comments": 0,
-      "outlier_multiplier": 0.02
+      "outlier_multiplier": 0.04
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
@@ -7467,10 +7467,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/-SjfJG02ELg",
     "youtube_stats": {
-      "views": 787,
-      "likes": 23,
+      "views": 1240,
+      "likes": 25,
       "comments": 0,
-      "outlier_multiplier": 0.77
+      "outlier_multiplier": 1.22
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Polar_bear",
@@ -7570,10 +7570,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/LB0w2euO2ME",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 1172,
+      "likes": 16,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 1.15
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Goliath_birdeater",
@@ -7675,7 +7675,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Dragonfly",
