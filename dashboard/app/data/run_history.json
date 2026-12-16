@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-40736324560",
-    "github_run_number": 262,
-    "github_run_id": 40736324560,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/40736324560",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-28T17:33:53.167941Z",
-    "category": "Scary Space Mysteries",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "Cosmic Terror",
-        "title": "The cosmic shadow that hunts Jupiter.",
-        "word_count": 135,
-        "hook": "Something horrifying hunts Jupiter, appearing every six years. The rare mutual occultation of Ganyme...",
-        "score": 9.75,
-        "critique": "This variant is a masterclass in building dread, featuring an unparalleled hook ('Something horrifying hunts Jupiter') and a chillingly consistent narrative of a colossal, active entity. Its title is incredibly punchy and memorable, perfectly aligning with a powerful, fear-inducing CTA."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Deep Void Anomaly",
-        "title": "What caused Jupiter's shadow glitch?",
-        "word_count": 146,
-        "hook": "A sudden, localized void of light just consumed a part of Jupiter\u2019s surface. This wasn't merely Gany...",
-        "score": 9.45,
-        "critique": "This variant excels with an incredibly strong, visual hook ('void of light consumed') and a well-structured narrative that consistently deepens the mystery. Its title is perfectly synergistic, and the seamless CTA leaves the viewer eager for answers about undetectable forces."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Quantum Paradox",
-        "title": "Jupiter's ghost phase shift?",
-        "word_count": 127,
-        "hook": "Reality itself seemed to glitch around Jupiter during a rare celestial event. When Ganymede eclipsed...",
-        "score": 9.3,
-        "critique": "Boasting an exceptional hook that immediately challenges reality, this script crafts a sophisticated narrative around quantum paradoxes and spacetime distortion. The philosophical CTA is very strong, although the title is slightly more niche than the absolute top contenders."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Rogue Worlds",
-        "title": "Jupiter caught a ghost planet?",
-        "word_count": 123,
-        "hook": "An impossible, dark mass just brushed past Jupiter's atmosphere, almost imperceptible. While astrono...",
-        "score": 8.9,
-        "critique": "While featuring an intriguing title and a solid hook, this script's narrative feels slightly less urgent than its top competitors, presenting a theoretically plausible but less terrifying threat. The CTA effectively loops back, but the overall tension doesn't quite reach the same peak."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Astronomical Mystery",
-        "title": "Jupiter's shadow hides a secret!",
-        "word_count": 127,
-        "hook": "Jupiter's recent \"shadow play\" wasn't just a rare mutual occultation; it might be a clue to a cosmic...",
-        "score": 8.4,
-        "critique": "This variant offers a compelling 'cosmic clock' CTA, but its initial hook ('shadow play,' 'might be a clue') is a bit more generic compared to others. The narrative, while introducing interesting theories, feels a little split between possibilities rather than building a singular, escalating conflict."
-      }
-    ],
-    "winning_script": {
-      "title": "The cosmic shadow that hunts Jupiter.",
-      "text": "Something horrifying hunts Jupiter, appearing every six years. The rare mutual occultation of Ganymede and Io on October twentieth, two thousand twenty-six, wasn\u2019t just a beautiful alignment; it was a recurrent marker for a colossal, non-luminous entity. The deep, unsettling shadow cast across Jupiter by Ganymede seemed to possess an unnatural density, far beyond a simple moon, hinting at a presence that actively drains light and energy. The chilling \"planet grows horns\" visual was not an optical illusion, but a temporary warping, a fleeting glimpse of a truly immense, dark object passing just beyond detection range. This terrifying cosmic terror suggests that something vast and ancient periodically traverses our outer solar system, observing, waiting, and perhaps feeding on stellar energy, leaving us with a dread that this \"equinox\" alignment is actually a cosmic beacon for:",
-      "score": 9.75,
-      "critique": "This variant is a masterclass in building dread, featuring an unparalleled hook ('Something horrifying hunts Jupiter') and a chillingly consistent narrative of a colossal, active entity. Its title is incredibly punchy and memorable, perfectly aligning with a powerful, fear-inducing CTA."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://apod.nasa.gov/apod/astropix.html",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "vast dark entity",
-      "ominous shadow",
-      "cosmic dread",
-      "deep space horror",
-      "unknown looming threat",
-      "energy draining anomaly"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Scary Space Mysteries Theme)"
-  },
-  {
     "id": "run-40923668352",
     "github_run_number": 263,
     "github_run_id": 40923668352,
@@ -7659,6 +7576,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nA motionless white shadow waiting beside a frozen breathing hole is death itself. Polar bears execute terrifyingly patient ambush tactics by stalking ringed seals across sea ice or waiting silently beside isolated breathing holes.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/-SjfJG02ELg\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Terrifying Patience of the Ice Hunter \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-49771396025",
+    "github_run_number": 357,
+    "github_run_id": 49771396025,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/49771396025",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-16T10:19:35.239445Z",
+    "category": "Apex Predators & Deadly Matchups",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Stealth Ambush Tactics",
+        "title": "The World's Heaviest Spider Hunts Without Webs",
+        "word_count": 85,
+        "hook": "A massive six ounce arachnid silently snatches venomous snakes from rainforest floors without ever s...",
+        "score": 9.6,
+        "critique": "Delivers an immediate, visceral hook that avoids clich\u00e9d questions and plunges directly into an ambush sequence. The biomechanical progression is impeccably timed, leading into a flawless, grammatically seamless circular loop back to the opening sentence."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Lethal Hunting Mechanics",
+        "title": "The Giant Spider With Dagger Fangs",
+        "word_count": 93,
+        "hook": "Fangs measuring four centimeters turn the Goliath birdeater into a ruthless vertebrate killer. Unlik...",
+        "score": 9.45,
+        "critique": "Masterfully highlights the fascinating scientific contrast between weak venom and devastating physical puncture trauma. The narrative escalation is relentless and locks cleanly into the starting line via an effortless loop transition."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Apex Predator Showdown",
+        "title": "When a Spider Hunts Venomous Snakes",
+        "word_count": 89,
+        "hook": "What happens when a deadly snake crosses paths with the largest spider on Earth? Measuring thirty ce...",
+        "score": 9.1,
+        "critique": "Presents an intense predator showdown with accurate stridulation details, though opening with a rhetorical question marginally blunts the opening curiosity spike compared to pure in-media-res action. The mechanical puncture description maintains high retention through to the loop."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Evolutionary Overkill",
+        "title": "The Tarantula Armed With Biological Glass",
+        "word_count": 87,
+        "hook": "Microscopic barbed needles shot from a giant spider make the Goliath birdeater an evolutionary night...",
+        "score": 8.85,
+        "critique": "The biological glass angle for urticating hairs provides great visual texture, though lines like 'evolutionary nightmare' verge slightly into dramatic tropes. The escalation from stridulation hiss to hair release is paced well with a clean terminal hook."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Pack Strategy Mastery",
+        "title": "Why This Giant Spider Hunts Completely Alone",
+        "word_count": 93,
+        "hook": "Solitary Goliath birdeaters conquer vicious vertebrate competitors without ever needing pack coordin...",
+        "score": 8.4,
+        "critique": "While the urticating hair mechanics are accurately depicted, framing a solitary spider in contrast to pack hunters feels somewhat contrived since solitary hunting is standard arachnid behavior. Pacing remains decent, but the angle lacks the innate tension of the other candidates."
+      }
+    ],
+    "winning_script": {
+      "title": "The World's Heaviest Spider Hunts Without Webs",
+      "text": "A massive six ounce arachnid silently snatches venomous snakes from rainforest floors without ever spinning a web. Theraphosa blondi relies on sensitive tactile hairs across its thirty centimeter leg span instead of silk snares. Bursting from subterranean burrows, this heavy tarantula drives four centimeter fangs directly into passing reptiles and rodents. The target is instantly pinned beneath one hundred seventy five grams of raw physical mass, completely immobilized before striking back. Northern South American rainforest floors remain lethal hunting grounds where lurking predators demonstrate that:",
+      "score": 9.6,
+      "critique": "Delivers an immediate, visceral hook that avoids clich\u00e9d questions and plunges directly into an ambush sequence. The biomechanical progression is impeccably timed, leading into a flawless, grammatically seamless circular loop back to the opening sentence."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/LB0w2euO2ME",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Goliath_birdeater",
+    "music_track": "grave_matters.mp3",
+    "search_keywords": [
+      "tarantula macro",
+      "rainforest floor leaf litter",
+      "spider fangs close up",
+      "amazon jungle burrow",
+      "reptile hunting macro",
+      "giant tarantula crawling",
+      "tropical rainforest night",
+      "spider legs crawling"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)",
+    "social_posts": {
+      "x_post": "A massive six ounce arachnid silently snatches venomous snakes from rainforest floors without ever spinning a web.\n\nTheraphosa blondi relies on sensitive tactile hairs across its thirty centimeter leg span instead of silk snares.\n\nWatch the 35s breakdown: https://www.youtube.com/",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nA massive six ounce arachnid silently snatches venomous snakes from rainforest floors without ever spinning a web. Theraphosa blondi relies on sensitive tactile hairs across its thirty centimeter leg span instead of silk snares.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/LB0w2euO2ME\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The World's Heaviest Spider Hunts With... \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
