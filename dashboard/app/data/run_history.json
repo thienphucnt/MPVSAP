@@ -1,88 +1,5 @@
 [
   {
-    "id": "run-40545768836",
-    "github_run_number": 261,
-    "github_run_id": 40545768836,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/40545768836",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-27T17:16:44.189760Z",
-    "category": "Scary Space Mysteries",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "Cosmic Terror",
-        "title": "Cosmic Rot Consumes Worlds!",
-        "word_count": 144,
-        "hook": "Entire star systems are rapidly decaying into inert cosmic dust, consumed by an unknown phenomenon a...",
-        "score": 9.88,
-        "critique": "This script is a masterclass in 'cosmic terror', with 'The Great Rot' delivering an incredibly visceral and expanding sense of dread from beginning to end. Its powerful hook, escalating horror, and brilliant open-loop CTA make it the standout winner for maximal impact and retention."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Quantum Paradox",
-        "title": "The Universe Remembers!",
-        "word_count": 129,
-        "hook": "Particles deep within ancient cosmic structures possess a bizarre \"memory,\" altering their propertie...",
-        "score": 9.78,
-        "critique": "This variant masterfully leverages a 'quantum paradox' with the concept of a universe that 'remembers', building to chilling questions about its potential influence. Its intellectual depth and the unsettling idea of a 'ghost in the quantum machine' make it exceptionally strong, just shy of the top spot."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Existential Scale",
-        "title": "Our Galaxy's Impossible Passenger!",
-        "word_count": 141,
-        "hook": "The Milky Way isn't alone; an impossible object, larger than any known star, has been silently hitch...",
-        "score": 9.76,
-        "critique": "The concept of an 'Impossible Passenger' in our galaxy is immensely intriguing, successfully blending existential scale with a scientific enigma. Its title and the 'unsettling' CTA are particularly effective, positioning it as a powerful contender in this highly competitive field."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Deep Void Anomaly",
-        "title": "Space Has a Glitch Zone!",
-        "word_count": 135,
-        "hook": "Decades of deep-space probes have unknowingly skirted a region where time itself seems to lag, causi...",
-        "score": 9.74,
-        "critique": "This script presents a unique temporal anomaly, with the Voyager 2 example and personal implications of a 'glitch zone' creating a fascinating, unsettling scenario. It's highly imaginative and delivers a strong, mind-bending hook and narrative, performing exceptionally well across all criteria."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Astronomical Mystery",
-        "title": "Unseen Echo From Beyond Pluto!",
-        "word_count": 134,
-        "hook": "A repeating, structured signal originates from beyond Pluto's orbit, baffling astronomers for decade...",
-        "score": 9.65,
-        "critique": "This script offers a classic, compelling astronomical mystery, with 'cosmic S.O.S.' providing a strong alien civilization hook. While very strong, its overall narrative doesn't quite reach the unsettling scale or terror of the top contenders, placing it slightly below others."
-      }
-    ],
-    "winning_script": {
-      "title": "Cosmic Rot Consumes Worlds!",
-      "text": "Entire star systems are rapidly decaying into inert cosmic dust, consumed by an unknown phenomenon astronomers call 'The Great Rot.' This isn't supernova, black holes, or collision; it\u2019s a systematic, accelerating disintegration where stars cool prematurely, and planets crumble into featureless grey ash, all without detectable energy output. Telescopic data shows vast patches of the universe where stellar light has vanished, replaced by an eerie, uniform darkness that expands outwards like a contagion. Scientists theorize it\u2019s a form of \"vacuum decay,\" a bubble of true vacuum consuming false vacuum, but the speed and targeted nature defies models. What if this 'Rot' isn't a natural process but something designed, a cosmic clean-up crew reducing complexity? Our first steps into space, facilitated by rockets like the V-two, offered us a glimpse of infinite unknowns, which makes the terrifying expansion of 'The Great Rot' eerily similar to:",
-      "score": 9.88,
-      "critique": "This script is a masterclass in 'cosmic terror', with 'The Great Rot' delivering an incredibly visceral and expanding sense of dread from beginning to end. Its powerful hook, escalating horror, and brilliant open-loop CTA make it the standout winner for maximal impact and retention."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Spaceflight",
-    "music_track": "space_track_1.mp3",
-    "search_keywords": [
-      "starfield decaying",
-      "cosmic dust collapsing",
-      "void expanding",
-      "dark matter flow",
-      "dying galaxy",
-      "asteroid field debris"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Scary Space Mysteries Theme)"
-  },
-  {
     "id": "run-40736324560",
     "github_run_number": 262,
     "github_run_id": 40736324560,
@@ -7639,6 +7556,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThis bizarre pink rodent can survive eighteen minutes in a zero oxygen environment without suffering any damage. The naked mole rat possesses underdeveloped lungs paired with specialized hemoglobin that exhibits an extremely high affinity for oxygen.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/K_BZhByiXhs\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Rodent That Survives Without Oxygen \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-49745691267",
+    "github_run_number": 356,
+    "github_run_id": 49745691267,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/49745691267",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-16T07:45:58.040872Z",
+    "category": "Apex Predators & Deadly Matchups",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 5,
+        "angle": "Stealth Ambush Tactics",
+        "title": "The Terrifying Patience of the Ice Hunter",
+        "word_count": 85,
+        "hook": "A motionless white shadow waiting beside a frozen breathing hole is death itself. Polar bears execut...",
+        "score": 9.7,
+        "critique": "Captures the top spot with a chillingly atmospheric hook and vivid biomechanical detailing of seal breathing-hole ambush tactics. Perfectly tailored within the 80-95 word sweet spot with a flawless loop CTA."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Unstoppable Bite Force",
+        "title": "The Meat-Shearing Bite of the Ice King",
+        "word_count": 87,
+        "hook": "Eight hundred kilograms of predatory mass turns this Arctic bear into a meat shearing machine. Unlik...",
+        "score": 9.4,
+        "critique": "Outstanding biomechanical breakdown comparing cranial evolution against brown bear ancestors to highlight specialized flesh-shearing adaptations. Seamless loop transition and high retention flow, though slightly concise on overall word count."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Apex Predator Showdown",
+        "title": "Why Even Whales Fear This Arctic Predator",
+        "word_count": 87,
+        "hook": "Massive beluga whales and walruses cannot overpower the reigning king of the Arctic ice. As the larg...",
+        "score": 9.15,
+        "critique": "Delivers an impressive apex predator narrative focusing on prey size scaling and specialized paddle-paw locomotion. Excellent title synergy and smooth loop execution lead into a strong overall breakdown."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Pack Strategy Mastery",
+        "title": "When Solitary Polar Bears Form Armies",
+        "word_count": 85,
+        "hook": "Solitary giants gather in explosive alliances whenever sea ice vanishes beneath their paws. While po...",
+        "score": 8.65,
+        "critique": "Strong narrative pacing covering summer land aggregations and cub rearing dynamics. However, describing seasonal land crowding as 'explosive alliances' and 'armies' slightly exaggerates solitary polar bear behavior."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Venom Immunity",
+        "title": "Why No Venom Can Stop This Arctic Beast",
+        "word_count": 91,
+        "hook": "Venomous weapons find no target on the largest land carnivore on Earth. Adult male polar bears domin...",
+        "score": 8.25,
+        "critique": "The venom immunity angle feels artificially shoehorned into an Arctic ecosystem context where venomous competitors are absent. While the loop transition is clean and word count is on target, the core hook lacks authentic biological relevance."
+      }
+    ],
+    "winning_script": {
+      "title": "The Terrifying Patience of the Ice Hunter",
+      "text": "A motionless white shadow waiting beside a frozen breathing hole is death itself. Polar bears execute terrifyingly patient ambush tactics by stalking ringed seals across sea ice or waiting silently beside isolated breathing holes. Blending into vast snowscapes with white fur concealing jet black skin, this marine carnivore remains entirely undetected. The instant an unsuspecting seal breaks the water surface to breathe, massive paws instantly haul the prey onto the ice to harvest its energy rich blubber, trapping Arctic wildlife in a deadly game where:",
+      "score": 9.7,
+      "critique": "Captures the top spot with a chillingly atmospheric hook and vivid biomechanical detailing of seal breathing-hole ambush tactics. Perfectly tailored within the 80-95 word sweet spot with a flawless loop CTA."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/-SjfJG02ELg",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Polar_bear",
+    "music_track": "cinematic_nightcore_empire.mp3",
+    "search_keywords": [
+      "polar bear waiting ice hole",
+      "ringed seal breathing ice",
+      "polar bear stalking snow",
+      "arctic blizzard camouflage",
+      "polar bear paws walking ice",
+      "seal popping out water",
+      "polar bear ambush strike",
+      "frozen arctic horizon"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)",
+    "social_posts": {
+      "x_post": "A motionless white shadow waiting beside a frozen breathing hole is death itself.\n\nPolar bears execute terrifyingly patient ambush tactics by stalking ringed seals across sea ice or waiting silently beside isolated breathing holes.\n\nWatch the 35s breakdown: https://www.youtube.co",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nA motionless white shadow waiting beside a frozen breathing hole is death itself. Polar bears execute terrifyingly patient ambush tactics by stalking ringed seals across sea ice or waiting silently beside isolated breathing holes.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/-SjfJG02ELg\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Terrifying Patience of the Ice Hunter \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
