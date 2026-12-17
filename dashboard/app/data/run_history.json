@@ -6608,7 +6608,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/uiJkbj_hilE",
     "youtube_stats": {
-      "views": 1262,
+      "views": 1263,
       "likes": 21,
       "comments": 1,
       "outlier_multiplier": 1.24
@@ -6814,7 +6814,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Y4ZF696_lCE",
     "youtube_stats": {
-      "views": 2052,
+      "views": 2051,
       "likes": 35,
       "comments": 0,
       "outlier_multiplier": 2.02
@@ -6965,7 +6965,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Qe4nXDx3ZVI",
     "youtube_stats": {
-      "views": 1082,
+      "views": 1081,
       "likes": 23,
       "comments": 0,
       "outlier_multiplier": 1.06
@@ -7171,8 +7171,8 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/VSAfWnmDLcs",
     "youtube_stats": {
-      "views": 312,
-      "likes": 3,
+      "views": 316,
+      "likes": 4,
       "comments": 0,
       "outlier_multiplier": 0.31
     },
@@ -7274,10 +7274,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/K_BZhByiXhs",
     "youtube_stats": {
-      "views": 37,
-      "likes": 1,
+      "views": 46,
+      "likes": 3,
       "comments": 0,
-      "outlier_multiplier": 0.04
+      "outlier_multiplier": 0.05
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
@@ -7377,10 +7377,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/-SjfJG02ELg",
     "youtube_stats": {
-      "views": 1240,
+      "views": 1283,
       "likes": 25,
       "comments": 0,
-      "outlier_multiplier": 1.22
+      "outlier_multiplier": 1.26
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Polar_bear",
@@ -7480,10 +7480,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/LB0w2euO2ME",
     "youtube_stats": {
-      "views": 1172,
-      "likes": 16,
+      "views": 1195,
+      "likes": 18,
       "comments": 0,
-      "outlier_multiplier": 1.15
+      "outlier_multiplier": 1.18
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Goliath_birdeater",
@@ -7583,10 +7583,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/utxflkodegk",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 561,
+      "likes": 15,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.55
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Dragonfly",
@@ -7688,7 +7688,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Irukandji_jellyfish",
