@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-41236110917",
-    "github_run_number": 265,
-    "github_run_id": 41236110917,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/41236110917",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-31T19:55:24.343124Z",
-    "category": "Deep Sea & Prehistoric Survivors",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 4,
-        "angle": "Deep Trench Giants",
-        "title": "Small Fish, HUGE Appetite!",
-        "word_count": 81,
-        "hook": "Imagine a fish barely twenty-five centimeters long swallowing something four and a half times its ow...",
-        "score": 9.9,
-        "critique": "Delivers an incredibly powerful and specific hook with factual, shocking prey-size statistics that immediately grabs attention. The title perfectly encapsulates the script's core message, creating seamless synergy and maximum impact."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Crushing Pressure Adaptations",
-        "title": "Abyss Predator's Extreme Jaws!",
-        "word_count": 94,
-        "hook": "Living at bone-crushing depths up to two thousand seven hundred forty-five meters, the black swallow...",
-        "score": 9.45,
-        "critique": "Excellently highlights specialized jaw mechanics and environmental pressures, with a strong title that directly supports the biomechanical focus. Its detailed description of adaptations makes for compelling technical retention."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Mass Extinction Survivors",
-        "title": "Deep Sea's Unyielding Survivor!",
-        "word_count": 83,
-        "hook": "Deep within the ocean's stable, shielded abyssal zones, a survivor thrives where others might perish...",
-        "score": 9.35,
-        "critique": "Emphasizes the black swallower's resilience and widespread survival in challenging environments, effectively positioning it as a key 'survivor' species. Its narrative seamlessly links adaptation to broader ecological understanding."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Prehistoric Living Fossils",
-        "title": "Ancient Hunter of the Abyss!",
-        "word_count": 83,
-        "hook": "An ancient survival strategy plays out in the ocean's dark, primordial depths, where the black swall...",
-        "score": 9.15,
-        "critique": "Offers a unique 'living fossil' angle with vivid descriptions of the black swallower's predatory jaw movements. The theme of ancient survival strategy is consistent and engaging."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Bioluminescent Lures",
-        "title": "Abyss's Glowing Death Trap!",
-        "word_count": 79,
-        "hook": "The deep ocean is a world ablaze with bioluminescent lures, where creatures flash and glow to attrac...",
-        "score": 8.8,
-        "critique": "Utilizes a clever contrast hook against bioluminescence, but the title implies the black swallower is a 'glowing death trap,' which contradicts the script's statement that it requires 'no such trickery.' This dissonance slightly undermines the overall synergy."
-      }
-    ],
-    "winning_script": {
-      "title": "Small Fish, HUGE Appetite!",
-      "text": "Imagine a fish barely twenty-five centimeters long swallowing something four and a half times its own size! In the deep trenches, the black swallower, despite its modest size, is a true giant among hunters. Its stomach is so distensible it can engulf prey more than twice its length and ten times its mass. A nineteen centimeter swallower was once found with an eighty-six centimeter snake mackerel, proving this tiny abyssal predator routinely tackles gargantuan meals, leaving marine biologists to wonder how:",
-      "score": 9.9,
-      "critique": "Delivers an incredibly powerful and specific hook with factual, shocking prey-size statistics that immediately grabs attention. The title perfectly encapsulates the script's core message, creating seamless synergy and maximum impact."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/9s42Svh4980",
-    "youtube_stats": {
-      "views": 1570,
-      "likes": 20,
-      "comments": 0,
-      "outlier_multiplier": 1.55
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Black_swallower",
-    "music_track": "deep_void_drone.mp3",
-    "search_keywords": [
-      "black swallower swallowing",
-      "huge prey fish",
-      "deep sea giant meal",
-      "abyssal ambush predator",
-      "distended stomach fish",
-      "large fish in mouth",
-      "deep ocean hunting",
-      "snake mackerel"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)"
-  },
-  {
     "id": "run-41263331769",
     "github_run_number": 266,
     "github_run_id": 41263331769,
@@ -7712,6 +7622,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nMicroscopic marine predators the size of a single sugar cube possess venom so devastating it systematically dismantles human physiology. Measuring just one cubic centimeter, the transparent Carukia barnesi actively hunts prey across northern Australian waters with four thin tentacles stretching one meter long.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/9GR9czVP61E\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Sugar Cube That Can Kill You \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-50149798251",
+    "github_run_number": 360,
+    "github_run_id": 50149798251,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/50149798251",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-17T20:30:55.052015Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 4,
+        "angle": "Biochemical Mind Control",
+        "title": "Why Blood Diets Should Kill Vampire Bats",
+        "word_count": 87,
+        "hook": "Drinking pure blood should instantly destroy a mammal from internal organ failure. Vampire bats must...",
+        "score": 9.65,
+        "critique": "The strongest open loop in the tournament, leveraging an immediate paradox about organ failure from pure blood diets to create an irresistible curiosity gap. Excellent title synergy and seamless loop transition put this variant in first place."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Neural Host Hijacking",
+        "title": "Nature's Deadliest Sleep Stalker",
+        "word_count": 83,
+        "hook": "Vampire bats transform living mammals into defenseless blood reservoirs while their victims remain d...",
+        "score": 9.5,
+        "critique": "Features an exceptional visceral hook combining host transformation with specialized neural anatomy like the enlarged inferior colliculus. The seamless loop back to the opening line creates perfect viewer retention dynamics."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Lethal Neurotoxin Cocktail",
+        "title": "Blade Teeth That Hunt in Silence",
+        "word_count": 92,
+        "hook": "Razor-sharp mammalian incisors slice flesh open before sleeping prey even registers the strike. Vamp...",
+        "score": 9.35,
+        "critique": "Delivers outstanding sensory imagery in the first sentence with rich biomechanical details covering acoustic colliculus targeting and modified dentition. Slightly trails Variant 4 only in the sheer urgency of its core curiosity gap."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Parasitic Body Snatchers",
+        "title": "The Only Mammals That Drink Pure Blood",
+        "word_count": 89,
+        "hook": "Only three mammal species on Earth sustain their lives exclusively on stolen blood. Belonging to the...",
+        "score": 8.85,
+        "critique": "Solid biomechanical escalation detailing metabolic iron management and dental adaptation, though the opening hook feels slightly more documentary-style than immediate visceral shock. The terminal loop transition executes smoothly."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Zombie Behavior Manipulation",
+        "title": "The Ancient Bat That Fed on Birds",
+        "word_count": 91,
+        "hook": "Prehistoric birds were the original unwilling hosts for the planet's first vampire bats. Fossil and ...",
+        "score": 8.6,
+        "critique": "Fascinating paleobiological angle focusing on avian blood feeding and basal lineage splits, but lacks the immediate high-stakes biological shock of the top contenders. Pacing and loop mechanics remain clean and tight."
+      }
+    ],
+    "winning_script": {
+      "title": "Why Blood Diets Should Kill Vampire Bats",
+      "text": "Drinking pure blood should instantly destroy a mammal from internal organ failure. Vampire bats must overcome lethal biological hurdles: massive liquid volumes that can overwhelm kidneys and bladders, extreme risk of iron poisoning, and severe protein toxicity. Evolving from harmless insectivores within just four million years, Desmodus rotundus reshaped its entire internal physiology alongside razor-sharp front cutting teeth and naked grooved snout pads. These adaptations permit them to consume dangerous liquid diets that would kill any other warm-blooded creature, proving that survival demands terrifying biological extremes because:",
+      "score": 9.65,
+      "critique": "The strongest open loop in the tournament, leveraging an immediate paradox about organ failure from pure blood diets to create an irresistible curiosity gap. Excellent title synergy and seamless loop transition put this variant in first place."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/7SF64mG_nDo",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Vampire_bat",
+    "music_track": "tech_house_pulse.mp3",
+    "search_keywords": [
+      "vampire bat drinking macro",
+      "bat sharp teeth close up",
+      "dark tropical rainforest night",
+      "bat roosting dark cave",
+      "mammal skin macro texture",
+      "vampire bat crawling forest",
+      "bat skull anatomical display",
+      "night mist tropical jungle"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "Drinking pure blood should instantly destroy a mammal from internal organ failure.\n\nVampire bats must overcome lethal biological hurdles: massive liquid volumes that can overwhelm kidneys and bladders, extreme risk of iron poisoning, and severe protein toxicity.\n\nWatch the 35s br",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nDrinking pure blood should instantly destroy a mammal from internal organ failure. Vampire bats must overcome lethal biological hurdles: massive liquid volumes that can overwhelm kidneys and bladders, extreme risk of iron poisoning, and severe protein toxicity.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/7SF64mG_nDo\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Why Blood Diets Should Kill Vampire Bats \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
