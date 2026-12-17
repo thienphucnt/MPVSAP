@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-41158662000",
-    "github_run_number": 264,
-    "github_run_id": 41158662000,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/41158662000",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-10-31T02:13:04.739232Z",
-    "category": "Deep Sea & Prehistoric Survivors",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Prehistoric Living Fossils",
-        "title": "Iron Age Snail",
-        "word_count": 97,
-        "hook": "What if an ancient, armored beast still roamed our oceans? Meet the scaly-foot gastropod, the ONLY k...",
-        "score": 9.76,
-        "critique": "Its opening hook immediately grabs attention with a strong historical angle, and the script's concise, escalating narrative is perfectly complemented by its highly synergistic title. It achieves the best balance of compelling intrigue and dense, accurate information among all variants."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Alien Ocean Anatomy",
-        "title": "Heart of the Deep Abyss",
-        "word_count": 95,
-        "hook": "Is this creature from another planet, or just our own alien deep ocean? The scaly-foot gastropod boa...",
-        "score": 9.62,
-        "critique": "This variant excels with an incredibly strong 'alien' hook that immediately sparks curiosity, effectively setting up its exploration of the gastropod's unique anatomy. While strong, its narrative pacing feels slightly more descriptive of features rather than a flowing escalation compared to Variant #1."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Deep Trench Giants",
-        "title": "Deep-Sea Iron Heartbeat",
-        "word_count": 100,
-        "hook": "Imagine living two thousand nine hundred meters down, in a world of perpetual darkness and searing v...",
-        "score": 9.58,
-        "critique": "Its title is exceptionally creative, and the script successfully paints a picture of immense internal fortitude despite physical size, connecting well to its 'giants' angle. The pacing is slightly impacted by a clarifying sentence, and the hook is a touch less immediate than the best."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Mass Extinction Survivors",
-        "title": "Unkillable Ocean Snail",
-        "word_count": 102,
-        "hook": "How does a creature survive where nothing else can? Meet the scaly-foot gastropod, a master of endur...",
-        "score": 9.55,
-        "critique": "This script effectively establishes the gastropod as a survivor in extreme conditions with a punchy title and a clear narrative focus on endurance. However, it's slightly over the word count target, and its hook is a little less visceral than the top contenders."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Crushing Pressure Adaptations",
-        "title": "Armor Against the Abyss",
-        "word_count": 107,
-        "hook": "How does life survive crushing pressures found two thousand nine hundred meters deep? The scaly-foot...",
-        "score": 9.53,
-        "critique": "The hook directly addresses a compelling challenge, and the script offers a detailed, accurate account of the creature's defenses against crushing pressure. Its wordiness, however, slightly impacts pacing, making it feel a little more expository than an immediate hook."
-      }
-    ],
-    "winning_script": {
-      "title": "Iron Age Snail",
-      "text": "What if an ancient, armored beast still roamed our oceans? Meet the scaly-foot gastropod, the ONLY known extant animal to incorporate iron sulfide into its skeleton, both in its unique three-layered shell and its armored foot sclerites. This deep-sea volcano snail thrives two thousand four hundred to two thousand nine hundred meters down in the Indian Ocean, its iron armor an echo of Earth's primordial past. Its oesophageal gland houses symbiotic gammaproteobacteria, feeding this living relic. It\u2019s a creature so bizarre, its survival secrets offer a glimpse into deep time, making marine biologists still marvel at how:",
-      "score": 9.76,
-      "critique": "Its opening hook immediately grabs attention with a strong historical angle, and the script's concise, escalating narrative is perfectly complemented by its highly synergistic title. It achieves the best balance of compelling intrigue and dense, accurate information among all variants."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/tKTHruFRWsw",
-    "youtube_stats": {
-      "views": 1206,
-      "likes": 24,
-      "comments": 0,
-      "outlier_multiplier": 1.19
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
-    "music_track": "dark_space_abyss.mp3",
-    "search_keywords": [
-      "deep sea vent",
-      "hydrothermal vent life",
-      "iron sulfide crystals",
-      "ancient ocean floor",
-      "dark ocean creature",
-      "snail armor close up",
-      "volcano snail macro",
-      "extremophile organism"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)"
-  },
-  {
     "id": "run-41236110917",
     "github_run_number": 265,
     "github_run_id": 41236110917,
@@ -7699,6 +7609,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThree hundred twenty-five million years of evolution engineered an insect designed for pure biological overkill. Upper Carboniferous fossils reveal ancient dragonfly relatives called Meganisoptera that commanded prehistoric skies with wingspans reaching thirty inches.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/utxflkodegk\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "Nature Built the Ultimate Aerial Overkill \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-49964832000",
+    "github_run_number": 359,
+    "github_run_id": 49964832000,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/49964832000",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-17T03:15:25.467571Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Neural Host Hijacking",
+        "title": "The Sugar Cube That Can Kill You",
+        "word_count": 88,
+        "hook": "Microscopic marine predators the size of a single sugar cube possess venom so devastating it systema...",
+        "score": 9.68,
+        "critique": "The Jack Barnes self-experimentation hook provides instant visceral stakes, seamlessly paired with a high-curiosity, organic title. Its 87-word biomechanical escalation and flawless cyclical loop make it the clear tournament winner."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Lethal Neurotoxin Cocktail",
+        "title": "The Deadliest Drop in the Ocean",
+        "word_count": 91,
+        "hook": "An Australian marine carnivore the size of a thimble carries one of the most toxic venom cocktails o...",
+        "score": 9.22,
+        "critique": "Delivers an exceptionally fluid circular loop with 'because' flowing straight into the opening sentence, supported by credible citations of toxicologist Jamie Seymour. It falls just shy of the top spot due to a more conventional title metaphor."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Parasitic Body Snatchers",
+        "title": "The Micro Hunter Invading Australia",
+        "word_count": 91,
+        "hook": "Microscopic ocean hunters smaller than a fingernail actively stalk warm coastal currents to paralyze...",
+        "score": 8.95,
+        "critique": "Excellent historical inclusion of Hugo Flecker and geographic tracking towards Ningaloo Reef that drives genuine urgency. However, the title feels somewhat disconnected from the parasitic angle and the loop CTA is slightly stiff."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Biochemical Mind Control",
+        "title": "The Invisible Phantom of Australia",
+        "word_count": 95,
+        "hook": "A nearly invisible creature no larger than a fingernail can flood human nerve pathways with excrucia...",
+        "score": 8.85,
+        "critique": "Solid economic and systemic damage pacing, but the title leans slightly generic compared to the physical imagery of competing variants. The ending loop functions well, though the transition into the hook lacks the raw narrative tension of Variant 1."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Chemical Warfare",
+        "title": "Nature's Deadliest Microscopic Harpoon",
+        "word_count": 94,
+        "hook": "Rings of microscopic harpoons turn this transparent thimble into northern Australia's most feared bi...",
+        "score": 8.65,
+        "critique": "Strong biomechanical focus on nematocyst deployment, yet the terminal connector 'demonstrating that' creates an awkward grammatical loop back to the opening sentence. The title is punchy but uses a somewhat overused 'nature's deadliest' framing."
+      }
+    ],
+    "winning_script": {
+      "title": "The Sugar Cube That Can Kill You",
+      "text": "Microscopic marine predators the size of a single sugar cube possess venom so devastating it systematically dismantles human physiology. Measuring just one cubic centimeter, the transparent Carukia barnesi actively hunts prey across northern Australian waters with four thin tentacles stretching one meter long. Clumps of stinging nematocysts form red dots across its bell, firing delayed neurotoxins that strike victims without immediate warning. In nineteen sixty-four, researcher Jack Barnes stung himself, his nine-year-old son, and a lifeguard to confirm its delayed agony, demonstrating how terrifying ocean waters become when:",
+      "score": 9.68,
+      "critique": "The Jack Barnes self-experimentation hook provides instant visceral stakes, seamlessly paired with a high-curiosity, organic title. Its 87-word biomechanical escalation and flawless cyclical loop make it the clear tournament winner."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/9GR9czVP61E",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Irukandji_jellyfish",
+    "music_track": "tech_house_pulse.mp3",
+    "search_keywords": [
+      "jellyfish swimming dark water",
+      "transparent jellyfish macro",
+      "coral reef sunlight underwater",
+      "ocean surface waves",
+      "tropical beach coastline",
+      "microscopic organism floating",
+      "underwater diver swimming",
+      "deep sea creature glowing"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "Microscopic marine predators the size of a single sugar cube possess venom so devastating it systematically dismantles human physiology.\n\nMeasuring just one cubic centimeter, the transparent Carukia barnesi actively hunts prey across northern Australian waters with four thin tent",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nMicroscopic marine predators the size of a single sugar cube possess venom so devastating it systematically dismantles human physiology. Measuring just one cubic centimeter, the transparent Carukia barnesi actively hunts prey across northern Australian waters with four thin tentacles stretching one meter long.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/9GR9czVP61E\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Sugar Cube That Can Kill You \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
