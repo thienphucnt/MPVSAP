@@ -1471,7 +1471,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/WQ5uor71mOQ",
     "youtube_stats": {
-      "views": 770,
+      "views": 771,
       "likes": 17,
       "comments": 0,
       "outlier_multiplier": 0.76
@@ -6029,7 +6029,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/4-ffQSAJlRY",
     "youtube_stats": {
-      "views": 576,
+      "views": 578,
       "likes": 14,
       "comments": 0,
       "outlier_multiplier": 0.57
@@ -6235,7 +6235,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/JHljuAf7V7c",
     "youtube_stats": {
-      "views": 1280,
+      "views": 1278,
       "likes": 29,
       "comments": 0,
       "outlier_multiplier": 1.26
@@ -7107,10 +7107,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/-SjfJG02ELg",
     "youtube_stats": {
-      "views": 1395,
+      "views": 1424,
       "likes": 25,
       "comments": 0,
-      "outlier_multiplier": 1.37
+      "outlier_multiplier": 1.4
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Polar_bear",
@@ -7210,10 +7210,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/LB0w2euO2ME",
     "youtube_stats": {
-      "views": 1252,
+      "views": 1260,
       "likes": 18,
       "comments": 0,
-      "outlier_multiplier": 1.23
+      "outlier_multiplier": 1.24
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Goliath_birdeater",
@@ -7313,10 +7313,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/utxflkodegk",
     "youtube_stats": {
-      "views": 908,
+      "views": 1005,
       "likes": 21,
       "comments": 0,
-      "outlier_multiplier": 0.89
+      "outlier_multiplier": 0.99
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Dragonfly",
@@ -7416,10 +7416,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/9GR9czVP61E",
     "youtube_stats": {
-      "views": 170,
+      "views": 190,
       "likes": 1,
       "comments": 0,
-      "outlier_multiplier": 0.17
+      "outlier_multiplier": 0.19
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Irukandji_jellyfish",
@@ -7519,10 +7519,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/7SF64mG_nDo",
     "youtube_stats": {
-      "views": 392,
-      "likes": 3,
+      "views": 437,
+      "likes": 4,
       "comments": 0,
-      "outlier_multiplier": 0.39
+      "outlier_multiplier": 0.43
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Vampire_bat",
@@ -7622,10 +7622,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/K-EMGQpwErE",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 259,
+      "likes": 1,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.26
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Giant_isopod",
@@ -7727,7 +7727,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Horseshoe_crab",
