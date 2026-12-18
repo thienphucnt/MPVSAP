@@ -6325,7 +6325,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/JHljuAf7V7c",
     "youtube_stats": {
-      "views": 1278,
+      "views": 1280,
       "likes": 29,
       "comments": 0,
       "outlier_multiplier": 1.26
@@ -7197,7 +7197,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/-SjfJG02ELg",
     "youtube_stats": {
-      "views": 1389,
+      "views": 1395,
       "likes": 25,
       "comments": 0,
       "outlier_multiplier": 1.37
@@ -7300,10 +7300,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/LB0w2euO2ME",
     "youtube_stats": {
-      "views": 1230,
+      "views": 1252,
       "likes": 18,
       "comments": 0,
-      "outlier_multiplier": 1.21
+      "outlier_multiplier": 1.23
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Goliath_birdeater",
@@ -7403,10 +7403,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/utxflkodegk",
     "youtube_stats": {
-      "views": 859,
-      "likes": 16,
+      "views": 908,
+      "likes": 21,
       "comments": 0,
-      "outlier_multiplier": 0.85
+      "outlier_multiplier": 0.89
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Dragonfly",
@@ -7609,10 +7609,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/7SF64mG_nDo",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 392,
+      "likes": 3,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.39
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Vampire_bat",
@@ -7714,7 +7714,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Giant_isopod",
