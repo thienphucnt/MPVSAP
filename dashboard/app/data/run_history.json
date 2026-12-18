@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-41263331769",
-    "github_run_number": 266,
-    "github_run_id": 41263331769,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/41263331769",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-01T02:04:46.283882Z",
-    "category": "Bizarre Biological Superpowers",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 3,
-        "angle": "Evolutionary Cheat Codes",
-        "title": "This Mole CHEATS Evolution!",
-        "word_count": 102,
-        "hook": "Imagine hunting so fast your brain processes prey viability in just eight milliseconds. The star-nos...",
-        "score": 9.92,
-        "critique": "This entry achieves near-perfect title-script synergy, delivering an immediate, high-impact hook and maintaining outstanding narrative pacing with diverse, astonishing facts. The 'evolutionary cheat codes' angle is fresh, engaging, and highly memorable, making it a standout."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Physics-Defying Anatomy",
-        "title": "This Mole's Nose is a SUPERCOMPUTER!",
-        "word_count": 115,
-        "hook": "This mole's nose isn't just a nose; it's a real-time, high-speed bio-scanner defying anatomical expe...",
-        "score": 9.87,
-        "critique": "The 'Supercomputer' angle provides an electrifying and unique take, with both the title and script delivering on the promise of physics-defying anatomy and astonishing sensory speed. It successfully blends detailed scientific information with a compelling, high-energy narrative and a strong loop CTA."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Biological Immortality",
-        "title": "Mole Survives Ice-Age Winters?!",
-        "word_count": 99,
-        "hook": "Defying the icy grip of winter, this small mole thrives in conditions that freeze most other mammals...",
-        "score": 9.8,
-        "critique": "Excelling with an incredibly strong, curiosity-driving hook and a clear narrative, this script effectively frames the mole's thermoregulation as 'functional immortality.' The pacing and reinforcement of its extreme survival capabilities are exceptionally well-executed."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Microscopic Titans",
-        "title": "This Mole Sees With Its NOSE!",
-        "word_count": 104,
-        "hook": "This tiny hamster-sized mole navigates a world invisible to us, but vibrant and full of sensory data...",
-        "score": 9.7,
-        "critique": "This variant offers compelling descriptive details about the mole's unique nose and its incredible speed of perception. Its title-script synergy is strong, but the script's initial hook could be slightly more visceral compared to other entries."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Extreme Survival Limits",
-        "title": "Mole Defies Impossible Odds!",
-        "word_count": 113,
-        "hook": "This tiny creature navigates not one, but two brutal worlds: land and water, pushing survival to its...",
-        "score": 9.65,
-        "critique": "This script effectively highlights the mole's extreme adaptability across diverse environments, painting a robust picture of its survival prowess. While strong in factual breadth, its narrative pacing leans slightly more towards listing attributes than a tight, escalating biomechanical narrative."
-      }
-    ],
-    "winning_script": {
-      "title": "This Mole CHEATS Evolution!",
-      "text": "Imagine hunting so fast your brain processes prey viability in just eight milliseconds. The star-nosed mole possesses specialized Eimer's organs on its twenty-two nasal appendages, functioning as hyper-efficient sensory arrays. These minute receptors allow it to instantly detect and evaluate incredibly small prey. This neural speed makes it the fastest-eating mammal, identifying and consuming food items in an average of two hundred twenty-seven milliseconds. Beyond speed, it even smells underwater by exhaling and re-inhaling air bubbles, carrying scents back through its nose. ...a cascade of evolutionary cheat codes, giving this mole an unparalleled advantage in the hunt that forces us to rethink:",
-      "score": 9.92,
-      "critique": "This entry achieves near-perfect title-script synergy, delivering an immediate, high-impact hook and maintaining outstanding narrative pacing with diverse, astonishing facts. The 'evolutionary cheat codes' angle is fresh, engaging, and highly memorable, making it a standout."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/N3H3yg71ACA",
-    "youtube_stats": {
-      "views": 489,
-      "likes": 8,
-      "comments": 0,
-      "outlier_multiplier": 0.48
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Star-nosed_mole",
-    "music_track": "deep_void_drone.mp3",
-    "search_keywords": [
-      "mole smelling underwater",
-      "star-nosed mole eating",
-      "fast animal reflexes",
-      "Eimer's organs close-up",
-      "aquatic prey capture",
-      "mole sensory detection",
-      "bubble trail underwater",
-      "mammal hunting speed"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)"
-  },
-  {
     "id": "run-41346639398",
     "github_run_number": 267,
     "github_run_id": 41346639398,
@@ -7725,6 +7635,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nDrinking pure blood should instantly destroy a mammal from internal organ failure. Vampire bats must overcome lethal biological hurdles: massive liquid volumes that can overwhelm kidneys and bladders, extreme risk of iron poisoning, and severe protein toxicity.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/7SF64mG_nDo\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "Why Blood Diets Should Kill Vampire Bats \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-50205676939",
+    "github_run_number": 361,
+    "github_run_id": 50205676939,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/50205676939",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-18T02:11:41.031659Z",
+    "category": "Deep Sea & Prehistoric Survivors",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 2,
+        "angle": "Alien Ocean Anatomy",
+        "title": "The Alien Mouth of the Ocean's Giant Pillbug",
+        "word_count": 83,
+        "hook": "Monstrous deep-sea scavengers dismantle sunken carcasses using four separate sets of crushing jaws. ...",
+        "score": 9.75,
+        "critique": "Delivers an explosive visceral shock hook focused on four sets of crushing jaws, paired perfectly with high-performing click title synergy and detailed anatomical escalation. The seamless loop grammar into 'Monstrous deep-sea scavengers' makes it the overall tournament winner."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Crushing Pressure Adaptations",
+        "title": "How Giant Isopods Survive the Abyss",
+        "word_count": 84,
+        "hook": "Armored giant isopods endure extreme oceanic depths by transforming into impenetrable biological sph...",
+        "score": 9.55,
+        "critique": "Features exceptional defensive biomechanical pacing highlighting the calcareous plates and vulnerable pink underbelly, supported by a near-flawless terror loop CTA. It slightly trails Variant 2 only because its opening hook is marginally less visceral than the four-jaw feeding apparatus hook."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Deep Trench Giants",
+        "title": "Why Deep Sea Woodlice Grow to Monster Sizes",
+        "word_count": 84,
+        "hook": "Deep-sea gigantism transforms ordinary garden woodlice into fifty-centimeter armored titans on the o...",
+        "score": 9.2,
+        "critique": "Excellent thematic angle comparing garden woodlice to deep-sea gigantism titan forms with solid historical context regarding the Gulf of Mexico discovery. It secures third place with strong pacing, narrowly edged out by the superior visceral hooks of Variants 1 and 2."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Abyssal Zone Nightmares",
+        "title": "This Giant Ocean Pillbug Grows to Half a Meter",
+        "word_count": 86,
+        "hook": "Nightmarish ocean pillbugs reaching fifty centimeters in length crawl across the darkest depths of o...",
+        "score": 9.05,
+        "critique": "Great scale contrast introducing the half-meter size and pleotelson spiky sphere mechanics, maintaining continuous tension throughout. It ranks fourth overall as its loop transition ('proving that:') is slightly more generic than the top variants."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Bioluminescent Lures",
+        "title": "How 4,000 Eye Facets Pierce the Ocean Abyss",
+        "word_count": 84,
+        "hook": "Enormous compound eyes boasting nearly four thousand facets allow the giant isopod to detect biolumi...",
+        "score": 8.85,
+        "critique": "Strong technical focus on the 4,000 compound eye facets and sensory adaptations, though its opening hook lacks the raw threat level of the jaw and defense angles. It ranks fifth in raw engagement potential due to a slightly looser loop connection."
+      }
+    ],
+    "winning_script": {
+      "title": "The Alien Mouth of the Ocean's Giant Pillbug",
+      "text": "Monstrous deep-sea scavengers dismantle sunken carcasses using four separate sets of crushing jaws. Bathynomus giganteus maneuvers across the benthic mud on seven pairs of thoracic legs, using specialized maxillipeds to drag flesh toward its mouthparts. Stationed above these feeding appendages are two immobile compound eyes packed with nearly four thousand optical facets, paired with sensitive antennae that sweep the pitch-black water. Nothing escapes this lilac nightmare once its multi-jawed feeding apparatus begins tearing flesh from benthic bones, leaving marine biologists fascinated by how:",
+      "score": 9.75,
+      "critique": "Delivers an explosive visceral shock hook focused on four sets of crushing jaws, paired perfectly with high-performing click title synergy and detailed anatomical escalation. The seamless loop grammar into 'Monstrous deep-sea scavengers' makes it the overall tournament winner."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/K-EMGQpwErE",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Giant_isopod",
+    "music_track": "deep_void_drone.mp3",
+    "search_keywords": [
+      "giant isopod mouthparts macro",
+      "crustacean feeding underwater",
+      "deep ocean scavenger feeding",
+      "benthic marine organism close up",
+      "underwater macro compound eyes",
+      "marine arthropod legs crawling",
+      "deep sea floor sediment",
+      "alien crustacean sea floor"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)",
+    "social_posts": {
+      "x_post": "Monstrous deep-sea scavengers dismantle sunken carcasses using four separate sets of crushing jaws.\n\nBathynomus giganteus maneuvers across the benthic mud on seven pairs of thoracic legs, using specialized maxillipeds to drag flesh toward its mouthparts.\n\nWatch the 35s breakdown:",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nMonstrous deep-sea scavengers dismantle sunken carcasses using four separate sets of crushing jaws. Bathynomus giganteus maneuvers across the benthic mud on seven pairs of thoracic legs, using specialized maxillipeds to drag flesh toward its mouthparts.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/K-EMGQpwErE\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Alien Mouth of the Ocean's Giant Pillbug \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
