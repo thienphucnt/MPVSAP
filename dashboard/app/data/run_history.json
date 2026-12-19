@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-41545048806",
-    "github_run_number": 269,
-    "github_run_id": 41545048806,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/41545048806",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-02T23:27:25.223636Z",
-    "category": "Apex Predators & Deadly Matchups",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Evolutionary Overkill",
-        "title": "World's Deadliest Snake-Eater!",
-        "word_count": 83,
-        "hook": "A snake so deadly, its primary diet consists of other snakes. The king cobra, or Ophiophagus hannah,...",
-        "score": 9.75,
-        "critique": "This script excels with an incredibly strong, paradoxical hook and perfectly aligned title synergy, delivering a tight biomechanical escalation on its unique angle. The seamless open loop at the end perfectly reinforces the initial curiosity, making it a powerful and engaging opener."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Apex Predator Showdown",
-        "title": "King Cobra: Top of the Chain!",
-        "word_count": 103,
-        "hook": "The jungle's deadliest serpent fears nothing, not even its own kind. The king cobra, Ophiophagus han...",
-        "score": 9.72,
-        "critique": "Variant 5 boasts a remarkably strong hook and title synergy, clearly establishing the king cobra's apex predator status through a well-paced narrative. The ending powerfully reinforces its dominance, making it a very close contender for the top spot."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Venom Immunity",
-        "title": "King Cobra: Master of Snake Venom!",
-        "word_count": 97,
-        "hook": "Imagine a predator whose primary prey carries its own deadly defense: venom. The king cobra, from th...",
-        "score": 9.37,
-        "critique": "The hook effectively sets up a compelling curiosity gap around venom immunity, and the narrative escalates well, though it's slightly longer than ideal. While the title synergy is strong, the closing prompt is a bit generic compared to others."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Unstoppable Bite Force",
-        "title": "The Cobra's Unstoppable Venom!",
-        "word_count": 102,
-        "hook": "A single, lightning-fast strike from this reptile can bring down even the largest prey. The king cob...",
-        "score": 9.33,
-        "critique": "The script features excellent biomechanical escalation, detailing the venom's effects with precision. Its hook, while good, is slightly less unique than the top contenders, and the closing phrase is a little generic."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Stealth Ambush Tactics",
-        "title": "Invisible Snake, Lethal Strike!",
-        "word_count": 102,
-        "hook": "This massive predator disappears into its environment, only to strike with terrifying precision. The...",
-        "score": 9.3,
-        "critique": "This variant provides a good description of stealth tactics and camouflage, with a strong closing loop. However, its initial hook lacks the visceral shock of others, and the narrative focuses more on description than biomechanical escalation."
-      }
-    ],
-    "winning_script": {
-      "title": "World's Deadliest Snake-Eater!",
-      "text": "A snake so deadly, its primary diet consists of other snakes. The king cobra, or Ophiophagus hannah, boasts an immense venom yield capable of inducing rapid onset neurotoxic and cytotoxic symptoms. It is the world's longest venomous snake, averaging three point one eight to four meters. This apex predator\u2019s specialized biology, from its formidable length to its potent venom, makes it uniquely equipped to hunt and consume other ophidians, even members of its own kind. Such extreme specialization highlights an evolutionary path where:",
-      "score": 9.75,
-      "critique": "This script excels with an incredibly strong, paradoxical hook and perfectly aligned title synergy, delivering a tight biomechanical escalation on its unique angle. The seamless open loop at the end perfectly reinforces the initial curiosity, making it a powerful and engaging opener."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/kEtx-DHmwuY",
-    "youtube_stats": {
-      "views": 1357,
-      "likes": 29,
-      "comments": 0,
-      "outlier_multiplier": 1.34
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/King_cobra",
-    "music_track": "dark_medieval_trap.mp3",
-    "search_keywords": [
-      "king cobra hunting",
-      "venomous snake strike",
-      "forest floor predator",
-      "snake eating snake",
-      "coiled cobra",
-      "wild jungle viper",
-      "immense snake",
-      "deadly fangs macro"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)"
-  },
-  {
     "id": "run-41574755778",
     "github_run_number": 270,
     "github_run_id": 41574755778,
@@ -7764,6 +7674,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nTearing your own ribcage through your skin should trigger catastrophic sepsis, yet this salamander survives untouched. The Iberian ribbed newt forces oversized, sharp ribs directly through its own body wall when confronted by predators.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/pChryYNkyCE\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Salamander That Cannot Be Killed From... \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-50530984819",
+    "github_run_number": 364,
+    "github_run_id": 50530984819,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/50530984819",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-19T19:45:14.487691Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 5,
+        "angle": "Extreme Survival Limits",
+        "title": "The Antelope That Stretches Physics",
+        "word_count": 84,
+        "hook": "Impossibly slender limbs carry the towering frame of East Africa's giraffe gazelle across harsh Soma...",
+        "score": 9.6,
+        "critique": "This variant captures top honors with a visually striking, physics-defying hook that pairs seamlessly with an organic, curiosity-inducing title. The biomechanical escalation is tight, precise, and flows into a flawless looping CTA."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Sonic & Thermal Weapons",
+        "title": "These Horns Are Nature's Deadliest Art",
+        "word_count": 83,
+        "hook": "Curved lyre-shaped horns provide the male gerenuk with brutal mechanical weapons in contested territ...",
+        "score": 9.3,
+        "critique": "The script establishes immediate visual and physical impact with strong kinetic descriptions of horn combat and cranial stress tolerance. The loop connects cleanly back into the opening sentence, supported by an organic and punchy title."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Microscopic Titans",
+        "title": "The Secret DNA of the Giraffe Gazelle",
+        "word_count": 85,
+        "hook": "Microscopic mitochondrial engines dictate the bizarre blueprint of East Africa's giraffe gazelle. In...",
+        "score": 8.85,
+        "critique": "The script features robust molecular data and a smooth closing loop, but relies heavily on dry genetic nomenclature that slightly dampens the immediate visceral hook. It escalates well into macro-scale anatomy while maintaining clean scientific validity."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Cellular Regeneration",
+        "title": "Why Male and Female Gazelles Look So Different",
+        "word_count": 83,
+        "hook": "Distinct cellular dimorphism triggers an extreme physical divide between male and female gerenuks. G...",
+        "score": 8.6,
+        "critique": "The physiological comparison between sexes is detailed and paced effectively, but the title feels somewhat generic and uninspired for a retention-driven short. The concluding transition into the loop functions adequately though feels slightly less natural than Variant 5."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Biological Immortality",
+        "title": "Africa's Weirdest Living Relic",
+        "word_count": 83,
+        "hook": "Generations of unbroken evolutionary lineage preserve the bizarre anatomy of the solitary gerenuk. O...",
+        "score": 8.3,
+        "critique": "While phylogenetically sound, the opening hook reads more like an encyclopedia entry than a high-stakes YouTube Short. The escalation is somewhat passive and lacks dynamic biomechanical tension compared to the higher-ranking variants."
+      }
+    ],
+    "winning_script": {
+      "title": "The Antelope That Stretches Physics",
+      "text": "Impossibly slender limbs carry the towering frame of East Africa's giraffe gazelle across harsh Somali terrain. Weighing as little as eighteen kilograms while stretching up to one hundred five centimeters tall, the gerenuk balances a body length of one hundred sixty centimeters on ultra-narrow bone columns. With a flat, wedge-like head and large, round eyes scanning predators, its fawn flanks and reddish-brown saddle withstand intense equatorial heat. This extreme, hyper-elongated skeleton pushes mammalian biomechanics to the absolute physical edge of survival, which explains why:",
+      "score": 9.6,
+      "critique": "This variant captures top honors with a visually striking, physics-defying hook that pairs seamlessly with an organic, curiosity-inducing title. The biomechanical escalation is tight, precise, and flows into a flawless looping CTA."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/mb20fFjbJtE",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Gerenuk",
+    "music_track": "slowed_dark_cello.mp3",
+    "search_keywords": [
+      "gerenuk long neck",
+      "slender gazelle running",
+      "somalia dry landscape",
+      "wild antelope standing",
+      "african scrub desert",
+      "sunbaked thorn trees",
+      "antelope thin legs",
+      "wildlife high temperature"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "Impossibly slender limbs carry the towering frame of East Africa's giraffe gazelle across harsh Somali terrain.\n\nWeighing as little as eighteen kilograms while stretching up to one hundred five centimeters tall, the gerenuk balances a body length of one hundred sixty centimeters ",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nImpossibly slender limbs carry the towering frame of East Africa's giraffe gazelle across harsh Somali terrain. Weighing as little as eighteen kilograms while stretching up to one hundred five centimeters tall, the gerenuk balances a body length of one hundred sixty centimeters on ultra-narrow bone columns.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/mb20fFjbJtE\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Antelope That Stretches Physics \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
