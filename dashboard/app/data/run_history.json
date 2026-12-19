@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-41376524811",
-    "github_run_number": 268,
-    "github_run_id": 41376524811,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/41376524811",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-02T02:16:56.476285Z",
-    "category": "Apex Predators & Deadly Matchups",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 4,
-        "angle": "Unstoppable Bite Force",
-        "title": "Tiger's Crushing Kill Bite",
-        "word_count": 80,
-        "hook": "Imagine a bite that cracks bone and silences its prey instantly. The tiger, with its powerful, muscu...",
-        "score": 9.75,
-        "critique": "This variant stands out with an incredibly visceral and specific hook that immediately captures attention with its focus on crushing bite force. The script is tightly focused, factually accurate, and culminates in a powerful, looping call to action, making it the strongest entry."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Venom Immunity",
-        "title": "Nature's Deadly Immunities?",
-        "word_count": 83,
-        "hook": "Is a tiger impervious to nature's deadliest venoms? The encyclopedic data reveals no biological mech...",
-        "score": 9.65,
-        "critique": "This variant excels with a highly effective, biologically shocking hook that immediately piques curiosity. Its script expertly debunks a common misconception while maintaining tight narrative pacing and a seamless loop CTA."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Lethal Hunting Mechanics",
-        "title": "Tiger's Silent Kill Strategy",
-        "word_count": 84,
-        "hook": "Observe the silent, deadly mechanics of a tiger hunt. This apex predator perfects the art of ambush,...",
-        "score": 9.4,
-        "critique": "The 'Silent Kill Strategy' angle is well-executed with an engaging, descriptive hook that invites observation. The script provides a concise and vivid account of the tiger's hunting mechanics, expertly leading to a strong, concluding CTA."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Pack Strategy Mastery",
-        "title": "Lone Tiger, Master Hunter",
-        "word_count": 92,
-        "hook": "Does a tiger orchestrate complex pack strategies? Living a mostly solitary life, this apex predator ...",
-        "score": 9.3,
-        "critique": "This script features an excellent, punchy title that perfectly aligns with its angle on solitary mastery. While the hook is strong and engaging, it slightly lacks the visceral, immediate biological shock of some other contenders."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Apex Predator Showdown",
-        "title": "Jungle King's Brutal Showdown",
-        "word_count": 88,
-        "hook": "Witness the ultimate showdown in the jungle: tiger versus its prey! As an apex predator, the tiger i...",
-        "score": 9.2,
-        "critique": "The 'showdown' angle is dramatically presented with a good title, but the hook is less of a direct curiosity gap and more of an announced spectacle. The script's descriptions of power and dominance are well-articulated, leading to a fitting CTA."
-      }
-    ],
-    "winning_script": {
-      "title": "Tiger's Crushing Kill Bite",
-      "text": "Imagine a bite that cracks bone and silences its prey instantly. The tiger, with its powerful, muscular body and large head, delivers immense force, essential for its role as an apex predator. Primarily ambushing ungulates, its formidable jaws are engineered to subdue and kill efficiently. This crucial anatomical mechanism allows the solitary hunter to quickly incapacitate large animals, ensuring survival in its vast Asian forest habitats. It's a testament to evolutionary design, creating an unstoppable force in the wild where:",
-      "score": 9.75,
-      "critique": "This variant stands out with an incredibly visceral and specific hook that immediately captures attention with its focus on crushing bite force. The script is tightly focused, factually accurate, and culminates in a powerful, looping call to action, making it the strongest entry."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/clX5NUrew0A",
-    "youtube_stats": {
-      "views": 1086,
-      "likes": 27,
-      "comments": 0,
-      "outlier_multiplier": 1.07
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Tiger",
-    "music_track": "cinematic_nightcore.mp3",
-    "search_keywords": [
-      "tiger open mouth",
-      "tiger teeth close-up",
-      "tiger powerful jaws",
-      "tiger muscular body",
-      "ungulate neck",
-      "hunting ambush",
-      "tiger forest kill",
-      "apex predator strength"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)"
-  },
-  {
     "id": "run-41545048806",
     "github_run_number": 269,
     "github_run_id": 41545048806,
@@ -7751,6 +7661,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThe blood of this ancient ocean creature contains chemical armor that instantly detects deadly bacterial toxins. Horseshoe crabs possess Limulus amebocyte lysate in their blood, making them vital for medical endotoxin testing worldwide.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/KnhCAj7uWkQ\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "This Alien Blood Detects Deadly Bacteria \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-50428450379",
+    "github_run_number": 363,
+    "github_run_id": 50428450379,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/50428450379",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-19T02:01:02.710833Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 3,
+        "angle": "Biological Immortality",
+        "title": "The Salamander That Cannot Be Killed From Inside",
+        "word_count": 86,
+        "hook": "Tearing your own ribcage through your skin should trigger catastrophic sepsis, yet this salamander s...",
+        "score": 9.7,
+        "critique": "Delivers a masterclass hook pairing medical horror with an immediate curiosity gap, sustained by flawless pacing and scientific rigor. The seamless loop transition and organic, unpretentious title make it the clear tournament standout."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Cellular Regeneration",
+        "title": "How This Newt Heals Self-Inflicted Stab Wounds",
+        "word_count": 88,
+        "hook": "Puncturing your own torso repeatedly would prove fatal for almost any vertebrate on Earth. Yet the S...",
+        "score": 9.15,
+        "critique": "Boasts a compelling, medically grounded hook and an engaging title that immediately frames the paradox of self-inflicted trauma. It falls just short of the top rank due to slightly less punchy loop syntax and slightly slower mid-script momentum."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Evolutionary Cheat Codes",
+        "title": "This Salamander Stabs Predators With Its Ribs",
+        "word_count": 87,
+        "hook": "The Iberian ribbed newt weaponizes its own skeleton by forcing its sharp ribs straight through its f...",
+        "score": 8.85,
+        "critique": "Features an exceptionally vivid and visceral biomechanical breakdown that immediately grips the viewer with raw biological shock. However, the closing loop phrase stumbles grammatically into the opening line due to awkward subject redundancy."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Microscopic Titans",
+        "title": "Nature's Deadliest Microscopic Armor Shield",
+        "word_count": 85,
+        "hook": "Microscopic antimicrobial peptides transform horrific self-inflicted rib impalement into an invincib...",
+        "score": 8.4,
+        "critique": "Maintains an airtight loop transition and strong cellular detail across its escalation. It loses ground due to an overly generic title and an opening hook that slightly underplays the macro shock of skeletal impalement."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Extreme Survival Limits",
+        "title": "How This Giant Salamander Survives Stagnant Wells",
+        "word_count": 90,
+        "hook": "Deep inside drying village wells and stagnant cisterns, Europe's largest newt endures extreme enviro...",
+        "score": 6.9,
+        "critique": "Suffers from a slow, documentary-style opening about drought habitats that buries the lead for the first thirty words. By prioritizing environmental context over visceral mechanical shock, it significantly lags behind the competing scripts."
+      }
+    ],
+    "winning_script": {
+      "title": "The Salamander That Cannot Be Killed From Inside",
+      "text": "Tearing your own ribcage through your skin should trigger catastrophic sepsis, yet this salamander survives untouched. The Iberian ribbed newt forces oversized, sharp ribs directly through its own body wall when confronted by predators. Despite suffering dozens of puncture wounds across its eight to ten lateral tubercles, its specialized immune defenses prevent trauma from becoming fatal. The newt secretes antimicrobial peptides from cutaneous glands, while collagen-coated ribs accelerate cellular healing, allowing lacerated skin to regrow effortlessly without infection or permanent damage, leaving scientists fascinated by how:",
+      "score": 9.7,
+      "critique": "Delivers a masterclass hook pairing medical horror with an immediate curiosity gap, sustained by flawless pacing and scientific rigor. The seamless loop transition and organic, unpretentious title make it the clear tournament standout."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/pChryYNkyCE",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Iberian_ribbed_newt",
+    "music_track": "slowed_reverb_void.mp3",
+    "search_keywords": [
+      "newt crawling underwater",
+      "salamander macro gills",
+      "amphibian healing skin",
+      "freshwater cistern water",
+      "river stones underwater",
+      "macro amphibian eyes",
+      "mossy pond bank",
+      "dark water pool"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "Tearing your own ribcage through your skin should trigger catastrophic sepsis, yet this salamander survives untouched.\n\nThe Iberian ribbed newt forces oversized, sharp ribs directly through its own body wall when confronted by predators.\n\nWatch the 35s breakdown: https://www.yout",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nTearing your own ribcage through your skin should trigger catastrophic sepsis, yet this salamander survives untouched. The Iberian ribbed newt forces oversized, sharp ribs directly through its own body wall when confronted by predators.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/pChryYNkyCE\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Salamander That Cannot Be Killed From... \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
