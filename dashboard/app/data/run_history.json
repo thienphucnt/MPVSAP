@@ -6425,7 +6425,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Qe4nXDx3ZVI",
     "youtube_stats": {
-      "views": 1082,
+      "views": 1083,
       "likes": 23,
       "comments": 0,
       "outlier_multiplier": 1.08
@@ -6528,7 +6528,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/eIx_n0Mju4g",
     "youtube_stats": {
-      "views": 223,
+      "views": 224,
       "likes": 8,
       "comments": 0,
       "outlier_multiplier": 0.22
@@ -6940,7 +6940,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/LB0w2euO2ME",
     "youtube_stats": {
-      "views": 1270,
+      "views": 1271,
       "likes": 18,
       "comments": 0,
       "outlier_multiplier": 1.26
@@ -7146,7 +7146,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/9GR9czVP61E",
     "youtube_stats": {
-      "views": 199,
+      "views": 200,
       "likes": 1,
       "comments": 0,
       "outlier_multiplier": 0.2
@@ -7249,10 +7249,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/7SF64mG_nDo",
     "youtube_stats": {
-      "views": 455,
+      "views": 458,
       "likes": 4,
       "comments": 0,
-      "outlier_multiplier": 0.45
+      "outlier_multiplier": 0.46
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Vampire_bat",
@@ -7352,10 +7352,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/K-EMGQpwErE",
     "youtube_stats": {
-      "views": 282,
-      "likes": 3,
+      "views": 298,
+      "likes": 2,
       "comments": 0,
-      "outlier_multiplier": 0.28
+      "outlier_multiplier": 0.3
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Giant_isopod",
@@ -7455,10 +7455,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/KnhCAj7uWkQ",
     "youtube_stats": {
-      "views": 396,
-      "likes": 6,
+      "views": 404,
+      "likes": 9,
       "comments": 0,
-      "outlier_multiplier": 0.39
+      "outlier_multiplier": 0.4
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Horseshoe_crab",
@@ -7558,10 +7558,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/pChryYNkyCE",
     "youtube_stats": {
-      "views": 531,
+      "views": 540,
       "likes": 10,
       "comments": 0,
-      "outlier_multiplier": 0.53
+      "outlier_multiplier": 0.54
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Iberian_ribbed_newt",
@@ -7661,10 +7661,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/mb20fFjbJtE",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 618,
+      "likes": 6,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.61
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Gerenuk",
@@ -7766,7 +7766,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Giant_otter",
