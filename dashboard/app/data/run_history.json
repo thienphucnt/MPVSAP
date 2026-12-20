@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-41574755778",
-    "github_run_number": 270,
-    "github_run_id": 41574755778,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/41574755778",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-03T03:57:54.784418Z",
-    "category": "Mind-Control Parasites & Venom",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 4,
-        "angle": "4-Neural Host Hijacking",
-        "title": "Reprogrammed by a Reptile?",
-        "word_count": 86,
-        "hook": "Can an ancient lizard's bite subtly reprogram your body? The Gila monster, with its studded skin and...",
-        "score": 9.54,
-        "critique": "This variant stands out with its exceptionally strong, inquisitive hook and meticulous scientific accuracy in explaining the 'neural hijacking' mechanism via GLP-one receptors. Its precise language and powerful title make it the most compelling and informative script."
-      },
-      {
-        "variant_id": 2,
-        "angle": "2-Parasitic Body Snatchers",
-        "title": "Venom That Reprograms YOU",
-        "word_count": 93,
-        "hook": "Imagine a slow-moving lizard wielding a venom capable of hijacking your body's most fundamental proc...",
-        "score": 9.45,
-        "critique": "With an outstanding hook that personalizes the 'hijacking' concept, this script skillfully maintains engagement while detailing the scientific breakthrough. Its title is punchy and the narrative is precise, though the 'parasitic' angle is carefully clarified for accuracy."
-      },
-      {
-        "variant_id": 1,
-        "angle": "1-Chemical Warfare",
-        "title": "Ancient Venom: New Medicine",
-        "word_count": 81,
-        "hook": "A lizard's ancient venom holds secrets for modern medicine. The Gila monster, a formidable reptile, ...",
-        "score": 9.41,
-        "critique": "This script expertly blends the Gila monster's 'bio-chemical warfare' with its surprising medical utility, offering a strong narrative and a highly relevant, organic title. Its factual accuracy and pacing are excellent, making it a highly compelling candidate."
-      },
-      {
-        "variant_id": 5,
-        "angle": "5-Zombie Behavior Manipulation",
-        "title": "Desert Venom's Slow Grip",
-        "word_count": 90,
-        "hook": "Witness the slow, agonizing grip of a desert monster's venom as it incapacitates its prey. The Gila ...",
-        "score": 8.67,
-        "critique": "The script delivers a vivid hook of 'slow, agonizing grip,' but its 'Zombie Behavior Manipulation' angle feels somewhat over-sensationalized despite the clarifying statements. While well-paced, the connection between the extreme angle and the described effects is a bit stretched."
-      },
-      {
-        "variant_id": 3,
-        "angle": "3-Lethal Neurotoxin Cocktail",
-        "title": "Painful Venom, Ancient Power",
-        "word_count": 94,
-        "hook": "This reptile's bite isn't just painful; it\u2019s a precisely engineered chemical assault. The Gila monst...",
-        "score": 8.07,
-        "critique": "While it uses a strong 'chemical assault' hook, this script struggles with the accuracy of its 'Lethal Neurotoxin' angle, which it attempts to mitigate within the text. This inconsistency and less compelling CTA place it lower than other entries due to factual disconnect."
-      }
-    ],
-    "winning_script": {
-      "title": "Reprogrammed by a Reptile?",
-      "text": "Can an ancient lizard's bite subtly reprogram your body? The Gila monster, with its studded skin and fearsome reputation, delivers venom packed with sophisticated peptides. One such peptide, exendin-four, doesn't directly hijack neurons but interacts with GLP-one receptors that influence appetite and metabolism. This groundbreaking discovery revealed how the lizard's chemistry can effectively \"hijack\" these pathways. Scientists adapted this natural mechanism into treatments for conditions like type two diabetes and obesity, demonstrating an unexpected biological control, revealing the profound impact of this creature's chemical arsenal where:",
-      "score": 9.54,
-      "critique": "This variant stands out with its exceptionally strong, inquisitive hook and meticulous scientific accuracy in explaining the 'neural hijacking' mechanism via GLP-one receptors. Its precise language and powerful title make it the most compelling and informative script."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/zs7N-cSAL1g",
-    "youtube_stats": {
-      "views": 217,
-      "likes": 3,
-      "comments": 0,
-      "outlier_multiplier": 0.22
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Gila_monster",
-    "music_track": "neo_tokyo_drift.mp3",
-    "search_keywords": [
-      "gila monster eyes",
-      "venom grooves macro",
-      "cellular signals light",
-      "body energy flow",
-      "metabolic regulation",
-      "medical discovery nature",
-      "arid environment",
-      "biological interaction"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)"
-  },
-  {
     "id": "run-41723664418",
     "github_run_number": 271,
     "github_run_id": 41723664418,
@@ -7777,6 +7687,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nImpossibly slender limbs carry the towering frame of East Africa's giraffe gazelle across harsh Somali terrain. Weighing as little as eighteen kilograms while stretching up to one hundred five centimeters tall, the gerenuk balances a body length of one hundred sixty centimeters on ultra-narrow bone columns.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/mb20fFjbJtE\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Antelope That Stretches Physics \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-50566520883",
+    "github_run_number": 365,
+    "github_run_id": 50566520883,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/50566520883",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-20T01:52:14.160244Z",
+    "category": "Apex Predators & Deadly Matchups",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Evolutionary Overkill",
+        "title": "The Six-Foot River Monster of the Amazon",
+        "word_count": 83,
+        "hook": "A nearly six-foot carnivorous weasel terrorizes the freshwater rivers of South America. Reaching up ...",
+        "score": 9.62,
+        "critique": "The recontextualization of the giant otter as a 'nearly six-foot carnivorous weasel' establishes an instant visceral curiosity gap that commands attention. The narrative escalation perfectly balances biomechanical adaptations with social pack dominance, sticking to an ideal 85-word count and executing an airtight seamless loop."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Lethal Hunting Mechanics",
+        "title": "The Underwater Meat Grinder of the Pantanal",
+        "word_count": 85,
+        "hook": "Five-foot-eleven giant otters turn South American riverways into inescapable underwater meat grinder...",
+        "score": 9.25,
+        "critique": "The 'underwater meat grinder' imagery is remarkably vivid and pairs seamlessly with the title across an exceptionally tight 87-word script. While the biomechanical escalation is blistering, the opening hook is marginally less disorienting and novel than Variant 1's carnivorous weasel reframe."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Apex Predator Showdown",
+        "title": "When River Wolves Hunt Down Live Caimans",
+        "word_count": 87,
+        "hook": "South American caimans are regularly overpowered and devoured by giant river otters. Reaching nearly...",
+        "score": 8.75,
+        "critique": "Focusing the narrative on the caiman showdown creates intense predator-versus-predator stakes and keeps retention high. Unfortunately, the cyclical looping connector is logically clunky and grammatically redundant when read back into the opening sentence."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Stealth Ambush Tactics",
+        "title": "Why This River Pack Never Misses Its Kill",
+        "word_count": 84,
+        "hook": "Giant river otters coordinate deadly daylight ambushes across the Amazonian basin. Propelled by broa...",
+        "score": 8.4,
+        "critique": "Solid tactical pacing and natural biomechanical descriptions provide good narrative flow throughout the 86-word run. However, the hook is relatively conventional compared to rival variants, and the ending syntax stumbles slightly into the loop transition."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Venom Immunity",
+        "title": "The River Predator That Devours Venomous Prey",
+        "word_count": 91,
+        "hook": "Venomous river snakes and hazardous spiny catfish fail to deter the South American giant otter. Whil...",
+        "score": 7.15,
+        "critique": "The venom resistance angle borders on biologically speculative hyperbole since Amazonian giant otters rarely target truly venomous river snakes as staple prey. Furthermore, the closing connector phrasing produces an ungrammatical and awkward loop back to the hook."
+      }
+    ],
+    "winning_script": {
+      "title": "The Six-Foot River Monster of the Amazon",
+      "text": "A nearly six-foot carnivorous weasel terrorizes the freshwater rivers of South America. Reaching up to one point eight meters in length, the giant otter dominates the Amazon and Pantanal with massive physical overkill. This supreme mustelid deploys exceptionally dense fur, fully webbed feet, and a powerful wing-like tail to maneuver through seasonally flooded streams. Operating in cohesive family groups of up to eight cooperative members, these aggressive daylight hunters easily overpower armored catfish and small caimans with zero serious natural predators, proving that:",
+      "score": 9.62,
+      "critique": "The recontextualization of the giant otter as a 'nearly six-foot carnivorous weasel' establishes an instant visceral curiosity gap that commands attention. The narrative escalation perfectly balances biomechanical adaptations with social pack dominance, sticking to an ideal 85-word count and executing an airtight seamless loop."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/yEb7b7UdXyE",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Giant_otter",
+    "music_track": "cinematic_nightcore_empire.mp3",
+    "search_keywords": [
+      "giant river otter swimming",
+      "amazon river aerial view",
+      "otter swimming underwater",
+      "river otter family pack",
+      "pantanal wetlands water",
+      "river otter webbed paws",
+      "catfish swimming freshwater",
+      "wild river otter eating"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)",
+    "social_posts": {
+      "x_post": "A nearly six-foot carnivorous weasel terrorizes the freshwater rivers of South America.\n\nReaching up to one point eight meters in length, the giant otter dominates the Amazon and Pantanal with massive physical overkill.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/yEb",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nA nearly six-foot carnivorous weasel terrorizes the freshwater rivers of South America. Reaching up to one point eight meters in length, the giant otter dominates the Amazon and Pantanal with massive physical overkill.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/yEb7b7UdXyE\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Six-Foot River Monster of the Amazon \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
