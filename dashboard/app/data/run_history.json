@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-41723664418",
-    "github_run_number": 271,
-    "github_run_id": 41723664418,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/41723664418",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-03T21:42:09.065820Z",
-    "category": "Mind-Control Parasites & Venom",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Parasitic Body Snatchers",
-        "title": "Hidden Terror Under Your Skin!",
-        "word_count": 96,
-        "hook": "A creature lives inside you, devouring your flesh from within. Botfly larvae are obligate internal p...",
-        "score": 9.8,
-        "critique": "This variant delivers an incredibly visceral and immediately horrifying hook that will compel viewers from the first second. Its narrative masterfully escalates the terror of internal parasitism, securing its position as the top contender with its shocking imagery."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Neural Host Hijacking",
-        "title": "Your Body, Their Home!",
-        "word_count": 108,
-        "hook": "Imagine your own body becoming a living, breathing prison for another creature. The botfly larva, or...",
-        "score": 9.7,
-        "critique": "This script presents a powerful and imaginative hook, directly challenging the viewer's sense of bodily autonomy with vivid language of invasion and prison. It crafts a compelling story of physical takeover, just narrowly missing the top spot due to a slightly less direct opening punch than Variant 1."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Zombie Behavior Manipulation",
-        "title": "Bug Taxi's Twisted Delivery!",
-        "word_count": 101,
-        "hook": "An unsuspecting insect becomes a living taxi for a parasitic nightmare. Many animal hosts recognize ...",
-        "score": 9.5,
-        "critique": "While offering an ingenious angle on parasitic delivery via vectors, its hook is slightly less personal and visceral compared to the top entries, focusing more on the insect than the human impact. The script excels in tight pacing and precise factual accuracy, making it a strong and informative narrative."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Biochemical Mind Control",
-        "title": "You're Feeding A Secret Invader!",
-        "word_count": 96,
-        "hook": "Your body's chemistry becomes the fuel for a parasitic intruder's growth. Botfly larvae are obligate...",
-        "score": 9.4,
-        "critique": "The biochemical angle is unique and scientifically intriguing, effectively drawing viewers into the microscopic battle for resources within the host's body. However, the hook, while strong, relies on a slightly more abstract concept that may be less immediately shocking than direct physical invasion."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Venomous Precision",
-        "title": "The Ultimate Parasite Sniper!",
-        "word_count": 103,
-        "hook": "A deadly precision strike, executed not by fangs, but by a microscopic egg. Female botflies deploy t...",
-        "score": 9.1,
-        "critique": "This variant offers a compelling perspective on the botfly's precision in egg deployment, showcasing a unique aspect of its parasitic strategy with strong factual detail. Despite its solid factual foundation and clear narrative, the hook lacks the immediate, personal visceral impact needed to rival the top-scoring scripts."
-      }
-    ],
-    "winning_script": {
-      "title": "Hidden Terror Under Your Skin!",
-      "text": "A creature lives inside you, devouring your flesh from within. Botfly larvae are obligate internal parasites, with species like Dermatobia hominis routinely parasitizing mammals, including humans. Female botflies deposit eggs, sometimes using intermediate vectors such as mosquitoes or ticks. Stimulated by body heat and proximity, the larvae hatch, drop onto the skin, and burrow underneath. These maggots then grow, some species within the host's flesh, forming a painful 'warble,' while others develop within the gut. The host becomes an involuntary incubator, providing sustenance and shelter for the developing maggot, turning living beings into flesh-and-blood nurseries where:",
-      "score": 9.8,
-      "critique": "This variant delivers an incredibly visceral and immediately horrifying hook that will compel viewers from the first second. Its narrative masterfully escalates the terror of internal parasitism, securing its position as the top contender with its shocking imagery."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/7xCQ0YIke3U",
-    "youtube_stats": {
-      "views": 835,
-      "likes": 10,
-      "comments": 0,
-      "outlier_multiplier": 0.83
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Botfly",
-    "music_track": "aggressive_synthwave.mp3",
-    "search_keywords": [
-      "larvae burrowing skin",
-      "mammal skin warble",
-      "botfly egg cluster",
-      "mosquito landing skin",
-      "animal suffering infection",
-      "macro skin pores",
-      "parasitic life cycle animation",
-      "hidden creature inside host"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)"
-  },
-  {
     "id": "run-41764010960",
     "github_run_number": 272,
     "github_run_id": 41764010960,
@@ -7790,6 +7700,58 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nA nearly six-foot carnivorous weasel terrorizes the freshwater rivers of South America. Reaching up to one point eight meters in length, the giant otter dominates the Amazon and Pantanal with massive physical overkill.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/yEb7b7UdXyE\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Six-Foot River Monster of the Amazon \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-50580443366",
+    "github_run_number": 34,
+    "github_run_id": 50580443366,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/50580443366",
+    "workflow_type": "WEEKLY_LONGFORM",
+    "timestamp": "2026-12-20T04:36:35.839486Z",
+    "category": "Apex Predators & Deadly Matchups",
+    "status": "SUCCESS",
+    "generation_mode": "LONGFORM_COMPILATION",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "Broadcast LUFS (-14 LUFS)",
+    "script_variants": [],
+    "winning_script": {
+      "title": "Antarctica's Fiercest Apex Hunter: The Leopard Seal",
+      "text": "Beneath the fractured Antarctic pack ice patrols an apex predator engineered for total aquatic slaughter. Reaching four meters in length and armed with two-and-a-half-centimeter canine teeth, the leopard seal hunts warm-blooded vertebrates in sub-zero seas. Unlike other phocid seals that feed strictly on fish, Hydrurga leptonyx actively targets adult penguins and juvenile seals. Its streamlined, serpent-like body surges through icy currents at breakneck speeds, utilizing countershaded silver and dark-slate pigmentation to remain invisible against freezing surface glare. By ambushing prey along ice shelves with crushing jaw strikes, this solitary carnivore demonstrates that:"
+    },
+    "youtube_url": "https://www.youtube.com/watch?v=R8pftHP84_s",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Leopard_seal",
+    "music_track": "epic_dark_trap.mp3",
+    "search_keywords": [
+      "leopard_seal_hind_flippers",
+      "underwater_turning_seal",
+      "submerged_antarctic_iceberg",
+      "wolf pack",
+      "wild predator",
+      "crocodile underwater"
+    ],
+    "voice_actor": "am_michael (Kokoro-82M)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)",
+    "social_posts": {
+      "x_post": "Beneath the fractured Antarctic pack ice patrols an apex predator engineered for total aquatic slaughter.\n\nReaching four meters in length and armed with two-and-a-half-centimeter canine teeth, the leopard seal hunts warm-blooded vertebrates in sub-zero seas.\n\nWatch the 35s breakd",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nBeneath the fractured Antarctic pack ice patrols an apex predator engineered for total aquatic slaughter. Reaching four meters in length and armed with two-and-a-half-centimeter canine teeth, the leopard seal hunts warm-blooded vertebrates in sub-zero seas.\n\nWatch the 35s breakdown: https://www.youtube.com/watch?v=R8pftHP84_s\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Antarctica's Fiercest Apex Hunter: The Leopard Seal \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
