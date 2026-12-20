@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-41764010960",
-    "github_run_number": 272,
-    "github_run_id": 41764010960,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/41764010960",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-04T03:00:47.232414Z",
-    "category": "Deep Sea & Prehistoric Survivors",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "Abyssal Zone Nightmares",
-        "title": "Terror Lurks in the Deep Sea!",
-        "word_count": 91,
-        "hook": "What horrors stalk the crushing darkness of the abyssal zone? The giant squid, Architeuthis dux, is ...",
-        "score": 9.85,
-        "critique": "This script masterfully generates visceral shock with its 'horrors' hook and escalates the narrative by detailing brutal combat and concrete evidence like sperm whale scars. Its perfect title synergy, highly engaging content, and strong biological accuracy make it the clear winner."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Alien Ocean Anatomy",
-        "title": "This Squid Is From Another World!",
-        "word_count": 91,
-        "hook": "Imagine an alien anatomy lurking in Earth\u2019s own oceans! The giant squid, Architeuthis dux, boasts in...",
-        "score": 9.8,
-        "critique": "Featuring an exceptionally creative 'alien anatomy' hook and tightly written biomechanical details, this script is incredibly engaging and scientifically precise. Its compelling premise and specific anatomical descriptions position it as a very strong contender."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Mass Extinction Survivors",
-        "title": "This Ancient Beast Defied Extinction!",
-        "word_count": 86,
-        "hook": "How does a creature survive untold millennia of planetary chaos? The giant squid, Architeuthis dux, ...",
-        "score": 9.48,
-        "critique": "This script delivers a solid narrative on resilience and survival, supported by strong factual details and a clear hook about 'planetary chaos.' While highly accurate and well-structured, it doesn't quite match the immediate 'visceral shock' of the leading variants."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Prehistoric Living Fossils",
-        "title": "Ancient Hunter of the Deep!",
-        "word_count": 94,
-        "hook": "What if a relic from ancient oceans still patrols our abyssal depths? The giant squid, Architeuthis ...",
-        "score": 9.43,
-        "critique": "This variant offers a strong hook invoking ancient origins and maintains excellent scientific accuracy, effectively exploring its 'living fossil' angle. While compelling, its narrative flow and visceral impact are slightly less dynamic than the top contenders."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Deep Trench Giants",
-        "title": "Earth's REAL Deep-Sea Titan!",
-        "word_count": 92,
-        "hook": "Can you fathom a creature longer than a bus, hiding in the dark abyss? The giant squid, Architeuthis...",
-        "score": 9.43,
-        "critique": "The hook powerfully conveys scale with the 'longer than a bus' comparison, and the narrative accurately differentiates the giant squid from the colossal squid. However, its CTA is slightly less impactful, and the overall theme isn't as novel or visceral as others."
-      }
-    ],
-    "winning_script": {
-      "title": "Terror Lurks in the Deep Sea!",
-      "text": "What horrors stalk the crushing darkness of the abyssal zone? The giant squid, Architeuthis dux, is a formidable deep-sea predator, equipped for brutal combat. Its eight powerful arms and two ten-meter feeding tentacles are weapons, lined with hundreds of suction cups. Each two to five centimeter cup is stalk-mounted and fortified with sharp, finely serrated rings of chitin. These lethal rings and potent suction create deep circular scars frequently found on its chief predator, the sperm whale. It's a testament to the visceral battles waged in the pitch black, revealing how:",
-      "score": 9.85,
-      "critique": "This script masterfully generates visceral shock with its 'horrors' hook and escalates the narrative by detailing brutal combat and concrete evidence like sperm whale scars. Its perfect title synergy, highly engaging content, and strong biological accuracy make it the clear winner."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/olpQQjBCUWI",
-    "youtube_stats": {
-      "views": 4,
-      "likes": 0,
-      "comments": 0,
-      "outlier_multiplier": 0.0
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Giant_squid",
-    "music_track": "slowed_reverb_void.mp3",
-    "search_keywords": [
-      "deep sea predator",
-      "giant squid hunt",
-      "sperm whale fight",
-      "abyssal darkness",
-      "marine combat",
-      "ocean horror",
-      "chitinous suckers",
-      "deep sea mystery"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)"
-  },
-  {
     "id": "run-41919184206",
     "github_run_number": 273,
     "github_run_id": 41919184206,
@@ -7748,6 +7658,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nBeneath the fractured Antarctic pack ice patrols an apex predator engineered for total aquatic slaughter. Reaching four meters in length and armed with two-and-a-half-centimeter canine teeth, the leopard seal hunts warm-blooded vertebrates in sub-zero seas.\n\nWatch the 35s breakdown: https://www.youtube.com/watch?v=R8pftHP84_s\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "Antarctica's Fiercest Apex Hunter: The Leopard Seal \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-50672210215",
+    "github_run_number": 366,
+    "github_run_id": 50672210215,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/50672210215",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-20T19:58:59.441125Z",
+    "category": "Apex Predators & Deadly Matchups",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 3,
+        "angle": "Unstoppable Bite Force",
+        "title": "Three Hundred Regenerating Shark Teeth",
+        "word_count": 81,
+        "hook": "Three hundred razor-sharp serrated teeth form a perpetually regenerating buzzsaw inside the jaws of ...",
+        "score": 9.65,
+        "critique": "An exceptional script boasting a razor-sharp 81-word biomechanical escalation with vivid imagery like 'relentless conveyor of serrated enamel' and 'factory-fresh serrations.' The loop seamlessly reconnects into the regenerating buzzsaw opening hook without any wasted frames."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Evolutionary Overkill",
+        "title": "The Warm-Blooded Ocean Powerhouse",
+        "word_count": 86,
+        "hook": "Internal heating mechanisms transform the great white shark into a warm-blooded powerhouse across fr...",
+        "score": 9.25,
+        "critique": "Delivers an airtight physiological breakdown of regional endothermy and lipid buoyancy with immaculate pacing across 83 words. It loops cleanly back into the opening claim, held back only by a slightly more conventional expository hook compared to Variant 3."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Apex Predator Showdown",
+        "title": "The Ocean Giant That Orcas Hunt",
+        "word_count": 82,
+        "hook": "Great white sharks reign as formidable apex predators across temperate oceans, yet even these ocean ...",
+        "score": 8.9,
+        "critique": "The script features strong transoceanic migration and liver physiology data, paired with a natural organic title. However, repeating the killer whale ambush premise in both the hook and the penultimate sentence causes narrative redundancy."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Pack Strategy Mastery",
+        "title": "How Solitary Great Whites Share Prey",
+        "word_count": 81,
+        "hook": "Solitary great white sharks form tense feeding aggregations where complex body language prevents let...",
+        "score": 8.75,
+        "critique": "Focusing on social hierarchy and posturing around whale carcasses provides an intriguing, non-clich\u00e9 angle with an effective closing loop. However, at 78 words it dips slightly below the target length and lacks the visceral biomechanical kinetic drive of the top contenders."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Venom Immunity",
+        "title": "Why This Apex Giant Needs No Venom",
+        "word_count": 81,
+        "hook": "Venomous weapons never evolved in great white sharks because raw anatomical power made chemical veno...",
+        "score": 8.1,
+        "critique": "The script attempts an awkward negative framing by explaining why sharks do not need venom, resulting in a contrived premise that feels disconnected from authentic predatory biomechanics. While the technical anatomical stats are accurate, the forced angle weakens retention."
+      }
+    ],
+    "winning_script": {
+      "title": "Three Hundred Regenerating Shark Teeth",
+      "text": "Three hundred razor-sharp serrated teeth form a perpetually regenerating buzzsaw inside the jaws of a great white shark. Arranged in lethal triangular rows, these cutting blades continuously replace themselves throughout the shark's life, ensuring dull or broken teeth never compromise its feeding apparatus. This relentless conveyor of serrated enamel slices effortlessly through dense blubber and muscle, allowing the robust predator to butcher swift marine mammals like seals, dolphins, and other sharks. Each strike cleanly shears flesh with factory-fresh serrations, revealing why:",
+      "score": 9.65,
+      "critique": "An exceptional script boasting a razor-sharp 81-word biomechanical escalation with vivid imagery like 'relentless conveyor of serrated enamel' and 'factory-fresh serrations.' The loop seamlessly reconnects into the regenerating buzzsaw opening hook without any wasted frames."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/k84opDGGOxM",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Great_white_shark",
+    "music_track": "cinematic_nightcore_empire.mp3",
+    "search_keywords": [
+      "great white shark jaws",
+      "shark serrated teeth macro",
+      "white shark breach ocean",
+      "seal swimming cold water",
+      "underwater predator hunt",
+      "ocean predatory fish swimming",
+      "marine predator attacking prey",
+      "coastal waters clear drone"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)",
+    "social_posts": {
+      "x_post": "Three hundred razor-sharp serrated teeth form a perpetually regenerating buzzsaw inside the jaws of a great white shark.\n\nArranged in lethal triangular rows, these cutting blades continuously replace themselves throughout the shark's life, ensuring dull or broken teeth never comp",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThree hundred razor-sharp serrated teeth form a perpetually regenerating buzzsaw inside the jaws of a great white shark. Arranged in lethal triangular rows, these cutting blades continuously replace themselves throughout the shark's life, ensuring dull or broken teeth never compromise its feeding apparatus.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/k84opDGGOxM\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Three Hundred Regenerating Shark Teeth \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
