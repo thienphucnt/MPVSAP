@@ -340,7 +340,7 @@
       "views": 1029,
       "likes": 23,
       "comments": 0,
-      "outlier_multiplier": 1.01
+      "outlier_multiplier": 1.02
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Honey_badger",
@@ -754,7 +754,7 @@
       "views": 1120,
       "likes": 15,
       "comments": 0,
-      "outlier_multiplier": 1.1
+      "outlier_multiplier": 1.11
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Geoduck",
@@ -1114,7 +1114,7 @@
       "views": 572,
       "likes": 17,
       "comments": 0,
-      "outlier_multiplier": 0.56
+      "outlier_multiplier": 0.57
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Cookiecutter_shark",
@@ -3030,7 +3030,7 @@
       "views": 1182,
       "likes": 26,
       "comments": 0,
-      "outlier_multiplier": 1.16
+      "outlier_multiplier": 1.17
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
@@ -3133,7 +3133,7 @@
       "views": 1577,
       "likes": 27,
       "comments": 0,
-      "outlier_multiplier": 1.55
+      "outlier_multiplier": 1.56
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Emerald_cockroach_wasp",
@@ -3236,7 +3236,7 @@
       "views": 1101,
       "likes": 10,
       "comments": 0,
-      "outlier_multiplier": 1.08
+      "outlier_multiplier": 1.09
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hagfish",
@@ -3949,10 +3949,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/7s4TiQSUa1M",
     "youtube_stats": {
-      "views": 1110,
+      "views": 1113,
       "likes": 25,
       "comments": 0,
-      "outlier_multiplier": 1.09
+      "outlier_multiplier": 1.1
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Black_swallower",
@@ -4258,7 +4258,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Q_PU7LoGXx4",
     "youtube_stats": {
-      "views": 1044,
+      "views": 1045,
       "likes": 25,
       "comments": 0,
       "outlier_multiplier": 1.03
@@ -4364,7 +4364,7 @@
       "views": 1598,
       "likes": 35,
       "comments": 0,
-      "outlier_multiplier": 1.57
+      "outlier_multiplier": 1.58
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Snow_leopard",
@@ -6007,7 +6007,7 @@
       "views": 2081,
       "likes": 35,
       "comments": 0,
-      "outlier_multiplier": 2.05
+      "outlier_multiplier": 2.06
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hairworm",
@@ -6570,7 +6570,7 @@
       "views": 1473,
       "likes": 26,
       "comments": 0,
-      "outlier_multiplier": 1.45
+      "outlier_multiplier": 1.46
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Polar_bear",
@@ -6776,7 +6776,7 @@
       "views": 1009,
       "likes": 21,
       "comments": 0,
-      "outlier_multiplier": 0.99
+      "outlier_multiplier": 1.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Dragonfly",
@@ -6979,7 +6979,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/7SF64mG_nDo",
     "youtube_stats": {
-      "views": 461,
+      "views": 460,
       "likes": 4,
       "comments": 0,
       "outlier_multiplier": 0.45
@@ -7082,7 +7082,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/K-EMGQpwErE",
     "youtube_stats": {
-      "views": 317,
+      "views": 316,
       "likes": 2,
       "comments": 0,
       "outlier_multiplier": 0.31
@@ -7185,10 +7185,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/KnhCAj7uWkQ",
     "youtube_stats": {
-      "views": 464,
+      "views": 489,
       "likes": 11,
       "comments": 0,
-      "outlier_multiplier": 0.46
+      "outlier_multiplier": 0.48
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Horseshoe_crab",
@@ -7288,10 +7288,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/pChryYNkyCE",
     "youtube_stats": {
-      "views": 654,
+      "views": 693,
       "likes": 13,
       "comments": 0,
-      "outlier_multiplier": 0.64
+      "outlier_multiplier": 0.68
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Iberian_ribbed_newt",
@@ -7391,10 +7391,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/mb20fFjbJtE",
     "youtube_stats": {
-      "views": 730,
+      "views": 734,
       "likes": 6,
       "comments": 0,
-      "outlier_multiplier": 0.72
+      "outlier_multiplier": 0.73
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Gerenuk",
@@ -7494,10 +7494,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/yEb7b7UdXyE",
     "youtube_stats": {
-      "views": 1250,
+      "views": 1293,
       "likes": 13,
       "comments": 0,
-      "outlier_multiplier": 1.23
+      "outlier_multiplier": 1.28
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Giant_otter",
@@ -7645,10 +7645,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/k84opDGGOxM",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 993,
+      "likes": 16,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.98
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Great_white_shark",
@@ -7750,7 +7750,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Sydney_funnel-web_spider",
