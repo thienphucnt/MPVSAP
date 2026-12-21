@@ -1024,7 +1024,7 @@
       "views": 572,
       "likes": 17,
       "comments": 0,
-      "outlier_multiplier": 0.57
+      "outlier_multiplier": 0.56
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Cookiecutter_shark",
@@ -3246,7 +3246,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/y8bfdBnBjqI",
     "youtube_stats": {
-      "views": 1308,
+      "views": 1309,
       "likes": 24,
       "comments": 0,
       "outlier_multiplier": 1.29
@@ -5917,7 +5917,7 @@
       "views": 2081,
       "likes": 35,
       "comments": 0,
-      "outlier_multiplier": 2.06
+      "outlier_multiplier": 2.05
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hairworm",
@@ -6480,7 +6480,7 @@
       "views": 1473,
       "likes": 26,
       "comments": 0,
-      "outlier_multiplier": 1.46
+      "outlier_multiplier": 1.45
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Polar_bear",
@@ -7095,7 +7095,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/KnhCAj7uWkQ",
     "youtube_stats": {
-      "views": 489,
+      "views": 491,
       "likes": 11,
       "comments": 0,
       "outlier_multiplier": 0.48
@@ -7198,10 +7198,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/pChryYNkyCE",
     "youtube_stats": {
-      "views": 693,
+      "views": 700,
       "likes": 13,
       "comments": 0,
-      "outlier_multiplier": 0.68
+      "outlier_multiplier": 0.69
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Iberian_ribbed_newt",
@@ -7301,7 +7301,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/mb20fFjbJtE",
     "youtube_stats": {
-      "views": 734,
+      "views": 742,
       "likes": 6,
       "comments": 0,
       "outlier_multiplier": 0.73
@@ -7404,10 +7404,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/yEb7b7UdXyE",
     "youtube_stats": {
-      "views": 1293,
-      "likes": 13,
+      "views": 1322,
+      "likes": 14,
       "comments": 0,
-      "outlier_multiplier": 1.28
+      "outlier_multiplier": 1.31
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Giant_otter",
@@ -7555,10 +7555,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/k84opDGGOxM",
     "youtube_stats": {
-      "views": 993,
+      "views": 1013,
       "likes": 16,
       "comments": 0,
-      "outlier_multiplier": 0.98
+      "outlier_multiplier": 1.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Great_white_shark",
@@ -7658,10 +7658,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/WfTCbScBcVc",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 990,
+      "likes": 13,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.98
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Sydney_funnel-web_spider",
@@ -7763,7 +7763,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
