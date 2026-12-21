@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-41961000213",
-    "github_run_number": 274,
-    "github_run_id": 41961000213,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/41961000213",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-05T03:24:03.221934Z",
-    "category": "Bizarre Biological Superpowers",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "Physics-Defying Anatomy",
-        "title": "Anatomy's Illusionist!",
-        "word_count": 100,
-        "hook": "This creature bends its own anatomy to become anything it wants, a true master of biological illusio...",
-        "score": 9.83,
-        "critique": "This variant is the strongest, delivering an immediate, visual hook and a narrative rich with specific examples of anatomical manipulation, perfectly aligning its descriptive title with the script's 'biological illusion' angle and maintaining high factual accuracy."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Extreme Survival Limits",
-        "title": "Master of Marine Deception!",
-        "word_count": 100,
-        "hook": "Hunting in predator-infested waters is a death sentence for most, but not for the mimic octopus. Thi...",
-        "score": 9.5,
-        "critique": "This variant excels with a visceral hook and a tight narrative emphasizing extreme survival, perfectly aligning its punchy title with the script's focus on adaptive deception."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Evolutionary Cheat Codes",
-        "title": "Octopus Has a Cheating Code!",
-        "word_count": 88,
-        "hook": "Most creatures hide, but this octopus evolved a literal cheat code for survival: becoming something ...",
-        "score": 9.33,
-        "critique": "With an outstanding title and a compelling 'evolutionary cheat code' hook, this variant builds intrigue well, but makes some specific scientific claims ('DNA analysis confirms simultaneous evolution', 'aggressively approaching prey') that are less universally established or the primary focus of mimicry."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Cellular Regeneration",
-        "title": "Instant Shapeshifter!",
-        "word_count": 98,
-        "hook": "Imagine controlling your skin cells like a living canvas, instantly changing identity to survive! Th...",
-        "score": 9.08,
-        "critique": "Featuring a strong title and a clear focus on cellular mastery, this script effectively explains the 'how' of shapeshifting, though its description of 'cellular expansion and contraction' as the mechanism for physical morphing is slightly imprecise for factual accuracy."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Sonic & Thermal Weapons",
-        "title": "Jet-Powered Hunter!",
-        "word_count": 95,
-        "hook": "Forget typical swimming; this octopus wields a unique propulsion system to dominate its muddy domain...",
-        "score": 4.67,
-        "critique": "This variant fundamentally misses the core subject of the 'mimic octopus' by focusing solely on general octopus jet propulsion, failing to highlight its unique mimicry, which is a significant flaw in addressing the prompt's specific article subject."
-      }
-    ],
-    "winning_script": {
-      "title": "Anatomy's Illusionist!",
-      "text": "This creature bends its own anatomy to become anything it wants, a true master of biological illusion. The mimic octopus doesn't just change color; it dramatically alters its body shape, seemingly defying its own fixed form. It can splay arms radially to become a lionfish, or tuck six arms away and hold two parallel to impersonate a sea snake. Inflating its mantle allows it to drift like a jellyfish, or trailing all eight arms behind while jetting resembles a flatfish. This anatomical plasticity allows it to embody multiple species, challenging our understanding of physical form, leaving biologists amazed at how:",
-      "score": 9.83,
-      "critique": "This variant is the strongest, delivering an immediate, visual hook and a narrative rich with specific examples of anatomical manipulation, perfectly aligning its descriptive title with the script's 'biological illusion' angle and maintaining high factual accuracy."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/PXSBbupt-ac",
-    "youtube_stats": {
-      "views": 439,
-      "likes": 11,
-      "comments": 0,
-      "outlier_multiplier": 0.43
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Mimic_octopus",
-    "music_track": "slowed_reverb_void.mp3",
-    "search_keywords": [
-      "mimic octopus shape-shifting",
-      "octopus arms extended",
-      "sea snake mimicry",
-      "jellyfish floating",
-      "flatfish swimming pattern",
-      "octopus flexibility",
-      "underwater biomechanics",
-      "marine camouflage"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)"
-  },
-  {
     "id": "run-42116587785",
     "github_run_number": 275,
     "github_run_id": 42116587785,
@@ -7774,6 +7684,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nAustralia holds a glossy black predator capable of extinguishing human life in mere hours. The Sydney funnel web spider wields a lethal bite beneath its hairless, smooth carapace, delivering devastating venom into human tissue.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/WfTCbScBcVc\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "Australia's Deadliest Shadow \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-50919248298",
+    "github_run_number": 368,
+    "github_run_id": 50919248298,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/50919248298",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-21T22:59:46.404331Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Parasitic Body Snatchers",
+        "title": "When Fungi Turn Ants Into Living Corpses",
+        "word_count": 89,
+        "hook": "Zombie ants in tropical rainforests fall victim to a fungal parasite that replaces their entire inte...",
+        "score": 9.68,
+        "critique": "Features an exceptional visceral hook and immaculate biomechanical escalation perfectly timed at 88 words. The final clause executes a flawless circular loop right back into the opening subject without breaking chronological or grammatical flow."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Zombie Behavior Manipulation",
+        "title": "Inside the Death Grip of the Zombie Ant",
+        "word_count": 86,
+        "hook": "Death grip positioning is the ultimate signature of zombie behavior manipulation executed by the inf...",
+        "score": 9.15,
+        "critique": "Delivers an engaging hook and strong biomechanical description of the mandibular anchoring sequence within an optimal 87-word span. However, the seamless loop transition is noticeably clunkier than Variant 1 when linking the fungal spore dispersal back into the death grip definition."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Biochemical Mind Control",
+        "title": "Biochemical Mind Control in Rainforest Ants",
+        "word_count": 84,
+        "hook": "Secondary metabolites produced by Ophiocordyceps unilateralis chemically alter behavior to achieve t...",
+        "score": 8.65,
+        "critique": "Scientifically rigorous and accurate regarding secondary metabolite production, but opens too clinically to generate maximum retention in the opening three seconds. The escalation is steady and fits the target length, though the loop transition feels slightly disjointed."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Neural Host Hijacking",
+        "title": "The Neural Hijacker That Controls Ant Brains",
+        "word_count": 83,
+        "hook": "Infected carpenter ants abandon their high canopy nests and foraging trails to march straight toward...",
+        "score": 8.35,
+        "critique": "Solid atmospheric pacing and vivid imagery, but the chronological flow of the narrative breaks on the loop transition since the final jaw-clamp happens after nest abandonment, not right before it. The title is clean, but the open loop fails to connect naturally."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Chemical Warfare",
+        "title": "The Chemical Warfare Inside Zombie Ants",
+        "word_count": 74,
+        "hook": "Natural antibacterial compounds forged by insect pathogenic fungi represent an evolutionary arms rac...",
+        "score": 7.85,
+        "critique": "At only seventy-five words, this entry falls short of the tight 80 to 95 word pacing window and suffers from an overly academic, low-urgency hook. While the hyperparasite angle is factually fascinating, it lacks visceral biological shock and synergy with the loop transition."
+      }
+    ],
+    "winning_script": {
+      "title": "When Fungi Turn Ants Into Living Corpses",
+      "text": "Zombie ants in tropical rainforests fall victim to a fungal parasite that replaces their entire interior mass with living threads. Discovered by naturalist Alfred Russel Wallace in eighteen fifty-nine, Ophiocordyceps unilateralis targets carpenter ants from the tribe Camponotini. The pathogen consumes the host from within while leaving essential tissues intact just long enough to orchestrate a terrifying final journey. Over four to ten days, the internal hijacking reaches its gruesome completion as fruiting bodies burst straight through the dying insect head, releasing spores to infect the entire colony where:",
+      "score": 9.68,
+      "critique": "Features an exceptional visceral hook and immaculate biomechanical escalation perfectly timed at 88 words. The final clause executes a flawless circular loop right back into the opening subject without breaking chronological or grammatical flow."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/kpbI2PATJjA",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
+    "music_track": "tech_house_pulse.mp3",
+    "search_keywords": [
+      "tropical rainforest canopy",
+      "carpenter ant macro",
+      "fungus growing on wood",
+      "forest floor macro",
+      "green jungle leaves",
+      "insect spore release",
+      "misty rainforest trees",
+      "macro fungus spores"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "Zombie ants in tropical rainforests fall victim to a fungal parasite that replaces their entire interior mass with living threads.\n\nDiscovered by naturalist Alfred Russel Wallace in eighteen fifty-nine, Ophiocordyceps unilateralis targets carpenter ants from the tribe Camponotini",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nZombie ants in tropical rainforests fall victim to a fungal parasite that replaces their entire interior mass with living threads. Discovered by naturalist Alfred Russel Wallace in eighteen fifty-nine, Ophiocordyceps unilateralis targets carpenter ants from the tribe Camponotini.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/kpbI2PATJjA\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "When Fungi Turn Ants Into Living Corpses \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
