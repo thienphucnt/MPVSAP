@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-41919184206",
-    "github_run_number": 273,
-    "github_run_id": 41919184206,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/41919184206",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-04T21:50:29.944811Z",
-    "category": "Deep Sea & Prehistoric Survivors",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Crushing Pressure Adaptations",
-        "title": "Deep Dive King",
-        "word_count": 90,
-        "hook": "How does an animal survive over two thousand meters underwater, where pressure would flatten a subma...",
-        "score": 9.78,
-        "critique": "This variant delivers an exceptionally strong, visceral hook that immediately poses a compelling survival challenge. Its narrative flows seamlessly, detailing biomechanical adaptations, and culminates in a powerful, memorable closing that perfectly reinforces the crushing pressure theme."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Abyssal Zone Nightmares",
-        "title": "Abyssal King's Sonic Hunt",
-        "word_count": 100,
-        "hook": "Imagine hunting in eternal darkness, two thousand meters beneath the surface, where unseen horrors l...",
-        "score": 9.7,
-        "critique": "An outstanding contender, this variant crafts an immersive 'nightmare' hook and maintains a gripping narrative about deep-sea hunting. Its strong, echoing CTA effectively reinforces the initial theme, making it a powerful and cohesive piece."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Alien Ocean Anatomy",
-        "title": "Brain Bigger Than Yours!",
-        "word_count": 95,
-        "hook": "What creature on Earth possesses a head so enormous, it houses the planet's largest brain and genera...",
-        "score": 9.57,
-        "critique": "This variant boasts a highly intriguing hook packed with bizarre anatomical facts, and its narrative effectively escalates the 'alien' aspect. However, its closing phrase is a bit too open-ended, not quite matching the powerful, specific closures of the top contenders."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Deep Trench Giants",
-        "title": "Monster of the Deep Trenches",
-        "word_count": 94,
-        "hook": "What colossal leviathan roams the crushing depths, a true giant among the ocean's most extreme envir...",
-        "score": 9.45,
-        "critique": "This variant successfully highlights the sperm whale's immense size and dominance in extreme environments with a solid hook and consistent narrative. While strong, its opening and closing lack the sheer visceral impact or unique intrigue of the top-ranked scripts."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Prehistoric Living Fossils",
-        "title": "Ancient Ocean Leviathan Lives",
-        "word_count": 94,
-        "hook": "Has an ancient predator from the age of giants secretly persisted in our modern oceans? The sperm wh...",
-        "score": 9.13,
-        "critique": "While effectively establishing its 'ancient living fossil' angle, this variant's hook is less visceral, and its closing CTA feels somewhat generic, diminishing its overall impact. It maintains factual accuracy and a consistent narrative, but lacks the punch of stronger contenders."
-      }
-    ],
-    "winning_script": {
-      "title": "Deep Dive King",
-      "text": "How does an animal survive over two thousand meters underwater, where pressure would flatten a submarine? The sperm whale plunges to two thousand two hundred fifty meters, a depth only two other mammals exceed. Its massive head, nearly one-third its colossal length, contains the spermaceti organ, a dense structure allowing incredible dives. This colossal predator navigates an environment where the weight of the ocean is immense, hunting its prey in eternal darkness. It thrives where light never penetrates, a master of vertical migration, profoundly adapted to crush or be crushed:",
-      "score": 9.78,
-      "critique": "This variant delivers an exceptionally strong, visceral hook that immediately poses a compelling survival challenge. Its narrative flows seamlessly, detailing biomechanical adaptations, and culminates in a powerful, memorable closing that perfectly reinforces the crushing pressure theme."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/gc8FtMf_bsQ",
-    "youtube_stats": {
-      "views": 1964,
-      "likes": 41,
-      "comments": 1,
-      "outlier_multiplier": 1.93
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Sperm_whale",
-    "music_track": "dark_space_abyss.mp3",
-    "search_keywords": [
-      "sperm whale deep dive",
-      "deep ocean pressure",
-      "whale surfacing",
-      "dark abyssal zone",
-      "underwater exploration",
-      "massive whale head",
-      "whale echolocation wave",
-      "deep sea ambient"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)"
-  },
-  {
     "id": "run-41961000213",
     "github_run_number": 274,
     "github_run_id": 41961000213,
@@ -7761,6 +7671,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThree hundred razor-sharp serrated teeth form a perpetually regenerating buzzsaw inside the jaws of a great white shark. Arranged in lethal triangular rows, these cutting blades continuously replace themselves throughout the shark's life, ensuring dull or broken teeth never compromise its feeding apparatus.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/k84opDGGOxM\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "Three Hundred Regenerating Shark Teeth \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-50710642174",
+    "github_run_number": 367,
+    "github_run_id": 50710642174,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/50710642174",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-21T02:04:34.846532Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Lethal Neurotoxin Cocktail",
+        "title": "Australia's Deadliest Shadow",
+        "word_count": 84,
+        "hook": "Australia holds a glossy black predator capable of extinguishing human life in mere hours. The Sydne...",
+        "score": 9.62,
+        "critique": "Variant 1 delivers an exceptionally gripping, visceral hook paired with authentic anatomical terminology like 'mygalomorph' and 'finger-like spinnerets.' The concluding loop clause feeds flawlessly into the opening line, creating a clean and hypnotic infinite loop."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Parasitic Body Snatchers",
+        "title": "The Ground Hunter That Paralyzes Man",
+        "word_count": 84,
+        "hook": "Few venomous animals on Earth can overwhelm human physiology as violently as the Sydney funnel web. ...",
+        "score": 9.25,
+        "critique": "A beautifully paced script that effectively weaves the real-world 1927 clinical fatality into an urgent biological narrative. The opening sentence feels slightly standard compared to Variant 1's immediate visual shock, but the looping transition is top-tier."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Neural Host Hijacking",
+        "title": "When Venom Shuts Down Human Prey",
+        "word_count": 83,
+        "hook": "A single bite from this dark arachnid can violently shut down a human body before sunset. The male S...",
+        "score": 9.18,
+        "critique": "Featuring a strong biological shock opening and accurate historical reference to the fatal envenomation case, this variant maintains excellent tension throughout. However, the loop handoff via 'an assault where' is slightly awkward when wrapping back to the beginning."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Chemical Warfare",
+        "title": "Inside Nature's Deadliest Chemical Strike",
+        "word_count": 85,
+        "hook": "Chemical warfare reaches absolute perfection inside the glossy fangs of this Australian funnel web. ...",
+        "score": 8.95,
+        "critique": "Variant 4 boasts outstanding taxonomic accuracy with the inclusion of Atrax robustus and male tibial spur biology. It falls short slightly on the hook, leaning on the somewhat clich\u00e9d 'chemical warfare reaches absolute perfection' trope."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Biochemical Mind Control",
+        "title": "The Toxic Bite That Kills in Hours",
+        "word_count": 81,
+        "hook": "This glossy blue-black demon forces the human nervous system into catastrophic failure within hours....",
+        "score": 8.85,
+        "critique": "The pacing and physiological escalation are solid, but labeling the spider a 'demon' introduces unnecessary melodrama that detracts from documentary realism. The hook is punchy and the loop connects smoothly, though it slightly lags behind the top variants in anatomical precision."
+      }
+    ],
+    "winning_script": {
+      "title": "Australia's Deadliest Shadow",
+      "text": "Australia holds a glossy black predator capable of extinguishing human life in mere hours. The Sydney funnel web spider wields a lethal bite beneath its hairless, smooth carapace, delivering devastating venom into human tissue. Measuring up to five centimeters long with finger-like spinnerets, this mygalomorph prowls within one hundred kilometers of Sydney. An untreated strike triggers rapid systemic trauma, capable of killing a healthy person before nightfall. This sudden lethality makes this blue-black beast one of Australia's only proven fatal spiders, which explains why:",
+      "score": 9.62,
+      "critique": "Variant 1 delivers an exceptionally gripping, visceral hook paired with authentic anatomical terminology like 'mygalomorph' and 'finger-like spinnerets.' The concluding loop clause feeds flawlessly into the opening line, creating a clean and hypnotic infinite loop."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/WfTCbScBcVc",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Sydney_funnel-web_spider",
+    "music_track": "cyber_drift_phonk.mp3",
+    "search_keywords": [
+      "black spider macro",
+      "rainforest undergrowth damp",
+      "spider fangs venom",
+      "forest floor leaves",
+      "australian bush trail",
+      "dark spider crawling",
+      "macro spider eyes",
+      "spooky foggy forest"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "Australia holds a glossy black predator capable of extinguishing human life in mere hours.\n\nThe Sydney funnel web spider wields a lethal bite beneath its hairless, smooth carapace, delivering devastating venom into human tissue.\n\nWatch the 35s breakdown: https://www.youtube.com/s",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nAustralia holds a glossy black predator capable of extinguishing human life in mere hours. The Sydney funnel web spider wields a lethal bite beneath its hairless, smooth carapace, delivering devastating venom into human tissue.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/WfTCbScBcVc\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Australia's Deadliest Shadow \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
