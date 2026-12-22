@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-42116587785",
-    "github_run_number": 275,
-    "github_run_id": 42116587785,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/42116587785",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-05T21:57:02.343580Z",
-    "category": "Bizarre Biological Superpowers",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 2,
-        "angle": "Extreme Survival Limits",
-        "title": "Unkillable Underground Monster!",
-        "word_count": 90,
-        "hook": "Imagine surviving eighteen minutes with zero oxygen! The naked mole-rat pushes biology to its absolu...",
-        "score": 9.78,
-        "critique": "Boasting an incredibly specific and shocking hook, this variant maintains tight focus on extreme survival, brilliantly aligning with its punchy title. Its singular, powerful narrative about anoxic survival makes it exceptionally compelling and the overall strongest contender."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Evolutionary Cheat Codes",
-        "title": "Nature's Ultimate Rule Breaker!",
-        "word_count": 92,
-        "hook": "Imagine a mammal that\u2019s virtually cold-blooded, resistant to cancer, and lives for decades in darkne...",
-        "score": 9.67,
-        "critique": "This variant excels with a strong, multi-faceted hook and an excellent title that perfectly captures its 'Evolutionary Cheat Codes' angle. Its narrative effectively escalates through various anomalies, making it highly engaging and earning it a top comparative ranking."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Physics-Defying Anatomy",
-        "title": "Impossible Underground Engineering!",
-        "word_count": 88,
-        "hook": "Ever seen a mammal dig backward as fast as forward? The naked mole-rat is a subterranean marvel of b...",
-        "score": 9.42,
-        "critique": "This variant delivers a solid hook focused on a surprising behavioral feat, followed by a detailed and engaging exploration of the naked mole-rat's unique biomechanics. The title 'Impossible Underground Engineering!' is particularly strong and synergistic with its content."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Microscopic Titans",
-        "title": "Tiny Rodent, HUGE Empire!",
-        "word_count": 86,
-        "hook": "This eight-centimeter rodent builds empires, not just burrows! The naked mole-rat, weighing only thi...",
-        "score": 9.3,
-        "critique": "Effectively contrasting small size with large impact, this variant's hook and title perfectly introduce the fascinating eusocial structure of the species. While generally strong, the concluding phrase is less impactful than others, feeling somewhat unfinished."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Sonic & Thermal Weapons",
-        "title": "The Mammal That Forgets Heat!",
-        "word_count": 95,
-        "hook": "Imagine a mammal that doesn't care about keeping warm! The naked mole-rat is a thermal enigma, the o...",
-        "score": 8.6,
-        "critique": "Despite a good hook for its thermal topic, this variant significantly underperforms by completely ignoring the 'Sonic' component of its assigned angle, creating a mismatched title and an incomplete narrative. The CTA also feels less refined, setting up a list rather than a seamless loop."
-      }
-    ],
-    "winning_script": {
-      "title": "Unkillable Underground Monster!",
-      "text": "Imagine surviving eighteen minutes with zero oxygen! The naked mole-rat pushes biology to its absolute breaking point, thriving in conditions that would instantly kill any other mammal. Its underdeveloped lungs and incredibly low metabolic rate, seventy percent less than a mouse, are key. It can survive five hours in only five percent oxygen without distress and even lives in atmospheres with eighty percent carbon dioxide. When oxygen vanishes entirely, it loses consciousness but recovers completely, an unparalleled feat of anoxic survival, leaving experts questioning how any mammal could possess such:",
-      "score": 9.78,
-      "critique": "Boasting an incredibly specific and shocking hook, this variant maintains tight focus on extreme survival, brilliantly aligning with its punchy title. Its singular, powerful narrative about anoxic survival makes it exceptionally compelling and the overall strongest contender."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/JIWMnRHq0Qs",
-    "youtube_stats": {
-      "views": 1098,
-      "likes": 14,
-      "comments": 1,
-      "outlier_multiplier": 1.08
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
-    "music_track": "slowed_dark_cello.mp3",
-    "search_keywords": [
-      "naked mole-rat anoxia",
-      "underground tunnel dark",
-      "low oxygen environment",
-      "mammal survival extreme",
-      "rodent breathing slow",
-      "CO two rich atmosphere",
-      "unconscious animal recovery",
-      "bizarre underground life"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)"
-  },
-  {
     "id": "run-42155736600",
     "github_run_number": 276,
     "github_run_id": 42155736600,
@@ -7787,6 +7697,108 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nZombie ants in tropical rainforests fall victim to a fungal parasite that replaces their entire interior mass with living threads. Discovered by naturalist Alfred Russel Wallace in eighteen fifty-nine, Ophiocordyceps unilateralis targets carpenter ants from the tribe Camponotini.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/kpbI2PATJjA\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "When Fungi Turn Ants Into Living Corpses \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    }
+  },
+  {
+    "id": "run-50965659156",
+    "github_run_number": 369,
+    "github_run_id": 50965659156,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/50965659156",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-22T03:49:01.247987Z",
+    "category": "Deep Sea & Prehistoric Survivors",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 30.0,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 2,
+        "angle": "Crushing Pressure Adaptations",
+        "title": "Supercritical Water in the Deep Abyss",
+        "word_count": 94,
+        "hook": "Immense hydrostatic pressure prevents deep ocean water from boiling even at four hundred sixty-four ...",
+        "score": 9.6,
+        "critique": "This script features an electrifying physics hook on supercritical water paired with a flawless, perfectly grammatical loop transition. Its narrative escalation from thermodynamic abyss pressure to specialized biological feeding networks is impeccably paced within the target word count."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Bioluminescent Lures",
+        "title": "The Creatures Feeding on Superheated Smoke",
+        "word_count": 93,
+        "hook": "Deep-sea shrimp thrive beside scalding hydrothermal vents where geothermal fluids erupt into freezin...",
+        "score": 8.85,
+        "critique": "The visceral imagery of crustaceans grazing inches from lethal 464-degree jets delivers strong immediate pacing and tension. However, the closing loop conjunction 'whenever' feels slightly clunky when wrapping back to the opening statement."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Mass Extinction Survivors",
+        "title": "The Deep Abyss That Ignores Extinctions",
+        "word_count": 95,
+        "hook": "Hydrothermal vent communities thrive completely insulated from surface catastrophes that wipe out te...",
+        "score": 8.65,
+        "critique": "The extinction-proof angle and connection to astrobiology on icy moons create an expansive, thought-provoking scope. However, phrasing the terminal loop as 'extinction events fail whenever' reads awkwardly against the opening subject."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Alien Ocean Anatomy",
+        "title": "The Alien Chimneys of the Ocean Floor",
+        "word_count": 91,
+        "hook": "Towering black smokers construct colossal mineral chimneys directly on the volcanically active seabe...",
+        "score": 8.4,
+        "critique": "The geological focus on mineral precipitation and jagged spires provides vivid visualization and strong factual anchoring. Nevertheless, the opening sentence feels more like a static documentary description than a high-stakes curiosity gap."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Prehistoric Living Fossils",
+        "title": "How Life Began at the Bottom of the Sea",
+        "word_count": 92,
+        "hook": "Ancient alkaline hydrothermal vents provided the exact chemical crucible that sparked primitive life...",
+        "score": 8.1,
+        "critique": "The evolutionary origin-of-life thesis is fascinating and scientifically rigorous, but the prose stumbles with redundant phrasing ('preserving... preserving') near the climax. The loop setup is grammatically serviceable but lacks urgent forward momentum."
+      }
+    ],
+    "winning_script": {
+      "title": "Supercritical Water in the Deep Abyss",
+      "text": "Immense hydrostatic pressure prevents deep ocean water from boiling even at four hundred sixty-four degrees Celsius. Along diverging tectonic plates like the Mid-Atlantic Ridge, seawater seeps through porous volcanic strata before erupting from hydrothermal fissures. Crushing abyss pressure forces this superheated discharge into a supercritical state, existing as neither standard liquid nor gas while stripping essential minerals from hot basalt crust. Specialized chemosynthetic archaea exploit these extreme physical conditions, turning scalding dissolved elements into rich biological fuels that sustain dense clusters of abyssal clams and limpets, revealing how alien life endures impossible depths where:",
+      "score": 9.6,
+      "critique": "This script features an electrifying physics hook on supercritical water paired with a flawless, perfectly grammatical loop transition. Its narrative escalation from thermodynamic abyss pressure to specialized biological feeding networks is impeccably paced within the target word count."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/sfbICc7hrPg",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+    "music_track": "dark_space_abyss.mp3",
+    "search_keywords": [
+      "deep sea tectonic ridge",
+      "hydrothermal vent fluids",
+      "underwater volcanic rock",
+      "seafloor thermal plume",
+      "deep ocean abyss macro",
+      "bubbling underwater vent",
+      "mid ocean ridge geology",
+      "dark ocean hydrothermal chimney"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)",
+    "social_posts": {
+      "x_post": "Immense hydrostatic pressure prevents deep ocean water from boiling even at four hundred sixty-four degrees Celsius.\n\nAlong diverging tectonic plates like the Mid-Atlantic Ridge, seawater seeps through porous volcanic strata before erupting from hydrothermal fissures.\n\nWatch the ",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nImmense hydrostatic pressure prevents deep ocean water from boiling even at four hundred sixty-four degrees Celsius. Along diverging tectonic plates like the Mid-Atlantic Ridge, seawater seeps through porous volcanic strata before erupting from hydrothermal fissures.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/sfbICc7hrPg\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Supercritical Water in the Deep Abyss \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
