@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { AlertTriangle, ChevronDown, ChevronUp, ExternalLink, Eye, MessageSquare, ThumbsUp, Youtube } from "lucide-react";
+import { AlertTriangle, ChevronDown, ChevronUp, ExternalLink, Eye, MessageSquare, Play, ThumbsUp } from "lucide-react";
 import { RunEntry, getCategoryBadgeColor, getStatusBadgeStyle } from "../types";
 
 export function LegacyClipCard({
@@ -58,7 +58,7 @@ export function LegacyClipCard({
           )}
           {run.youtube_url && (
             <a href={run.youtube_url} target="_blank" rel="noreferrer" className="flex items-center gap-1 text-[11px] font-bold text-red-400 hover:underline mt-1">
-              <Youtube className="w-3.5 h-3.5" /> Watch Short
+              <Play className="w-3.5 h-3.5" /> Watch Short
             </a>
           )}
         </div>

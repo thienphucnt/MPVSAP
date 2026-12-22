@@ -52,7 +52,7 @@ export function AnalyticsCharts({
                     <CartesianGrid strokeDasharray="3 3" stroke="#1f2d4d" />
                     <XAxis dataKey="date" stroke="#9ca3af" fontSize={10} />
                     <YAxis domain={[5, 10]} stroke="#9ca3af" fontSize={11} />
-                    <Tooltip contentStyle={{ backgroundColor: "#0b0f19", borderColor: "#FFBF00", borderRadius: "12px" }} formatter={(v: number | string) => [`${v}/10`, "Peak QA Score"]} />
+                    <Tooltip contentStyle={{ backgroundColor: "#0b0f19", borderColor: "#FFBF00", borderRadius: "12px" }} formatter={(v) => [`${v ?? ""}/10`, "Peak QA Score"]} />
                     <Line type="monotone" dataKey="topScore" stroke="#FFBF00" strokeWidth={3} dot={{ r: 4, fill: "#FFBF00" }} activeDot={{ r: 7 }} />
                   </LineChart>
                 </ResponsiveContainer>
@@ -70,7 +70,7 @@ export function AnalyticsCharts({
                     <CartesianGrid strokeDasharray="3 3" stroke="#1f2d4d" />
                     <XAxis dataKey="date" stroke="#9ca3af" fontSize={10} />
                     <YAxis stroke="#9ca3af" fontSize={11} />
-                    <Tooltip contentStyle={{ backgroundColor: "#0b0f19", borderColor: "#00E5FF", borderRadius: "12px" }} formatter={(v: number | string) => [`${v}s`, "Render Time"]} />
+                    <Tooltip contentStyle={{ backgroundColor: "#0b0f19", borderColor: "#00E5FF", borderRadius: "12px" }} formatter={(v) => [`${v ?? ""}s`, "Render Time"]} />
                     <Bar dataKey="renderTime" fill="#00E5FF" radius={[6, 6, 0, 0]} />
                   </BarChart>
                 </ResponsiveContainer>
@@ -88,7 +88,7 @@ export function AnalyticsCharts({
                     <CartesianGrid strokeDasharray="3 3" stroke="#1f2d4d" />
                     <XAxis dataKey="date" stroke="#9ca3af" fontSize={10} />
                     <YAxis allowDecimals={false} stroke="#9ca3af" fontSize={11} />
-                    <Tooltip contentStyle={{ backgroundColor: "#0b0f19", borderColor: "#00FF66", borderRadius: "12px" }} formatter={(v: number | string) => [v, "Runs"]} />
+                    <Tooltip contentStyle={{ backgroundColor: "#0b0f19", borderColor: "#00FF66", borderRadius: "12px" }} formatter={(v) => [v ?? 0, "Runs"]} />
                     <Bar dataKey="count" fill="#00FF66" radius={[6, 6, 0, 0]} />
                   </BarChart>
                 </ResponsiveContainer>
@@ -117,7 +117,7 @@ export function AnalyticsCharts({
                     <CartesianGrid strokeDasharray="3 3" stroke="#1f2d4d" />
                     <XAxis dataKey="date" stroke="#9ca3af" fontSize={10} />
                     <YAxis stroke="#9ca3af" fontSize={11} />
-                    <Tooltip contentStyle={{ backgroundColor: "#0b0f19", borderColor: "#22d3ee", borderRadius: "12px" }} formatter={(v: number | string) => [`${v}s`, "Exec Duration"]} />
+                    <Tooltip contentStyle={{ backgroundColor: "#0b0f19", borderColor: "#22d3ee", borderRadius: "12px" }} formatter={(v) => [`${v ?? ""}s`, "Exec Duration"]} />
                     <Bar dataKey="execTime" fill="#22d3ee" radius={[6, 6, 0, 0]} />
                   </BarChart>
                 </ResponsiveContainer>

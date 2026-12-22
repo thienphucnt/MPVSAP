@@ -8,10 +8,10 @@ import {
   ExternalLink,
   Eye,
   MessageSquare,
+  Play,
   Sparkles,
   ThumbsUp,
   Video,
-  Youtube,
 } from "lucide-react";
 import { RunEntry, getCategoryBadgeColor, getStatusBadgeStyle } from "../types";
 
@@ -98,7 +98,7 @@ export function TournamentSection({
                 rel="noreferrer"
                 className="flex items-center gap-2 bg-red-600/20 text-red-400 border border-red-500/40 px-4 py-1.5 rounded-xl text-xs font-bold hover:bg-red-600/30 transition-all"
               >
-                <Youtube className="w-4 h-4" /> Watch Short
+                <Play className="w-4 h-4" /> Watch Short
               </a>
             )}
           </div>
