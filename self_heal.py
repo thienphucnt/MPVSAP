@@ -3,20 +3,39 @@ import re
 import sys
 import time
 import random
-import difflib
 from pathlib import Path
 from google import genai
 from google.genai import types
+from llm_config import (
+    FREE_TIER_GEMINI_MODELS,
+    OPENAI_COMPATIBLE_PROVIDERS,
+    collect_gemini_api_keys,
+    is_llm_billing_or_auth_error,
+)
+
+_TRACEBACK_FILE_PATTERN = re.compile(
+    r'File "[^"]*?[/\\]((?:mpvsap[/\\][A-Za-z0-9_]+|main|logger|maintenance_sync|llm_config|safe_git_push|bot_agent)\.py)"'
+)
+
+
+def detect_target_source_file(log_text: str) -> Path:
+    """Detect the failing repository Python module from a traceback, defaulting to main.py."""
+    matches = _TRACEBACK_FILE_PATTERN.findall(log_text or "")
+    for rel in reversed(matches):
+        candidate = Path(rel.replace("\\", "/"))
+        if candidate.exists():
+            return candidate
+    return Path("main.py")
 
 
 def apply_unified_diff(original_lines, diff_text):
     """Apply a unified diff to a list of lines, returning the patched lines."""
     patched = list(original_lines)
-    hunk_pattern = re.compile(r'^@@ -(\d+)(?:,(\d+))? \+(\d+)(?:,(\d+))? @@', re.MULTILINE)
+    hunk_pattern = re.compile(r"^@@ -(\d+)(?:,(\d+))? \+(\d+)(?:,(\d+))? @@", re.MULTILINE)
     diff_lines = diff_text.splitlines()
 
     if not list(hunk_pattern.finditer(diff_text)):
-        return None  # Not a valid diff
+        return None
 
     changes = []
     i = 0
@@ -28,16 +47,21 @@ def apply_unified_diff(original_lines, diff_text):
             src_len = int(m.group(2) if m.group(2) else "1")
             added = []
             i += 1
-            while i < len(diff_lines) and not diff_lines[i].startswith('@@'):
+            while i < len(diff_lines):
                 dl = diff_lines[i]
-                if dl.startswith('+'):
-                    added.append(dl[1:] + '\n')
+                if dl.startswith("@@") or dl.startswith("--- ") or dl.startswith("+++ "):
+                    break
+                if dl.startswith("+") or dl.startswith(" "):
+                    added.append(dl[1:] + "\n")
+                elif dl.startswith("-") or dl.startswith("\\ No newline"):
+                    pass
+                else:
+                    added.append(dl + "\n")
                 i += 1
             changes.append((src_start, src_len, added))
         else:
             i += 1
 
-    # Apply changes in reverse order to preserve line numbers
     for src_start, src_len, added in reversed(changes):
         patched[src_start:src_start + src_len] = added
 
@@ -73,10 +97,7 @@ ENVIRONMENT_ERRORS = [
 
 
 def classify_log_deterministically(log_text: str):
-    """
-    Pre-flight deterministic log classifier to instantly detect non-code environment,
-    billing, and authentication errors without calling LLM models or burning API quota.
-    """
+    """Pre-flight deterministic log classifier to detect non-code environment/billing/auth errors."""
     for pattern in BILLING_ERRORS:
         if re.search(pattern, log_text, re.IGNORECASE):
             return (
@@ -105,31 +126,18 @@ def classify_log_deterministically(log_text: str):
 
 def main():
     print("Starting AI Self-Healing Diagnostic script...")
-    api_key = os.environ.get("GEMINI_API_KEY")
-    if not api_key:
+    candidate_keys = collect_gemini_api_keys()
+    if not candidate_keys:
         print("Error: GEMINI_API_KEY environment variable is not set.")
         sys.exit(1)
 
     log_path = Path("failed_logs.txt")
-    code_path = Path("main.py")
-
     if not log_path.exists():
         print(f"Error: Log file '{log_path}' not found. Nothing to diagnose.")
         sys.exit(1)
 
-    if not code_path.exists():
-        print(f"Error: Source file '{code_path}' not found.")
-        sys.exit(1)
-
-    # Read log and code content
     log_content = log_path.read_text(encoding="utf-8", errors="ignore")
-    code_content = code_path.read_text(encoding="utf-8", errors="ignore")
-    original_line_count = len(code_content.splitlines())
-    # Safety guard: never accept a file with fewer than 90% of original lines or fewer than 2800
-    MIN_ACCEPTABLE_LINES = max(2800, int(original_line_count * 0.90))
-    print(f"Original main.py: {original_line_count} lines. Min acceptable after fix: {MIN_ACCEPTABLE_LINES} lines.")
 
-    # Deterministic Pre-Flight Classifier
     deterministic_result = classify_log_deterministically(log_content)
     if deterministic_result:
         print("\n--- DETERMINISTIC PRE-FLIGHT DIAGNOSIS ---")
@@ -137,18 +145,25 @@ def main():
         print("\nSkipping LLM code modification loop as error is non-code environmental/auth.")
         sys.exit(0)
 
-    # Trim log to last 200 lines to keep prompts compact
+    target_path = detect_target_source_file(log_content)
+    if not target_path.exists():
+        print(f"Error: Target source file '{target_path}' not found.")
+        sys.exit(1)
 
-    # Trim log to last 200 lines to keep prompts compact
+    target_rel = target_path.as_posix()
+    code_content = target_path.read_text(encoding="utf-8", errors="ignore")
+    original_line_count = len(code_content.splitlines())
+    MIN_ACCEPTABLE_LINES = max(20, int(original_line_count * 0.85))
+    print(f"Target file: {target_rel} ({original_line_count} lines). Min acceptable after fix: {MIN_ACCEPTABLE_LINES} lines.")
+
     log_lines = log_content.splitlines()
     if len(log_lines) > 200:
         log_content = "\n".join(log_lines[-200:])
         print("Trimmed log content to last 200 lines.")
 
-    client = genai.Client(api_key=api_key)
-
     prompt = (
         "You are an expert self-healing software engineer fixing a failing automated video pipeline.\n\n"
+        f"Target source file detected from traceback: `{target_rel}`\n\n"
         "Here is the FAILED run log (last 200 lines):\n"
         "==================================================\n"
         f"{log_content}\n"
@@ -163,8 +178,8 @@ def main():
         "minimal unified diff patch targeting the specific lines that need changing. Do NOT output "
         "the entire file. Outputting the full file causes catastrophic truncation.\n"
         "3. The diff must be in standard unified diff format:\n"
-        "   --- a/main.py\n"
-        "   +++ b/main.py\n"
+        f"   --- a/{target_rel}\n"
+        f"   +++ b/{target_rel}\n"
         "   @@ -LINE,COUNT +LINE,COUNT @@\n"
         "   -removed lines\n"
         "   +added lines\n"
@@ -179,33 +194,23 @@ def main():
 
     print("Sending diagnosis request to LLM...")
 
-    model_fallback_chain = [
-        "gemini-3.8-flash",
-        "gemini-3.5-flash-lite",
-        "gemini-3.1-flash-lite",
-        "gemini-2.5-flash",
-        "gemini-flash-latest",
-        "gemma-4-31b-it",
-    ]
+    model_fallback_chain = list(FREE_TIER_GEMINI_MODELS)
     max_retries = 3
     response = None
     last_error = None
 
-    candidate_keys = [k.strip() for k in (api_key or "").split(",") if k.strip()]
-    for extra_env in ("GEMINI_API_KEY_FALLBACK", "GEMINI_API_KEY_FREE"):
-        ev = os.environ.get(extra_env, "").strip()
-        if ev and ev not in candidate_keys:
-            candidate_keys.append(ev)
-
-    for key_idx, active_key in enumerate(candidate_keys):
-        active_client = genai.Client(api_key=active_key) if key_idx > 0 else client
+    for key_idx, (key_label, active_key) in enumerate(candidate_keys):
+        active_client = genai.Client(api_key=active_key)
         key_depleted = False
         for current_model in model_fallback_chain:
             success = False
             for attempt in range(max_retries):
                 try:
-                    print(f"Attempting diagnosis using model: {current_model} (key #{key_idx + 1})...")
-                    gen_config = types.GenerateContentConfig(automatic_function_calling=types.AutomaticFunctionCallingConfig(disable=True))
+                    print(f"Attempting diagnosis using model: {current_model} (key #{key_idx + 1}: {key_label})...")
+                    gen_config = types.GenerateContentConfig(
+                        automatic_function_calling=types.AutomaticFunctionCallingConfig(disable=True),
+                        http_options=types.HttpOptions(timeout=60000),
+                    )
                     response = active_client.models.generate_content(
                         model=current_model,
                         contents=prompt,
@@ -217,8 +222,8 @@ def main():
                     last_error = e
                     err_s = str(e)
                     err_u = err_s.upper()
-                    if "402" in err_s or "PREPAYMENT CREDITS" in err_u or "API_KEY_INVALID" in err_u:
-                        print(f"Gemini key #{key_idx + 1} billing depleted or invalid (402/Auth). Skipping remaining models on this key...")
+                    if is_llm_billing_or_auth_error(e):
+                        print(f"Gemini key #{key_idx + 1} ({key_label}) billing depleted or invalid (402/Auth). Skipping remaining models on this key...")
                         key_depleted = True
                         break
                     if "404" in err_s or "NOT_FOUND" in err_u:
@@ -243,38 +248,36 @@ def main():
         if response is not None:
             break
 
-    # Optional OpenAI-compatible fallback (Groq / OpenRouter / OpenAI)
     if response is None:
         import json as _json
         import urllib.request as _urlreq
-        for prov_name, env_var, endpoint, m_id in [
-            ("Groq", "GROQ_API_KEY", "https://api.groq.com/openai/v1/chat/completions", "llama-3.3-70b-versatile"),
-            ("OpenRouter", "OPENROUTER_API_KEY", "https://openrouter.ai/api/v1/chat/completions", "meta-llama/llama-3.3-70b-instruct:free"),
-            ("OpenAI", "OPENAI_API_KEY", "https://api.openai.com/v1/chat/completions", "gpt-4o-mini"),
-        ]:
+        for prov_name, env_var, endpoint, models in OPENAI_COMPATIBLE_PROVIDERS:
             pkey = os.environ.get(env_var, "").strip()
             if not pkey:
                 continue
-            try:
-                req_body = _json.dumps({
-                    "model": m_id,
-                    "messages": [{"role": "user", "content": prompt}],
-                    "temperature": 0.2,
-                }).encode("utf-8")
-                req = _urlreq.Request(
-                    endpoint,
-                    data=req_body,
-                    headers={"Authorization": f"Bearer {pkey}", "Content-Type": "application/json"},
-                    method="POST",
-                )
-                with _urlreq.urlopen(req, timeout=30) as r:
-                    payload_resp = _json.loads(r.read().decode("utf-8"))
-                    txt = payload_resp["choices"][0]["message"]["content"]
-                    response = type("_Resp", (), {"text": txt})()
-                    print(f"Diagnosis completed via {prov_name} ({m_id}).")
-                    break
-            except Exception as fb_e:
-                last_error = fb_e
+            for m_id in models:
+                try:
+                    req_body = _json.dumps({
+                        "model": m_id,
+                        "messages": [{"role": "user", "content": prompt}],
+                        "temperature": 0.2,
+                    }).encode("utf-8")
+                    req = _urlreq.Request(
+                        endpoint,
+                        data=req_body,
+                        headers={"Authorization": f"Bearer {pkey}", "Content-Type": "application/json"},
+                        method="POST",
+                    )
+                    with _urlreq.urlopen(req, timeout=30) as r:
+                        payload_resp = _json.loads(r.read().decode("utf-8"))
+                        txt = payload_resp["choices"][0]["message"]["content"]
+                        response = type("_Resp", (), {"text": txt})()
+                        print(f"Diagnosis completed via {prov_name} ({m_id}).")
+                        break
+                except Exception as fb_e:
+                    last_error = fb_e
+            if response is not None:
+                break
 
     if response is None:
         print(
@@ -284,14 +287,14 @@ def main():
         sys.exit(0)
 
     analysis = response.text.strip()
-    print("Received diagnosis from Gemini.")
+    print("Received diagnosis from LLM.")
 
-    status_match = re.search(r'^STATUS:\s*(TRANSIENT|FIXED)', analysis, re.MULTILINE | re.IGNORECASE)
-    explanation_match = re.search(r'^EXPLANATION:\s*(.+)$', analysis, re.MULTILINE | re.IGNORECASE)
+    status_match = re.search(r"^STATUS:\s*(TRANSIENT|FIXED)", analysis, re.MULTILINE | re.IGNORECASE)
+    explanation_match = re.search(r"^EXPLANATION:\s*(.+)$", analysis, re.MULTILINE | re.IGNORECASE)
 
     if not status_match:
-        print("Error: Could not parse STATUS from Gemini response.")
-        print("Gemini response was:\n", analysis)
+        print("Error: Could not parse STATUS from LLM response.")
+        print("LLM response was:\n", analysis)
         sys.exit(1)
 
     status = status_match.group(1).upper()
@@ -301,11 +304,10 @@ def main():
     print(f"Explanation: {explanation}")
 
     if status == "FIXED":
-        diff_block_match = re.search(r'```diff\s*(.*?)\s*```', analysis, re.DOTALL | re.IGNORECASE)
-        python_block_match = re.search(r'```python\s*(.*?)\s*```', analysis, re.DOTALL | re.IGNORECASE)
+        diff_block_match = re.search(r"```diff\s*(.*?)\s*```", analysis, re.DOTALL | re.IGNORECASE)
+        python_block_match = re.search(r"```python\s*(.*?)\s*```", analysis, re.DOTALL | re.IGNORECASE)
 
         if diff_block_match:
-            # Preferred path: apply minimal diff patch
             diff_text = diff_block_match.group(1).strip()
             original_lines = code_content.splitlines(keepends=True)
             patched = apply_unified_diff(original_lines, diff_text)
@@ -322,32 +324,47 @@ def main():
                 )
                 sys.exit(0)
 
-            code_path.write_text("".join(patched), encoding="utf-8")
-            print(f"Applied diff patch to main.py. New line count: {patched_line_count}")
+            patched_source = "".join(patched)
+            try:
+                compile(patched_source, target_rel, "exec")
+            except SyntaxError as syn_err:
+                print(
+                    f"SAFETY ABORT: Patched {target_rel} failed Python syntax check ({syn_err}). "
+                    "Refusing to apply patch."
+                )
+                sys.exit(0)
+
+            target_path.write_text(patched_source, encoding="utf-8")
+            print(f"Applied diff patch to {target_rel}. New line count: {patched_line_count}")
             sys.exit(0)
 
         elif python_block_match:
-            # Legacy full-file mode — strict safety guard
             fixed_code = python_block_match.group(1).strip()
             fixed_line_count = len(fixed_code.splitlines())
-            print(f"WARNING: Gemini returned a full python code block ({fixed_line_count} lines).")
+            print(f"WARNING: LLM returned a full python code block ({fixed_line_count} lines).")
 
             if fixed_line_count < MIN_ACCEPTABLE_LINES:
                 print(
                     f"SAFETY ABORT: Generated code has only {fixed_line_count} lines "
-                    f"(minimum required: {MIN_ACCEPTABLE_LINES}). "
-                    "This is almost certainly a truncated/incomplete file. Refusing to overwrite main.py. "
-                    "Manual investigation required."
+                    f"(minimum required: {MIN_ACCEPTABLE_LINES}). Refusing to overwrite {target_rel}."
                 )
-                # Exit 0 so self-healer does not endlessly re-trigger
                 sys.exit(0)
 
-            code_path.write_text(fixed_code, encoding="utf-8")
-            print(f"Overwrote main.py with Gemini-provided full code ({fixed_line_count} lines).")
+            try:
+                compile(fixed_code, target_rel, "exec")
+            except SyntaxError as syn_err:
+                print(
+                    f"SAFETY ABORT: Full-file {target_rel} failed Python syntax check ({syn_err}). "
+                    f"Refusing to overwrite {target_rel}."
+                )
+                sys.exit(0)
+
+            target_path.write_text(fixed_code, encoding="utf-8")
+            print(f"Overwrote {target_rel} with LLM-provided full code ({fixed_line_count} lines).")
             sys.exit(0)
 
         else:
-            print("Error: STATUS was FIXED but no ```diff or ```python code block found in Gemini response.")
+            print("Error: STATUS was FIXED but no ```diff or ```python code block found in LLM response.")
             sys.exit(1)
 
     elif status == "TRANSIENT":
@@ -355,7 +372,7 @@ def main():
         sys.exit(0)
 
     else:
-        print(f"Error: Unknown status '{status}' returned by Gemini.")
+        print(f"Error: Unknown status '{status}' returned by LLM.")
         sys.exit(1)
 
 

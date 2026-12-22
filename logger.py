@@ -41,7 +41,8 @@ def log_pipeline_run(
     visual_asset_types: Optional[str] = None,
     ass_subtitle_engine: Optional[str] = None,
     generation_mode: Optional[str] = "SINGLE_SCRIPT_LEGACY",
-    social_posts: Optional[Dict[str, Any]] = None
+    social_posts: Optional[Dict[str, Any]] = None,
+    llm_model: Optional[str] = None
 ) -> None:
     """Log a complete pipeline run entry with deep production attributes to dashboard/app/data/run_history.json (capped at 100 entries)."""
     ensure_logs_dir()
@@ -63,13 +64,14 @@ def log_pipeline_run(
 
     gh_url = f"https://github.com/{gh_repo}/actions/runs/{gh_run_id}" if gh_run_id else f"https://github.com/{gh_repo}/actions"
 
+    now_utc = datetime.datetime.now(datetime.timezone.utc)
     run_entry = {
-        "id": f"run-{gh_run_id or int(datetime.datetime.utcnow().timestamp())}",
+        "id": f"run-{gh_run_id or int(now_utc.timestamp())}",
         "github_run_number": run_num,
         "github_run_id": int(gh_run_id) if gh_run_id and gh_run_id.isdigit() else run_num,
         "github_run_url": gh_url,
         "workflow_type": "DAILY_SHORTS" if generation_mode != "LONGFORM_COMPILATION" else "WEEKLY_LONGFORM",
-        "timestamp": datetime.datetime.utcnow().isoformat() + "Z",
+        "timestamp": now_utc.isoformat().replace("+00:00", "Z"),
         "category": category,
         "status": status.upper(),
         "generation_mode": generation_mode,
@@ -81,13 +83,14 @@ def log_pipeline_run(
         "youtube_url": youtube_url,
         "youtube_stats": {"views": 0, "likes": 0, "comments": 0} if youtube_url else None,
         "error_traceback": error_traceback,
-        "source_url": source_url or "https://en.wikipedia.org/wiki/Portal:Space",
-        "music_track": music_track or "space_ambient_cinematic.mp3",
-        "search_keywords": search_keywords or ["cosmic void", "astrophysics", "deep space"],
-        "voice_actor": voice_actor or "af_sarah (Kokoro-82M Neural)",
+        "source_url": source_url or "https://en.wikipedia.org/wiki/Portal:Biology",
+        "music_track": music_track or "dark_space_abyss.mp3",
+        "search_keywords": search_keywords or ["wildlife", "biology", "nature"],
+        "voice_actor": voice_actor or "am_fenrir (Kokoro-82M ONNX)",
         "visual_asset_types": visual_asset_types or "Salience-Zoomed 4K Clips",
         "ass_subtitle_engine": ass_subtitle_engine or "FFmpeg ASS Subtitle Engine (Anton-Regular)",
-        "social_posts": social_posts
+        "social_posts": social_posts,
+        "llm_model": llm_model
     }
 
     history.append(run_entry)

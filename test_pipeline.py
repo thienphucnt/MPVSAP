@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.abspath(os.path.dirname(__file__)))
 class TestPipeline(unittest.TestCase):
 
     @patch("google.auth.transport.requests.Request")
-    @patch("main.Credentials")
+    @patch("mpvsap.publishers.Credentials")
     def test_youtube_preflight_fail(self, mock_credentials_cls, mock_request_cls):
         """
         Test 1: Verify YouTube Auth Pre-flight Check fails fast on invalid_grant.
@@ -60,9 +60,9 @@ class TestPipeline(unittest.TestCase):
         output_path = "test_longform_output.mp4"
         segments_txt_path = "segments.txt"
 
-        with patch("main.generate_audio_and_subtitles", return_value=("dummy.wav", [((0, 1), "TEST")], "voice")), \
-             patch("main.download_pexels_videos", return_value=["video.mp4"]), \
-             patch("main.assemble_video", side_effect=mock_assemble):
+        with patch("mpvsap.audio.generate_audio_and_subtitles", return_value=("dummy.wav", [((0, 1), "TEST")], "voice")), \
+             patch("mpvsap.media.download_pexels_videos", return_value=["video.mp4"]), \
+             patch("mpvsap.media.assemble_video", side_effect=mock_assemble):
 
             try:
                 render_long_form_segments_and_concat(
@@ -117,7 +117,7 @@ class TestPipeline(unittest.TestCase):
 
         mock_client = MagicMock()
 
-        with patch("main.gemini_generate_with_retry", return_value=MagicMock(text="What is the most mysterious phenomenon in the universe?")):
+        with patch("mpvsap.llm.gemini_generate_with_retry", return_value=MagicMock(text="What is the most mysterious phenomenon in the universe?")):
             comment_id = post_top_level_engagement_comment(
                 youtube=mock_youtube,
                 video_id="video_abc123",
@@ -167,7 +167,7 @@ class TestPipeline(unittest.TestCase):
             "winning_variant_id": 1
         }""")
 
-        with patch("main.gemini_generate_with_retry", return_value=mock_eval_response):
+        with patch("mpvsap.llm.gemini_generate_with_retry", return_value=mock_eval_response):
             evaluated_list, winner = evaluate_tournament_variants(
                 client=mock_client,
                 model_name="gemini-2.5-flash",
@@ -270,7 +270,7 @@ class TestPipeline(unittest.TestCase):
                 }
             }
         }
-        with patch("main.HTTP_SESSION.get", return_value=mock_wiki_resp):
+        with patch("mpvsap.research.HTTP_SESSION.get", return_value=mock_wiki_resp):
             src = fetch_wikipedia_source_text("Bizarre Biological Superpowers", [])
             self.assertEqual(src["title"], "Peacock mantis shrimp")
             self.assertIn("cavitation bubbles", src["text"])
@@ -406,7 +406,7 @@ class TestPipeline(unittest.TestCase):
                 ]
             }
         }
-        with patch("main.HTTP_SESSION.get", return_value=mock_pmc_resp):
+        with patch("mpvsap.research.HTTP_SESSION.get", return_value=mock_pmc_resp):
             pmc_text = fetch_europepmc_scientific_facts("Odontodactylus scyllarus")
             self.assertIn("EUROPE PMC", pmc_text)
             self.assertIn("cavitation bubbles", pmc_text)
@@ -459,7 +459,7 @@ class TestPipeline(unittest.TestCase):
                 }
             }
         }
-        with patch("main.HTTP_SESSION.get", side_effect=[search_resp, info_resp]), patch("time.sleep"):
+        with patch("mpvsap.media.HTTP_SESSION.get", side_effect=[search_resp, info_resp]), patch("time.sleep"):
             resolved_url = search_wikimedia_image("Scaly-foot gastropod")
             self.assertEqual(resolved_url, "https://upload.wikimedia.org/ScalyFootSnail.jpg")
 
@@ -506,7 +506,7 @@ class TestPipeline(unittest.TestCase):
         mock_kokoro_inst.tokenizer.tokenize.side_effect = lambda p: list(p)
         temp_duo_wav = os.path.join(tempfile.gettempdir(), f"test_duo_{os.getpid()}.wav")
         try:
-            with patch("main.ensure_kokoro_model_files", return_value=(Path("dummy.onnx"), Path("dummy.bin"))), \
+            with patch("mpvsap.audio.ensure_kokoro_model_files", return_value=(Path("dummy.onnx"), Path("dummy.bin"))), \
                  patch("kokoro_onnx.Kokoro", return_value=mock_kokoro_inst):
                 duo_words = synthesize_kokoro_audio_and_timestamps(
                     "This shrimp punches like a bullet. Its club boils water into plasma.",
@@ -531,7 +531,7 @@ class TestPipeline(unittest.TestCase):
             "ja": {"title": "モンハナシャコの衝撃 #shorts", "description": "弾丸のようなパンチ。"},
             "ko": {"title": "갯가재의 치명적인 펀치 #shorts", "description": "총알 같은 위력."}
         }""")
-        with patch("main.gemini_generate_with_retry", return_value=mock_loc_resp):
+        with patch("mpvsap.llm.gemini_generate_with_retry", return_value=mock_loc_resp):
             locs = generate_youtube_localizations(MagicMock(), "The Lethal Mantis Shrimp #shorts", "Punches like a bullet.")
             self.assertEqual(len(locs), 7)
             self.assertIn("es", locs)
@@ -562,11 +562,17 @@ class TestPipeline(unittest.TestCase):
         import json as _json
         from main import (
             _DEPLETED_GEMINI_CLIENT_IDS,
+            _OVERLOADED_GEMINI_MODELS,
+            _RATE_LIMITED_GEMINI_MODELS,
+            _UNAVAILABLE_GEMINI_MODELS,
             VideoFormatConfig,
             gemini_generate_with_retry,
             generate_content,
             is_llm_billing_or_auth_error,
         )
+        _OVERLOADED_GEMINI_MODELS.clear()
+        _RATE_LIMITED_GEMINI_MODELS.clear()
+        _UNAVAILABLE_GEMINI_MODELS.clear()
         from self_heal import classify_log_deterministically
         from maintenance_sync import sync_github_cancelled_or_failed_runs
 
@@ -610,24 +616,32 @@ class TestPipeline(unittest.TestCase):
             "choices": [{"message": {"content": '{"status": "failover_ok"}'}}]
         }
         with patch.dict(os.environ, {**env_clean, "GROQ_API_KEY": "gsk_test_dummy"}, clear=False), \
-             patch("main.HTTP_SESSION.post", return_value=mock_groq_http):
+             patch("mpvsap.llm.HTTP_SESSION.post", return_value=mock_groq_http):
             fb_res = gemini_generate_with_retry(depleted_client, "gemini-2.5-flash", "Failover prompt")
             self.assertEqual(fb_res.text, '{"status": "failover_ok"}')
             self.assertEqual(fb_res.provider, "groq")
 
-        # 2b. Verify 429 fast-switch cascade across active Free-Tier chain & Flash-Lite start tier
+        # 2b. Verify 429 fast-switch cascade & cooldown across active Free-Tier chain & Flash-Lite start tier
         rate_limited_client = MagicMock()
         rate_limited_client.models.generate_content.side_effect = [
             Exception("429 RESOURCE_EXHAUSTED: Rate limit exceeded, retry in 20s"),
-            MagicMock(text="ok_from_3_6_flash"),
+            MagicMock(text="ok_from_4_hydrogen"),
+            MagicMock(text="ok_from_4_hydrogen_cached_skip"),
         ]
         _DEPLETED_GEMINI_CLIENT_IDS.discard(id(rate_limited_client))
+        _OVERLOADED_GEMINI_MODELS.clear()
+        _RATE_LIMITED_GEMINI_MODELS.clear()
+        _UNAVAILABLE_GEMINI_MODELS.clear()
         with patch.dict(os.environ, env_clean, clear=False), patch("time.sleep") as mock_sleep:
-            rl_res = gemini_generate_with_retry(rate_limited_client, "gemini-3.8-flash", "Cascade prompt")
-            self.assertEqual(rl_res.text, "ok_from_3_6_flash")
+            rl_res = gemini_generate_with_retry(rate_limited_client, "gemini-helium", "Cascade prompt")
+            self.assertEqual(rl_res.text, "ok_from_4_hydrogen")
+            self.assertIn("gemini-helium", _RATE_LIMITED_GEMINI_MODELS)
+            rl_res_2 = gemini_generate_with_retry(rate_limited_client, "gemini-helium", "Second cascade prompt")
+            self.assertEqual(rl_res_2.text, "ok_from_4_hydrogen_cached_skip")
             mock_sleep.assert_not_called()
             called_models = [c.kwargs.get("model") for c in rate_limited_client.models.generate_content.call_args_list]
-            self.assertEqual(called_models, ["gemini-3.8-flash", "gemini-3.6-flash"])
+            self.assertEqual(called_models, ["gemini-helium", "gemini-4-hydrogen", "gemini-4-hydrogen"])
+        _RATE_LIMITED_GEMINI_MODELS.clear()
 
         lite_client = MagicMock()
         lite_client.models.generate_content.return_value = MagicMock(text="ok_from_flash_lite")
@@ -716,6 +730,267 @@ class TestPipeline(unittest.TestCase):
         self.assertFalse(any(e.get("github_run_id") == 11 for e in synced_hist))
 
         print("SUCCESS: Test 8 Passed: test_permanent_llm_resilience_and_telemetry_cap verified all permanent fixes.")
+
+    def test_dec2026_model_hygiene_and_hardening(self):
+        """
+        Test 9: Verify Dec 2026 Model Modernization & Solution Hardening:
+        1. Centralized llm_config exposes gemini-helium primary, gemini-3.5-flash-lite high-volume, and excludes paid/retired models.
+        2. 503 overload and 404 unavailable cooldowns skip failing models on subsequent calls in the same process.
+        3. self_heal.apply_unified_diff() preserves context (' ') lines cleanly without dropping code.
+        4. is_duplicate_topic() matches long-form compilation sub_topics.
+        5. bot_agent._resolve_workspace_path() blocks directory traversal outside workspace root.
+        """
+        import llm_config
+        import main as main_mod
+        import self_heal
+        import bot_agent
+
+        self.assertEqual(llm_config.PRIMARY_GEMINI_MODEL, "gemini-helium")
+        self.assertEqual(llm_config.HIGH_VOLUME_GEMINI_MODEL, "gemini-3.5-flash-lite")
+
+        for name, chain in [
+            ("FREE_TIER_GEMINI_MODELS", llm_config.FREE_TIER_GEMINI_MODELS),
+            ("AGENT_GEMINI_MODELS", llm_config.AGENT_GEMINI_MODELS),
+        ]:
+            self.assertTrue(chain, f"Expected non-empty model chain in {name}")
+            self.assertEqual(chain[0], "gemini-helium", f"Expected gemini-helium first in {name}")
+            self.assertIn("gemini-4-hydrogen", chain, f"Expected gemini-4-hydrogen in {name}")
+            self.assertIn("gemini-3.8-flash", chain, f"Expected gemini-3.8-flash in {name}")
+            self.assertIn("gemini-3.5-flash-lite", chain, f"Expected gemini-3.5-flash-lite in {name}")
+            for excluded in llm_config.EXCLUDED_PAID_OR_RETIRED_MODELS:
+                self.assertNotIn(excluded, chain, f"Excluded model {excluded} found in {name}")
+
+        # Verify Gemma 4 16K-TPM models are in FREE_TIER_GEMINI_MODELS but excluded from AGENT_GEMINI_MODELS
+        self.assertIn("gemma-4-31b-it", llm_config.FREE_TIER_GEMINI_MODELS)
+        self.assertIn("gemma-4-26b-a4b-it", llm_config.FREE_TIER_GEMINI_MODELS)
+        self.assertFalse(any(m.startswith("gemma-4-") for m in llm_config.AGENT_GEMINI_MODELS))
+
+        # Verify collect_gemini_api_keys pools and deduplicates properly
+        with patch.dict(os.environ, {
+            "GEMINI_API_KEY": "keyA, keyB, keyA",
+            "GEMINI_API_KEY_FALLBACK": "keyB",
+            "GEMINI_API_KEY_FREE": "keyC",
+            "GEMINI_API_KEY_2": "",
+        }, clear=False):
+            collected = llm_config.collect_gemini_api_keys()
+        self.assertEqual(collected, [("primary", "keyA"), ("gemini-pool-2", "keyB"), ("gemini_api_key_free", "keyC")])
+
+        # 2. Verify 503 overload cooldown skips overloaded model on subsequent calls
+        env_clean = {
+            "GEMINI_API_KEY": "primary_only",
+            "GEMINI_API_KEY_FALLBACK": "",
+            "GEMINI_API_KEY_FREE": "",
+            "GEMINI_API_KEY_2": "",
+            "GROQ_API_KEY": "",
+            "OPENROUTER_API_KEY": "",
+            "OPENAI_API_KEY": "",
+        }
+        main_mod._OVERLOADED_GEMINI_MODELS.clear()
+        main_mod._RATE_LIMITED_GEMINI_MODELS.clear()
+        main_mod._UNAVAILABLE_GEMINI_MODELS.clear()
+        overload_client = MagicMock()
+        main_mod._DEPLETED_GEMINI_CLIENT_IDS.discard(id(overload_client))
+        overload_client.models.generate_content.side_effect = [
+            Exception("503 UNAVAILABLE: Model overloaded"),
+            Exception("503 UNAVAILABLE: Model overloaded"),
+            MagicMock(text="ok_pass_1"),
+            MagicMock(text="ok_pass_2"),
+        ]
+        with patch.dict(os.environ, env_clean, clear=False), patch("time.sleep"):
+            r1 = main_mod.gemini_generate_with_retry(overload_client, "gemini-helium", "First call")
+            self.assertEqual(r1.text, "ok_pass_1")
+            self.assertIn("gemini-helium", main_mod._OVERLOADED_GEMINI_MODELS)
+            r2 = main_mod.gemini_generate_with_retry(overload_client, "gemini-helium", "Second call")
+            self.assertEqual(r2.text, "ok_pass_2")
+
+        called_models = [c.kwargs.get("model") for c in overload_client.models.generate_content.call_args_list]
+        self.assertEqual(called_models, ["gemini-helium", "gemini-helium", "gemini-4-hydrogen", "gemini-4-hydrogen"])
+        main_mod._OVERLOADED_GEMINI_MODELS.clear()
+
+        # 2b. Verify 404 unavailable model cache skips retired/missing model on subsequent calls
+        unavail_client = MagicMock()
+        main_mod._DEPLETED_GEMINI_CLIENT_IDS.discard(id(unavail_client))
+        unavail_client.models.generate_content.side_effect = [
+            Exception("404 NOT_FOUND: Model not found"),
+            MagicMock(text="ok_404_skip_1"),
+            MagicMock(text="ok_404_skip_2"),
+        ]
+        with patch.dict(os.environ, env_clean, clear=False), patch("time.sleep"):
+            u1 = main_mod.gemini_generate_with_retry(unavail_client, "gemini-helium", "404 first")
+            self.assertEqual(u1.text, "ok_404_skip_1")
+            self.assertIn("gemini-helium", main_mod._UNAVAILABLE_GEMINI_MODELS)
+            u2 = main_mod.gemini_generate_with_retry(unavail_client, "gemini-helium", "404 second")
+            self.assertEqual(u2.text, "ok_404_skip_2")
+        u_called = [c.kwargs.get("model") for c in unavail_client.models.generate_content.call_args_list]
+        self.assertEqual(u_called, ["gemini-helium", "gemini-4-hydrogen", "gemini-4-hydrogen"])
+        main_mod._UNAVAILABLE_GEMINI_MODELS.clear()
+
+        # 3. Verify apply_unified_diff preserves context lines
+        orig = ["line1\n", "line2\n", "line3_old\n", "line4\n", "line5\n"]
+        diff_text = (
+            "--- a/main.py\n"
+            "+++ b/main.py\n"
+            "@@ -2,3 +2,3 @@\n"
+            " line2\n"
+            "-line3_old\n"
+            "+line3_new\n"
+            " line4\n"
+        )
+        patched = self_heal.apply_unified_diff(orig, diff_text)
+        self.assertEqual(patched, ["line1\n", "line2\n", "line3_new\n", "line4\n", "line5\n"])
+
+        # 4. Verify is_duplicate_topic matches long-form compilation sub_topics
+        past = [{
+            "category": "deep_sea",
+            "title": "Deep Sea Compilation",
+            "topic": "Giant squid",
+            "sub_topics": ["Giant squid", "Goblin shark", "Vampire squid"],
+        }]
+        is_dup, _ = main_mod.is_duplicate_topic("The Bizarre Goblin Shark", "Goblin shark", "Script...", past)
+        self.assertTrue(is_dup)
+
+        # 5. Verify bot_agent path traversal containment
+        with self.assertRaises(ValueError):
+            bot_agent._resolve_workspace_path("../outside.txt")
+        self.assertTrue(bot_agent._resolve_workspace_path("main.py").name == "main.py")
+
+        print("SUCCESS: Test 9 Passed: test_dec2026_model_hygiene_and_hardening verified all upgrades.")
+
+    def test_full_refactor_p0_p1_p2_integrity(self):
+        """
+        Test 10: Verify P0/P1/P2 refactor fixes:
+        1. mpvsap.config loads without eagerly importing moviepy.
+        2. self_heal.detect_target_source_file() targets failing module from traceback and falls back to main.py.
+        3. maintenance_sync.run_maintenance_sync() persists added_runs_count even with zero video_entries.
+        4. safe_git_push.merge_json_lists() unions, deduplicates, sorts chronologically, and caps run_history at 100.
+        5. download_single_pexels_video() picks 1920x1080 over 1080x1920 when orientation='landscape'.
+        6. generate_audio_and_subtitles() unlinks raw .wav after mastering creates a separate _mastered.wav.
+        7. Zero deprecated .utcnow( calls remain across main.py, logger.py, and mpvsap/*.py.
+        """
+        import json as _json
+        import subprocess as _sp
+        import tempfile
+        from pathlib import Path
+
+        import maintenance_sync
+        import safe_git_push
+        import self_heal
+        from mpvsap import audio as audio_mod
+        from mpvsap import media as media_mod
+
+        # 1. No eager moviepy import in mpvsap.config
+        chk = _sp.run(
+            [sys.executable, "-c", "import sys, mpvsap.config; assert 'moviepy' not in sys.modules"],
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(chk.returncode, 0, f"mpvsap.config eagerly imported moviepy: {chk.stderr}")
+
+        # 2. Dynamic traceback target detection in self_heal.py
+        tb = 'Traceback (most recent call last):\n  File "/runner/work/MPVSAP/mpvsap/content.py", line 42, in generate_content\nRuntimeError: boom'
+        self.assertEqual(self_heal.detect_target_source_file(tb).as_posix(), "mpvsap/content.py")
+        self.assertEqual(self_heal.detect_target_source_file("No traceback here").as_posix(), "main.py")
+
+        # 3. maintenance_sync persists added_runs_count even when history has no youtube_url entries
+        with tempfile.TemporaryDirectory() as tmpdir:
+            hist_path = Path(tmpdir) / "run_history.json"
+            hist_path.write_text("[]", encoding="utf-8")
+
+            def _add_one(h):
+                h.append({
+                    "id": "run-777",
+                    "github_run_id": 777,
+                    "github_run_number": 777,
+                    "timestamp": "2026-12-22T00:00:00Z",
+                    "status": "FAILED",
+                    "youtube_url": None,
+                })
+                return h, 1
+
+            with patch.object(maintenance_sync, "LOGS_FILE", hist_path), \
+                 patch.object(maintenance_sync, "sync_github_cancelled_or_failed_runs", side_effect=_add_one), \
+                 patch.object(maintenance_sync, "sync_youtube_video_statistics", side_effect=lambda h: (h, 0, set())):
+                maintenance_sync.run_maintenance_sync()
+
+            saved = _json.loads(hist_path.read_text(encoding="utf-8"))
+            self.assertEqual(len(saved), 1)
+            self.assertEqual(saved[0]["github_run_id"], 777)
+
+            # 4. safe_git_push.merge_json_lists unions, deduplicates, sorts chronologically, and caps at 100
+            local_entries = [
+                {"id": f"run-{i}", "github_run_id": i, "github_run_number": i, "timestamp": f"2026-12-01T{i:02d}:00:00Z"}
+                for i in range(1, 20)
+            ]
+            local_path = Path(tmpdir) / "local_hist.json"
+            local_path.write_text(_json.dumps(local_entries), encoding="utf-8")
+            remote_entries = [
+                {"id": f"run-{i}", "github_run_id": i, "github_run_number": i, "timestamp": f"2026-12-02T{(i % 24):02d}:{(i % 60):02d}:00Z"}
+                for i in range(15, 120)
+            ]
+            merged = safe_git_push.merge_json_lists(local_path, _json.dumps(remote_entries))
+            self.assertEqual(len(merged), 100)
+            self.assertEqual(merged[0]["timestamp"] <= merged[-1]["timestamp"], True)
+            self.assertEqual(len({e["github_run_id"] for e in merged}), 100)
+
+            # 5. download_single_pexels_video prefers 1920x1080 over 1080x1920 for landscape
+            mock_search = MagicMock(status_code=200)
+            mock_search.json.return_value = {
+                "videos": [{
+                    "video_files": [
+                        {"file_type": "video/mp4", "quality": "hd", "width": 1080, "height": 1920, "link": "https://example.com/portrait.mp4"},
+                        {"file_type": "video/mp4", "quality": "hd", "width": 1920, "height": 1080, "link": "https://example.com/landscape.mp4"},
+                    ]
+                }]
+            }
+            mock_dl = MagicMock(status_code=200)
+            mock_dl.iter_content.return_value = [b"fake"]
+            requested_urls = []
+
+            def _fake_get(url, *args, **kwargs):
+                requested_urls.append(url)
+                if "api.pexels.com" in url:
+                    return mock_search
+                return mock_dl
+
+            with patch("mpvsap.media.HTTP_SESSION.get", side_effect=_fake_get), \
+                 patch("mpvsap.media.subprocess.run", return_value=MagicMock(returncode=0)):
+                out_clip = media_mod.download_single_pexels_video("key", "orca", 0, "landscape", os.path.join(tmpdir, "t"), "predators")
+            self.assertIn("https://example.com/landscape.mp4", requested_urls)
+            self.assertNotIn("https://example.com/portrait.mp4", requested_urls)
+            self.assertIsNotNone(out_clip)
+
+            # 6. generate_audio_and_subtitles removes raw unmastered .wav when mastering outputs a new file
+            raw_wav = Path("tmp_raw_cleanup_test.wav")
+            master_wav = Path("tmp_raw_cleanup_test_mastered.wav")
+
+            def _fake_kokoro(text, cat, path, voice_mode="solo"):
+                Path(path).write_bytes(b"raw")
+                return [(0.0, 0.2, "TEST")]
+
+            def _fake_master(inp, outp):
+                Path(outp).write_bytes(b"master")
+                return outp
+
+            try:
+                with patch("mpvsap.audio.synthesize_kokoro_audio_and_timestamps", side_effect=_fake_kokoro), \
+                     patch("mpvsap.audio.master_tts_audio", side_effect=_fake_master), \
+                     patch("mpvsap.audio.trim_trailing_silence", side_effect=lambda p, **kw: p):
+                    res_audio, _, res_voice = audio_mod.generate_audio_and_subtitles("Test.", "superpowers", "tmp_raw_cleanup_test")
+                self.assertEqual(res_audio, "tmp_raw_cleanup_test_mastered.wav")
+                self.assertFalse(raw_wav.exists(), "Expected raw unmastered .wav to be deleted after mastering")
+                self.assertIn("am_fenrir", res_voice)
+            finally:
+                for p in (raw_wav, master_wav):
+                    if p.exists():
+                        p.unlink()
+
+        # 7. Zero deprecated .utcnow( calls remain in active Python modules
+        targets = [Path("main.py"), Path("logger.py")] + sorted(Path("mpvsap").glob("*.py"))
+        for tf in targets:
+            src = tf.read_text(encoding="utf-8")
+            self.assertNotIn(".utcnow(", src, f"Deprecated .utcnow( found in {tf}")
+
+        print("SUCCESS: Test 10 Passed: test_full_refactor_p0_p1_p2_integrity verified all refactor improvements.")
 
 
 if __name__ == "__main__":

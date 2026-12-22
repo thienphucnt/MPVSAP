@@ -5,12 +5,12 @@ on:
     # Runs once a week on Sunday at 00:00 UTC
     - cron: '0 0 * * 0'
 
-  workflow_dispatch: # Allows manual run for testing
+  workflow_dispatch:
 
 jobs:
   run-pipeline:
     runs-on: ubuntu-latest
-    timeout-minutes: 60  # Allow up to 60 minutes for rendering heavy 10-fact widescreen compilations
+    timeout-minutes: 60
 
     permissions:
       contents: write
@@ -21,77 +21,12 @@ jobs:
         with:
           fetch-depth: 1
 
-      - name: Set up Python 3.11
-        uses: actions/setup-python@v7
-        with:
-          python-version: '3.11'
-          cache: 'pip'
-          cache-dependency-path: requirements.txt
-
-      - name: Install System Dependencies
-        run: |
-          echo "Installing system dependencies (espeak-ng, libespeak-ng1, imagemagick)..."
-          sudo apt-get update -o Acquire::Http::Timeout="10" -q || true
-          sudo apt-get install -y -o Acquire::Http::Timeout="10" ffmpeg imagemagick espeak-ng libespeak-ng1 espeak-ng-data
-          
-          # Fix ImageMagick security policies that restrict TextClip operations
-          echo "Applying ImageMagick security policy patches..."
-          if [ -f /etc/ImageMagick-6/policy.xml ]; then
-            sudo sed -i 's/none/read,write/g' /etc/ImageMagick-6/policy.xml
-          fi
-          if [ -f /etc/ImageMagick-7/policy.xml ]; then
-            sudo sed -i 's/none/read,write/g' /etc/ImageMagick-7/policy.xml
-          fi
-
-      - name: Install Python Dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install --no-cache-dir --upgrade -r requirements.txt
-
-      - name: Resolve Playwright Version
-        id: pw-ver
-        run: |
-          PW_VER=$(python -c "import importlib.metadata; print(importlib.metadata.version('playwright'))")
-          echo "version=$PW_VER" >> $GITHUB_OUTPUT
-          echo "Resolved Playwright version: $PW_VER"
-
-      - name: Cache Playwright Chromium
-        uses: actions/cache@v6
-        id: playwright-cache
-        with:
-          path: ~/.cache/ms-playwright
-          key: ${{ runner.os }}-playwright-${{ steps.pw-ver.outputs.version }}
-
-      - name: Install Playwright Chromium Browser
-        run: |
-          if [ "${{ steps.playwright-cache.outputs.cache-hit }}" != "true" ]; then
-            python -m playwright install chromium --with-deps
-          else
-            python -m playwright install-deps chromium
-          fi
-
-      - name: Cache Kokoro TTS Model Weights
-        uses: actions/cache@v6
-        id: kokoro-cache
-        with:
-          path: ~/.cache/kokoro
-          key: kokoro-onnx-v1.0-v4
-
-      - name: Pre-Download Kokoro TTS Model Assets (if not cached)
-        if: steps.kokoro-cache.outputs.cache-hit != 'true'
-        run: |
-          mkdir -p ~/.cache/kokoro
-          curl -L --retry 5 --retry-delay 2 --connect-timeout 20 -o ~/.cache/kokoro/kokoro-v1.0.onnx.tmp "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx"
-          mv ~/.cache/kokoro/kokoro-v1.0.onnx.tmp ~/.cache/kokoro/kokoro-v1.0.onnx
-          curl -L --retry 5 --retry-delay 2 --connect-timeout 20 -o ~/.cache/kokoro/voices-v1.0.bin.tmp "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin"
-          mv ~/.cache/kokoro/voices-v1.0.bin.tmp ~/.cache/kokoro/voices-v1.0.bin
-
-      - name: Validate Kokoro TTS Assets Integrity
-        run: |
-          python scripts/validate_kokoro.py
+      - name: Set up MPVSAP Pipeline Environment
+        uses: ./.github/actions/setup-pipeline
 
       - name: Run Widescreen Pipeline & Publish
         env:
+          PYTHONUNBUFFERED: "1"
           # Core & Multi-Provider LLM Failover Pool
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_FALLBACK: ${{ secrets.GEMINI_API_KEY_FALLBACK }}
@@ -110,8 +45,7 @@ jobs:
           YT_PLAYLIST_SPACE: ${{ secrets.YT_PLAYLIST_SPACE }}
           YT_PLAYLIST_HISTORY: ${{ secrets.YT_PLAYLIST_HISTORY }}
           YT_PLAYLIST_TECH: ${{ secrets.YT_PLAYLIST_TECH }}
-        run: |
-          python main.py --format long
+        run: python main.py --format long
 
       - name: Reset Self-Healing Counter on Success
         if: success()

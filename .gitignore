@@ -46,3 +46,10 @@ match_block.txt
 Thumbs.db
 .idea/
 .vscode/
+
+# Node.js / Next.js Dashboard
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts

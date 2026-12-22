@@ -55,8 +55,7 @@ jobs:
 
       - name: Install dependencies
         if: steps.check_counter.outputs.should_continue == 'true'
-        run: |
-          pip install google-genai
+        run: pip install google-genai
 
       - name: Fetch Failed Logs
         if: steps.check_counter.outputs.should_continue == 'true'
@@ -68,9 +67,9 @@ jobs:
       - name: Run Self-Healing Diagnostics
         if: steps.check_counter.outputs.should_continue == 'true'
         id: heal
-        run: |
-          python self_heal.py
+        run: python self_heal.py
         env:
+          PYTHONUNBUFFERED: "1"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_FALLBACK: ${{ secrets.GEMINI_API_KEY_FALLBACK }}
           GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
@@ -78,10 +77,23 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
 
-      - name: Persist Heal Counter & Log Diagnosis Summary
+      - name: Validate & Persist Self-Heal Patch + Counter
         if: steps.check_counter.outputs.should_continue == 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python safe_git_push.py "Record self-healing diagnostic attempt [skip ci]" heal_attempts.txt || true
+          CHANGED_PY=$(git diff --name-only -- '*.py')
+          if [ -n "$CHANGED_PY" ]; then
+            echo "Validating patched Python files: $CHANGED_PY"
+            if python -m py_compile $CHANGED_PY; then
+              echo "Syntax check passed. Committing self-healed patch and attempt counter..."
+              python safe_git_push.py "fix(self-heal): apply validated diagnostic patch [skip ci]" $CHANGED_PY heal_attempts.txt || true
+            else
+              echo "Syntax check failed! Reverting broken patch..."
+              git checkout -- $CHANGED_PY
+              python safe_git_push.py "Record self-healing diagnostic attempt [skip ci]" heal_attempts.txt || true
+            fi
+          else
+            python safe_git_push.py "Record self-healing diagnostic attempt [skip ci]" heal_attempts.txt || true
+          fi
           echo "Self-healing diagnostic completed."

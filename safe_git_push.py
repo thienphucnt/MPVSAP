@@ -33,6 +33,11 @@ def merge_json_lists(local_file: Path, remote_file_content: str) -> list:
             if key not in seen_keys:
                 seen_keys.add(key)
                 merged.append(item)
+        # Preserve chronological order & 100-entry rolling cap for run_history telemetry
+        if merged and all(isinstance(x, dict) and "github_run_id" in x and "timestamp" in x for x in merged):
+            merged.sort(key=lambda x: (x.get("timestamp") or "", x.get("github_run_number") or 0))
+            if len(merged) > 100:
+                merged = merged[-100:]
         return merged
     elif isinstance(local_data, dict) and isinstance(remote_data, dict):
         merged = dict(remote_data)
@@ -115,8 +120,8 @@ def safe_git_push(commit_message: str = "Persist telemetry logs and pipeline sta
         print("--> [SAFE GIT SYNC] Push rejected (remote changes exist). Fetching and merging...")
         run_cmd("git fetch origin main")
         
-        # Try merge with ours strategy
-        merge_proc = run_cmd("git merge origin/main --no-edit -X ours")
+        # Merge without -X ours so conflicting JSON state files invoke union merge via resolve_git_conflicts()
+        merge_proc = run_cmd("git merge origin/main --no-edit")
         if merge_proc.returncode != 0:
             resolve_git_conflicts()
 

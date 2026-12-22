@@ -6,42 +6,14 @@ from pathlib import Path
 LOGS_FILE = Path("dashboard/app/data/run_history.json")
 
 import re
+from pathlib import Path
+from typing import List, Set, Tuple
 
-def is_similar_entry(item1: dict, item2: dict) -> bool:
-    """Check if two topic/title entries have same or similar content."""
-    def normalize(text: str) -> str:
-        text = re.sub(r'#\S+', '', text.lower())
-        text = re.sub(r'[^\w\s]', '', text)
-        return re.sub(r'\s+', ' ', text).strip()
+from mpvsap.config import is_similar_entry
 
-    t1 = normalize(item1.get("title", ""))
-    top1 = normalize(item1.get("topic", ""))
-    t2 = normalize(item2.get("title", ""))
-    top2 = normalize(item2.get("topic", ""))
+LOGS_FILE = Path("dashboard/app/data/run_history.json")
+VIEWER_SIGNALS_FILE = Path("dashboard/app/data/viewer_signals.json")
 
-    # 1. Exact or substring match of normalized topics/titles
-    if top1 and top2:
-        if top1 == top2 or top1 in top2 or top2 in top1:
-            return True
-
-    if t1 and t2:
-        if t1 == t2 or t1 in t2 or t2 in t1:
-            return True
-
-    # 2. Token Jaccard overlap check on meaningful words
-    stopwords = {'the', 'a', 'an', 'is', 'in', 'of', 'and', 'to', 'for', 'with', 'on', 'at', 'by', 'from', 'this', 'that', 'you', 'your', 'are', 'will', 'shorts', 'space', 'history', 'tech', 'mysteries', 'facts'}
-    
-    words1 = set(w for w in (t1 + " " + top1).split() if w not in stopwords and len(w) > 2)
-    words2 = set(w for w in (t2 + " " + top2).split() if w not in stopwords and len(w) > 2)
-
-    if words1 and words2:
-        intersection = words1.intersection(words2)
-        union = words1.union(words2)
-        jaccard = len(intersection) / float(len(union))
-        if jaccard >= 0.35:
-            return True
-
-    return False
 
 def check_video_live_oembed(video_id: str) -> bool:
     """Check if YouTube video is live using public oEmbed endpoint. Requires 0 API keys."""
@@ -52,11 +24,6 @@ def check_video_live_oembed(video_id: str) -> bool:
             return resp.status == 200
     except Exception:
         return False
-
-from typing import Tuple, Set, List
-
-VIEWER_SIGNALS_FILE = Path("dashboard/app/data/viewer_signals.json")
-
 
 def mine_youtube_viewer_comments(youtube, video_ids: List[str], max_videos: int = 8) -> List[dict]:
     """
@@ -366,6 +333,11 @@ def run_maintenance_sync():
                 video_entries.append((vid, entry))
 
     if not video_entries:
+        if added_runs_count > 0 or stats_updated_count > 0:
+            LOGS_FILE.parent.mkdir(parents=True, exist_ok=True)
+            with open(LOGS_FILE, "w", encoding="utf-8") as f:
+                json.dump(history, f, indent=2)
+            print(f"SUCCESS: Persisted {added_runs_count} missing runs & {stats_updated_count} live stats updates to {LOGS_FILE}!")
         print("No video URLs found in run history to audit.")
         return
 
@@ -393,14 +365,12 @@ def run_maintenance_sync():
             updated_count += 1
 
     if added_runs_count > 0 or updated_count > 0 or stats_updated_count > 0:
+        LOGS_FILE.parent.mkdir(parents=True, exist_ok=True)
         with open(LOGS_FILE, "w", encoding="utf-8") as f:
-            json.dump(history, f, indent=2)
-        dash_data = Path("dashboard/app/data/run_history.json")
-        dash_data.parent.mkdir(parents=True, exist_ok=True)
-        with open(dash_data, "w", encoding="utf-8") as f:
             json.dump(history, f, indent=2)
         print(f"SUCCESS: Persisted {added_runs_count} missing runs, {stats_updated_count} live stats updates & {updated_count} video status updates to {LOGS_FILE}!")
 
+    removed_topics_count = 0
     # Synchronize past_topics.json by removing topics of deleted videos (unless another live video shares the topic)
     past_topics_file = Path("past_topics.json")
     if past_topics_file.exists():
@@ -408,7 +378,6 @@ def run_maintenance_sync():
             past_topics = json.load(f)
 
         new_past_topics = []
-        removed_topics_count = 0
         for pt in past_topics:
             pt_vid = pt.get("youtube_video_id")
             if pt_vid in removed_vids:
@@ -431,7 +400,7 @@ def run_maintenance_sync():
                 json.dump(new_past_topics, f, indent=2)
             print(f"SUCCESS: Auto-purged {removed_topics_count} topics of deleted videos from past_topics.json!")
 
-    if updated_count == 0 and removed_topics_count == 0 if 'removed_topics_count' in locals() else True:
+    if updated_count == 0 and removed_topics_count == 0:
         print("All recorded videos are live and verified!")
 
 if __name__ == "__main__":

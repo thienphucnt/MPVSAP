@@ -30,26 +30,33 @@ jobs:
       - name: Fetch Issue Context
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
-          gh issue view ${{ github.event.issue.number }} --json title,body,comments > issue_context.json
+          gh issue view "$ISSUE_NUMBER" --json title,body,comments > issue_context.json
 
       - name: Extract Prompt
         id: extract_prompt
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          COMMENT_BODY: ${{ github.event.comment.body }}
         run: |
-          if [ "${{ github.event_name }}" = "issue_comment" ]; then
-            RAW_PROMPT="${{ github.event.comment.body }}"
-          else
-            RAW_PROMPT="${{ github.event.issue.body }}"
-          fi
-          # Strip trigger keywords like @antigravity, antigravity, /bot, /antigravity case-insensitively
-          CLEANED_PROMPT=$(echo "$RAW_PROMPT" | sed -E 's/(@?antigravity|\/?bot)//gi' | xargs)
-          echo "BOT_PROMPT=$CLEANED_PROMPT" >> $GITHUB_ENV
+          python - <<'PY'
+          import os, re
+          raw = os.environ.get("COMMENT_BODY", "") if os.environ.get("EVENT_NAME") == "issue_comment" else os.environ.get("ISSUE_BODY", "")
+          cleaned = re.sub(r"(@?antigravity|/?bot)", "", raw, flags=re.IGNORECASE)
+          cleaned = " ".join(cleaned.split())
+          with open(os.environ["GITHUB_ENV"], "a", encoding="utf-8") as fh:
+              fh.write(f"BOT_PROMPT={cleaned}\n")
+          PY
 
       - name: Acknowledge Request
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          SENDER_LOGIN: ${{ github.event.sender.login }}
         run: |
-          COMMENT_URL=$(gh issue comment ${{ github.event.issue.number }} --body "👋 Hi @${{ github.event.sender.login }}, I've received your request: '*$BOT_PROMPT*'. I am initializing the cloud environment and starting to process... ⚙️")
+          COMMENT_URL=$(gh issue comment "$ISSUE_NUMBER" --body "👋 Hi @${SENDER_LOGIN}, I've received your request: '*${BOT_PROMPT}*'. I am initializing the cloud environment and starting to process... ⚙️")
           COMMENT_ID=$(echo "$COMMENT_URL" | grep -oE 'issuecomment-[0-9]+' | sed 's/issuecomment-//')
           echo "COMMENT_ID=$COMMENT_ID" >> $GITHUB_ENV
           echo "Created acknowledgment comment ID: $COMMENT_ID"
@@ -69,8 +76,7 @@ jobs:
             echo "Missing pre-installed dependencies. Installing..."
             sudo apt-get install -y ffmpeg imagemagick || (sudo apt-get update && sudo apt-get install -y ffmpeg imagemagick)
           fi
-          
-          # Fix ImageMagick security policies that restrict TextClip operations
+
           echo "Applying ImageMagick security policy patches..."
           if [ -f /etc/ImageMagick-6/policy.xml ]; then
             sudo sed -i 's/none/read,write/g' /etc/ImageMagick-6/policy.xml
@@ -86,35 +92,49 @@ jobs:
 
       - name: Run Antigravity AI Bot
         env:
-          # Least Privilege Security Scoping (Only LLM API Keys & Repo Token)
+          PYTHONUNBUFFERED: "1"
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_FALLBACK: ${{ secrets.GEMINI_API_KEY_FALLBACK }}
+          GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-        run: |
-          python bot_agent.py
+        run: python bot_agent.py
 
       - name: Post Comment on Issue
         if: always()
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          SENDER_LOGIN: ${{ github.event.sender.login }}
         run: |
           if [ -f bot_comment.md ]; then
-            TRIGGER_USER="${{ github.event.sender.login }}"
-            echo -e "Hi @${TRIGGER_USER},\n\n$(cat bot_comment.md)" > final_comment.md
-            
+            {
+              printf 'Hi @%s,\n\n' "$SENDER_LOGIN"
+              cat bot_comment.md
+            } > final_comment.md
+
             if [ -n "$COMMENT_ID" ]; then
               echo "Updating acknowledgment comment ID: $COMMENT_ID..."
-              gh api -X PATCH repos/${{ github.repository }}/issues/comments/$COMMENT_ID -F body=@final_comment.md
+              gh api -X PATCH "repos/${{ github.repository }}/issues/comments/$COMMENT_ID" -F body=@final_comment.md
             else
               echo "No acknowledgment comment ID found. Posting a new comment..."
-              gh issue comment ${{ github.event.issue.number }} --body-file final_comment.md
+              gh issue comment "$ISSUE_NUMBER" --body-file final_comment.md
             fi
           else
             echo "No comment file generated."
           fi
 
-      - name: Verify Code Syntax
+      - name: Verify Code Syntax, Tests & Persist Changes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
-          if [ -f main.py ]; then
-            python -m py_compile main.py
+          python -m py_compile llm_config.py main.py mpvsap/*.py self_heal.py bot_agent.py logger.py maintenance_sync.py safe_git_push.py test_pipeline.py
+          python -m unittest test_pipeline.py
+          CHANGED_FILES=$(git status --porcelain | awk '{print $2}' | grep -vE '^(bot_comment\.md|final_comment\.md|issue_context\.json)$' || true)
+          if [ -n "$CHANGED_FILES" ]; then
+            echo "Persisting verified bot edits: $CHANGED_FILES"
+            python safe_git_push.py "feat(bot): apply changes for issue #${ISSUE_NUMBER}" $CHANGED_FILES
+          else
+            echo "No repository file changes to persist."
           fi

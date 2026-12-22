@@ -6,11 +6,31 @@ import subprocess
 from pathlib import Path
 from google import genai
 from google.genai import types
+from llm_config import (
+    AGENT_GEMINI_MODELS,
+    collect_gemini_api_keys,
+    is_llm_billing_or_auth_error,
+)
+
+def _resolve_workspace_path(path: str) -> Path:
+    """Resolve a relative workspace path and block traversal outside the repository root."""
+    root = Path.cwd().resolve()
+    raw = Path(path)
+    if raw.is_absolute():
+        resolved = raw.resolve()
+    else:
+        resolved = (root / raw).resolve()
+    if not resolved.is_relative_to(root):
+        raise ValueError(f"Access denied: path '{path}' escapes workspace root.")
+    return resolved
 
 # Define developer tools for Gemini to use autonomously
 def read_file(path: str) -> str:
     """Reads the contents of a file in the workspace. The path must be relative to the repository root."""
-    p = Path(path)
+    try:
+        p = _resolve_workspace_path(path)
+    except ValueError as e:
+        return f"Error: {e}"
     if not p.exists():
         return f"Error: File '{path}' does not exist."
     try:
@@ -20,8 +40,8 @@ def read_file(path: str) -> str:
 
 def write_file(path: str, content: str) -> str:
     """Creates or overwrites a file with the specified content. The path must be relative to the repository root."""
-    p = Path(path)
     try:
+        p = _resolve_workspace_path(path)
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(content, encoding="utf-8")
         return f"Successfully wrote content to '{path}'"
@@ -30,7 +50,10 @@ def write_file(path: str, content: str) -> str:
 
 def list_dir(path: str = ".") -> str:
     """Lists files and folders inside the specified directory path. The path must be relative to the repository root."""
-    p = Path(path)
+    try:
+        p = _resolve_workspace_path(path)
+    except ValueError as e:
+        return f"Error: {e}"
     if not p.exists() or not p.is_dir():
         return f"Error: '{path}' is not a valid directory."
     try:
@@ -69,8 +92,8 @@ def run_command(command: str) -> str:
 
 def main():
     print("Starting Antigravity GitHub Bot Agent...")
-    api_key = os.environ.get("GEMINI_API_KEY")
-    if not api_key:
+    candidate_keys = collect_gemini_api_keys()
+    if not candidate_keys:
         print("Error: GEMINI_API_KEY is not set.")
         sys.exit(1)
 
@@ -112,12 +135,11 @@ def main():
 
         # 2. Local execution fallback: parse category from prompt
         category_arg = []
-        if "space" in prompt_text.lower():
-            category_arg = ["--category", "space"]
-        elif "history" in prompt_text.lower():
-            category_arg = ["--category", "history"]
-        elif "tech" in prompt_text.lower():
-            category_arg = ["--category", "tech"]
+        prompt_lower = prompt_text.lower()
+        for cat_key in ("superpowers", "predators", "parasites", "deep_sea", "space", "history", "tech"):
+            if cat_key in prompt_lower:
+                category_arg = ["--category", cat_key]
+                break
 
         print(f"Executing: python main.py {' '.join(category_arg)}")
         pipeline_res = subprocess.run(
@@ -169,8 +191,6 @@ def main():
         except Exception as e:
             print("Failed to parse issue context:", e)
 
-    client = genai.Client(api_key=api_key)
-
     # Load permanent Agent Constitution (.agyrules) if present
     agyrules_path = Path(".agyrules")
     constitution_text = ""
@@ -208,159 +228,165 @@ def main():
     import time
     import random
 
-    model_fallback_chain = [
-        "gemini-3.8-flash",
-        "gemini-3.6-flash",
-        "gemini-4-hydrogen",
-        "gemini-3.5-flash-lite",
-        "gemini-2.5-flash",
-        "gemini-flash-latest",
-    ]
+    model_fallback_chain = list(AGENT_GEMINI_MODELS)
     success = False
-    
-    for model in model_fallback_chain:
-        max_retries = 3
+
+    for key_idx, (key_label, active_key) in enumerate(candidate_keys):
+        active_client = genai.Client(api_key=active_key)
         billing_aborted = False
-        for attempt in range(max_retries):
-            try:
-                print(f"Starting agent run using model: {model} (attempt {attempt + 1}/{max_retries})...")
-                
-                # Construct context-aware prompt
-                prompt_content = f"User Request: {prompt_text}\n"
-                if conversation_history:
-                    prompt_content = (
-                        f"Here is the context of the GitHub Issue thread conversation so far:\n"
-                        f"==================================================\n"
-                        f"{conversation_history}\n"
-                        f"==================================================\n\n"
-                        f"Please fulfill the user's latest request: '{prompt_text}' based on this conversation context."
-                    )
-                
-                # Map tool names to Python functions
-                tool_map = {
-                    "read_file": read_file,
-                    "write_file": write_file,
-                    "list_dir": list_dir,
-                    "run_command": run_command
-                }
-                
-                # Start multi-turn chat session with tools enabled
-                chat = client.chats.create(
-                    model=model,
-                    config=types.GenerateContentConfig(
-                        system_instruction=system_instruction,
-                        tools=[read_file, write_file, list_dir, run_command]
-                    )
-                )
-                
-                # Send prompt
-                response = chat.send_message(prompt_content)
-                
-                # Iterate on function call responses
-                max_steps = 15
-                for step in range(max_steps):
-                    function_calls = response.function_calls
-                    if not function_calls:
-                        break
-                        
-                    print(f"Step {step + 1}: Executing {len(function_calls)} tool calls...")
-                    tool_responses = []
-                    for call in function_calls:
-                        func_name = call.name
-                        func_args = call.args
-                        
-                        if func_name in tool_map:
-                            try:
-                                result = tool_map[func_name](**func_args)
-                            except Exception as ex:
-                                result = f"Error executing tool: {ex}"
-                        else:
-                            result = f"Error: Tool '{func_name}' is not recognized."
-                            
-                        print(f"  Tool '{func_name}' -> Result preview: {str(result)[:200]}...")
-                        tool_responses.append(
-                            types.Part.from_function_response(
-                                name=func_name,
-                                response={"result": result}
-                            )
-                        )
-                    response = chat.send_message(tool_responses)
+        for model in model_fallback_chain:
+            max_retries = 2
+            for attempt in range(max_retries):
+                try:
+                    print(f"Starting agent run using model: {model} (key #{key_idx + 1}: {key_label}, attempt {attempt + 1}/{max_retries})...")
                     
-                # Test Shielding Gate: Run test_pipeline.py and self-correct on failure
-                print("\n--- AGENT TEST SHIELDING GATE ---")
-                max_test_retries = 3
-                test_passed = False
-
-                for test_attempt in range(max_test_retries):
-                    print(f"Running unit test validation (attempt {test_attempt + 1}/{max_test_retries})...")
-                    test_res = subprocess.run([sys.executable, "-m", "unittest", "test_pipeline.py"], capture_output=True, text=True)
-                    if test_res.returncode == 0:
-                        print("SUCCESS: Test Shielding Gate passed! All unit tests green.")
-                        test_passed = True
-                        break
-                    else:
-                        print(f"WARNING: Test Shielding Gate failed (Exit Code {test_res.returncode}). Feedback sent to agent.")
-                        test_feedback = (
-                            f"CRITICAL TEST FAILURE: Unit test suite failed after your code changes.\n"
-                            f"Returncode: {test_res.returncode}\n"
-                            f"Stdout:\n{test_res.stdout}\n"
-                            f"Stderr:\n{test_res.stderr}\n\n"
-                            f"Please inspect the failure traceback above, modify the code using write_file, and fix the broken tests!"
+                    # Construct context-aware prompt
+                    prompt_content = f"User Request: {prompt_text}\n"
+                    if conversation_history:
+                        prompt_content = (
+                            f"Here is the context of the GitHub Issue thread conversation so far:\n"
+                            f"==================================================\n"
+                            f"{conversation_history}\n"
+                            f"==================================================\n\n"
+                            f"Please fulfill the user's latest request: '{prompt_text}' based on this conversation context."
                         )
-                        response = chat.send_message(test_feedback)
-                        for sub_step in range(5):
-                            sub_calls = response.function_calls
-                            if not sub_calls:
-                                break
-                            sub_responses = []
-                            for call in sub_calls:
-                                func_name = call.name
-                                func_args = call.args
-                                if func_name in tool_map:
-                                    try:
-                                        res_val = tool_map[func_name](**func_args)
-                                    except Exception as ex:
-                                        res_val = f"Error executing tool: {ex}"
-                                else:
-                                    res_val = f"Error: Tool '{func_name}' is not recognized."
-                                sub_responses.append(
-                                    types.Part.from_function_response(name=func_name, response={"result": res_val})
+                    
+                    # Map tool names to Python functions
+                    tool_map = {
+                        "read_file": read_file,
+                        "write_file": write_file,
+                        "list_dir": list_dir,
+                        "run_command": run_command
+                    }
+                    
+                    # Start multi-turn chat session with tools enabled
+                    chat = active_client.chats.create(
+                        model=model,
+                        config=types.GenerateContentConfig(
+                            system_instruction=system_instruction,
+                            tools=[read_file, write_file, list_dir, run_command],
+                            http_options=types.HttpOptions(timeout=60000),
+                        )
+                    )
+                    
+                    # Send prompt
+                    response = chat.send_message(prompt_content)
+                    
+                    # Iterate on function call responses
+                    max_steps = 15
+                    for step in range(max_steps):
+                        function_calls = response.function_calls
+                        if not function_calls:
+                            break
+                            
+                        print(f"Step {step + 1}: Executing {len(function_calls)} tool calls...")
+                        tool_responses = []
+                        for call in function_calls:
+                            func_name = call.name
+                            func_args = call.args
+                            
+                            if func_name in tool_map:
+                                try:
+                                    result = tool_map[func_name](**func_args)
+                                except Exception as ex:
+                                    result = f"Error executing tool: {ex}"
+                            else:
+                                result = f"Error: Tool '{func_name}' is not recognized."
+                                
+                            print(f"  Tool '{func_name}' -> Result preview: {str(result)[:200]}...")
+                            tool_responses.append(
+                                types.Part.from_function_response(
+                                    name=func_name,
+                                    response={"result": result}
                                 )
-                            response = chat.send_message(sub_responses)
+                            )
+                        response = chat.send_message(tool_responses)
+                        
+                    # Test Shielding Gate: Run test_pipeline.py and self-correct on failure
+                    print("\n--- AGENT TEST SHIELDING GATE ---")
+                    max_test_retries = 3
+                    test_passed = False
 
-                if not test_passed:
-                    print("Notice: Proceeding with warnings as test shielding exhausted retries.")
+                    for test_attempt in range(max_test_retries):
+                        print(f"Running unit test validation (attempt {test_attempt + 1}/{max_test_retries})...")
+                        test_res = subprocess.run([sys.executable, "-m", "unittest", "test_pipeline.py"], capture_output=True, text=True)
+                        if test_res.returncode == 0:
+                            print("SUCCESS: Test Shielding Gate passed! All unit tests green.")
+                            test_passed = True
+                            break
+                        else:
+                            print(f"WARNING: Test Shielding Gate failed (Exit Code {test_res.returncode}). Feedback sent to agent.")
+                            test_feedback = (
+                                f"CRITICAL TEST FAILURE: Unit test suite failed after your code changes.\n"
+                                f"Returncode: {test_res.returncode}\n"
+                                f"Stdout:\n{test_res.stdout}\n"
+                                f"Stderr:\n{test_res.stderr}\n\n"
+                                f"Please inspect the failure traceback above, modify the code using write_file, and fix the broken tests!"
+                            )
+                            response = chat.send_message(test_feedback)
+                            for sub_step in range(5):
+                                sub_calls = response.function_calls
+                                if not sub_calls:
+                                    break
+                                sub_responses = []
+                                for call in sub_calls:
+                                    func_name = call.name
+                                    func_args = call.args
+                                    if func_name in tool_map:
+                                        try:
+                                            res_val = tool_map[func_name](**func_args)
+                                        except Exception as ex:
+                                            res_val = f"Error executing tool: {ex}"
+                                    else:
+                                        res_val = f"Error: Tool '{func_name}' is not recognized."
+                                    sub_responses.append(
+                                        types.Part.from_function_response(name=func_name, response={"result": res_val})
+                                    )
+                                response = chat.send_message(sub_responses)
 
-                print("\nAgent run completed. Response summary:")
-                print(response.text)
-                Path("bot_comment.md").write_text(
-                    f"### 🤖 Autonomous Coder Run Summary\n\n"
-                    f"{response.text}",
-                    encoding="utf-8"
-                )
-                success = True
-                break
-            except Exception as e:
-                err_s = str(e)
-                err_u = err_s.upper()
-                if "402" in err_s or "PREPAYMENT CREDITS" in err_u or "API_KEY_INVALID" in err_u:
-                    print(f"Billing/Auth error on GEMINI_API_KEY ({err_s[:180]}). Aborting retries...")
-                    billing_aborted = True
+                    if not test_passed:
+                        print("Notice: Proceeding with warnings as test shielding exhausted retries.")
+
+                    print("\nAgent run completed. Response summary:")
+                    print(response.text)
+                    Path("bot_comment.md").write_text(
+                        f"### 🤖 Autonomous Coder Run Summary\n\n"
+                        f"{response.text}",
+                        encoding="utf-8"
+                    )
+                    success = True
                     break
-                is_rate_limit = any(err in err_u for err in ["429", "RESOURCE_EXHAUSTED", "QUOTA", "RATE_LIMIT"])
-                if is_rate_limit and attempt < max_retries - 1:
-                    match = re.search(r"retry in ([0-9\.]+)s", err_s)
-                    if match:
-                        wait_time = float(match.group(1)) + random.uniform(1, 3)
-                        print(f"Gemini API requested wait. Sleeping for {wait_time:.2f}s before retry...")
+                except Exception as e:
+                    err_s = str(e)
+                    err_u = err_s.upper()
+                    if is_llm_billing_or_auth_error(e):
+                        print(f"Billing/Auth error on Gemini key #{key_idx + 1} ({key_label}) ({err_s[:180]}). Failing over to next key...")
+                        billing_aborted = True
+                        break
+                    if "404" in err_s or "NOT_FOUND" in err_u:
+                        print(f"Model {model} unavailable (404). Fast-switching to next model...")
+                        break
+                    is_rate_limit = any(err in err_u for err in ["429", "RESOURCE_EXHAUSTED", "QUOTA", "RATE_LIMIT"])
+                    is_transient = any(err in err_u for err in ["503", "UNAVAILABLE", "HIGH DEMAND"])
+                    if is_rate_limit:
+                        match = re.search(r"retry in ([0-9\.]+)s", err_s, re.IGNORECASE)
+                        wait_time = float(match.group(1)) if match else 25.0
+                        if wait_time <= 5.0 and attempt < max_retries - 1:
+                            print(f"Short rate-limit wait on {model} ({wait_time:.1f}s). Retrying...")
+                            time.sleep(wait_time + 0.5)
+                        else:
+                            print(f"Rate limited on {model} ({wait_time:.1f}s window). Fast-switching to next fallback...")
+                            break
+                    elif is_transient and attempt < max_retries - 1:
+                        wait_time = 2.0 + random.uniform(0, 1)
+                        print(f"Transient error on {model} (attempt {attempt + 1}/{max_retries}). Retrying in {wait_time:.2f}s... Error: {e}")
+                        time.sleep(wait_time)
                     else:
-                        wait_time = (15 * (attempt + 1)) + random.uniform(2, 5)
-                        print(f"Rate limited on {model}. Retrying in {wait_time:.2f}s... Error: {e}")
-                    time.sleep(wait_time)
-                else:
-                    print(f"Error executing agent with {model}: {e}. Trying next fallback...")
-                    break
-        if success or billing_aborted:
+                        print(f"Error executing agent with {model}: {e}. Trying next fallback...")
+                        break
+            if success or billing_aborted:
+                break
+        if success:
             break
 
     if not success:
