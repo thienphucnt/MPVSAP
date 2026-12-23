@@ -571,7 +571,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/BVT7pQvHbpI",
     "youtube_stats": {
-      "views": 400,
+      "views": 401,
       "likes": 11,
       "comments": 0,
       "outlier_multiplier": 0.4
@@ -5808,7 +5808,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/eIx_n0Mju4g",
     "youtube_stats": {
-      "views": 224,
+      "views": 225,
       "likes": 8,
       "comments": 0,
       "outlier_multiplier": 0.22
@@ -6220,7 +6220,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/LB0w2euO2ME",
     "youtube_stats": {
-      "views": 1276,
+      "views": 1277,
       "likes": 18,
       "comments": 0,
       "outlier_multiplier": 1.26
@@ -6529,10 +6529,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/7SF64mG_nDo",
     "youtube_stats": {
-      "views": 460,
+      "views": 462,
       "likes": 4,
       "comments": 0,
-      "outlier_multiplier": 0.45
+      "outlier_multiplier": 0.46
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Vampire_bat",
@@ -7044,7 +7044,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/yEb7b7UdXyE",
     "youtube_stats": {
-      "views": 1345,
+      "views": 1348,
       "likes": 14,
       "comments": 0,
       "outlier_multiplier": 1.33
@@ -7195,10 +7195,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/k84opDGGOxM",
     "youtube_stats": {
-      "views": 1017,
+      "views": 1023,
       "likes": 16,
       "comments": 0,
-      "outlier_multiplier": 1.0
+      "outlier_multiplier": 1.01
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Great_white_shark",
@@ -7504,7 +7504,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/sfbICc7hrPg",
     "youtube_stats": {
-      "views": 1090,
+      "views": 1092,
       "likes": 13,
       "comments": 0,
       "outlier_multiplier": 1.08
@@ -7607,10 +7607,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/SLYGvArUv7M",
     "youtube_stats": {
-      "views": 663,
-      "likes": 7,
+      "views": 801,
+      "likes": 10,
       "comments": 0,
-      "outlier_multiplier": 0.66
+      "outlier_multiplier": 0.79
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
@@ -7711,10 +7711,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Q0yA_Wf44gY",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 186,
+      "likes": 1,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.18
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Pistol_shrimp",
@@ -7817,7 +7817,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
