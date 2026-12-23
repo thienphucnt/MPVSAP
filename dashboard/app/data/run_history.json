@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-42296487220",
-    "github_run_number": 277,
-    "github_run_id": 42296487220,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/42296487220",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-06T21:30:17.471639Z",
-    "category": "Apex Predators & Deadly Matchups",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 4,
-        "angle": "Evolutionary Overkill",
-        "title": "The Badger's Ancient Shield",
-        "word_count": 94,
-        "hook": "What evolutionary design created a creature virtually impervious to many of Africa's perils? The hon...",
-        "score": 10.0,
-        "critique": "This variant stands out with an outstanding hook that promises an 'impervious' creature, delivered through a masterfully paced narrative of 'evolutionary overkill' and 'adaptations.' The title is brilliantly synergistic, completing a flawless content loop."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Apex Predator Showdown",
-        "title": "Africa's Fearless Champion",
-        "word_count": 101,
-        "hook": "How does an animal face down the continent's most formidable hunters with absolute impunity? The hon...",
-        "score": 9.95,
-        "critique": "This variant delivers an exceptionally strong, high-stakes hook and a perfectly paced biomechanical narrative, culminating in a seamless loop. The title synergizes flawlessly with the script's 'apex predator showdown' angle."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Unstoppable Bite Force",
-        "title": "Nature's Unyielding Grip",
-        "word_count": 91,
-        "hook": "How does an animal, relatively small, exert such devastating physical power in a confrontation? The ...",
-        "score": 9.9,
-        "critique": "A powerful hook establishes an intriguing paradox of size versus devastating physical power, which the narrative expertly unpacks through its biomechanical escalation. The title is evocative and directly reflects the script's core message of unyielding force."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Lethal Hunting Mechanics",
-        "title": "The Ratel's Relentless Hunt",
-        "word_count": 93,
-        "hook": "What makes Africa's largest terrestrial mustelid such an efficient and relentless hunter? The honey ...",
-        "score": 9.8,
-        "critique": "The hook is compelling and precisely aligns with the 'lethal hunting mechanics' angle, supported by a well-structured narrative detailing the badger's predatory prowess. The title is authentic and perfectly reinforces the script's theme."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Venom Immunity",
-        "title": "Nature's Unbreakable Will",
-        "word_count": 93,
-        "hook": "How does a comparatively small animal confront the most perilous threats in its environment and surv...",
-        "score": 8.5,
-        "critique": "The script suffers from a significant disconnect between its stated 'Venom Immunity' angle and its actual content, which focuses generically on toughness without mentioning venom. This severely impacts narrative retention and title synergy, despite its grammatical accuracy."
-      }
-    ],
-    "winning_script": {
-      "title": "The Badger's Ancient Shield",
-      "text": "What evolutionary design created a creature virtually impervious to many of Africa's perils? The honey badger possesses a suite of adaptations bordering on overkill. Its remarkably loose skin allows it to twist and turn freely, evading grabs and countering attacks from any angle. Beneath this mobility lies distinctly thick skin, an armor against bites and stings. Coupled with formidable strength and ferocious defensive abilities, it faces few natural predators. This aggressive, intelligent, and fearless animal is a living testament to evolutionary perfection, crafting a survivor whose adaptations ensure it remains an apex threat where:",
-      "score": 10.0,
-      "critique": "This variant stands out with an outstanding hook that promises an 'impervious' creature, delivered through a masterfully paced narrative of 'evolutionary overkill' and 'adaptations.' The title is brilliantly synergistic, completing a flawless content loop."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/IkTJ1W23_zQ",
-    "youtube_stats": {
-      "views": 1029,
-      "likes": 23,
-      "comments": 0,
-      "outlier_multiplier": 1.01
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Honey_badger",
-    "music_track": "epic_dark_trap.mp3",
-    "search_keywords": [
-      "honey badger loose skin",
-      "thick animal hide",
-      "evolutionary adaptation",
-      "African savanna predator",
-      "fearless wildlife",
-      "animal armor",
-      "natural selection",
-      "tough mammal"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)"
-  },
-  {
     "id": "run-42330195009",
     "github_run_number": 278,
     "github_run_id": 42330195009,
@@ -7822,5 +7732,108 @@
       }
     },
     "llm_model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "run-51235239314",
+    "github_run_number": 371,
+    "github_run_id": 51235239314,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/51235239314",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-23T03:17:14.598938Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 246.63,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 2,
+        "angle": "Extreme Survival Limits",
+        "title": "Built-In Helmets For Shockwave Wars",
+        "word_count": 85,
+        "hook": "Snapping shrimp colonies unleash underwater shockwaves strong enough to inflict neurotrauma on their...",
+        "score": 9.35,
+        "critique": "Variant 2 takes first place with an arresting, lesser-known biological hook about neighbor-inflicted neurotrauma paired with a punchy title and seamless loop CTA. Its 88-word escalation smoothly connects extreme colony acoustics to the specialized orbital hood anatomy without relying on filler."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Physics-Defying Anatomy",
+        "title": "A Claw Larger Than Half Its Body",
+        "word_count": 86,
+        "hook": "This tiny shrimp carries a biological pistol larger than half its own body. Growing just three to fi...",
+        "score": 9.1,
+        "critique": "Variant 1 opens with a sharp visual hook and delivers tight biomechanical escalation from the right-angle hammer pull to shattering glass jars, backed by a clean title and grammatically sound loop transition. It ranks second overall only because its pistol-claw premise is slightly more familiar than Variant 2's neurotrauma-shielding angle."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Sonic & Thermal Weapons",
+        "title": "The Tiny Shrimp That Jams Ocean Sonar",
+        "word_count": 88,
+        "hook": "Tiny colonies of snapping shrimp generate so much acoustic noise they actively interfere with underw...",
+        "score": 8.7,
+        "critique": "Variant 5 boasts an exceptional title and an immediately compelling sonar-jamming hook backed by strong acoustic escalation. It finishes third behind Variants 2 and 1 due to slight 'tiny' repetition across the loop and a 'where:' transition lacking a clear spatial antecedent."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Evolutionary Cheat Codes",
+        "title": "It Swaps Arms After Losing Its Weapon",
+        "word_count": 83,
+        "hook": "Snapping shrimp can literally reverse their claws to replace a lost weapon without skipping a beat. ...",
+        "score": 8.25,
+        "critique": "Variant 4 pairs a clickable title with an intriguing claw-reversal hook, but spelling out 'one thousand one hundred nineteen' slows spoken cadence and 'biological cheat code' leans toward clich\u00e9 phrasing. Its 'in creatures where:' ending loops clumsily into the subject, keeping it in fourth place."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Microscopic Titans",
+        "title": "This Three-Centimeter Shrimp Stuns Fish",
+        "word_count": 84,
+        "hook": "Measuring just three to five centimeters long, this miniature ocean titan ambushes and stuns fish fa...",
+        "score": 7.95,
+        "critique": "Variant 3 presents accurate ambush mechanics and crisp pacing, yet its title and opening feel less distinctive than the top contenders. The ending 'when:' clause also creates an awkward grammatical bridge back into the opening participial phrase, placing it fifth."
+      }
+    ],
+    "winning_script": {
+      "title": "Built-In Helmets For Shockwave Wars",
+      "text": "Snapping shrimp colonies unleash underwater shockwaves strong enough to inflict neurotrauma on their own neighbors. Found everywhere from tropical coral reefs to cold seas and dark freshwater caves, these crustaceans endure relentless blasts inside crowded burrows. To survive the constant impact, genera like Alpheus and Synalpheus evolved an orbital hood, an outgrowth of the carapace that completely encloses their eyes. Experiments show this protective helmet dampens incoming shockwaves from other shrimp, shielding them from neurotrauma during brutal reef survival, proving that extreme resilience works when:",
+      "score": 9.35,
+      "critique": "Variant 2 takes first place with an arresting, lesser-known biological hook about neighbor-inflicted neurotrauma paired with a punchy title and seamless loop CTA. Its 88-word escalation smoothly connects extreme colony acoustics to the specialized orbital hood anatomy without relying on filler."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/Q0yA_Wf44gY",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Pistol_shrimp",
+    "music_track": "slowed_dark_cello.mp3",
+    "search_keywords": [
+      "snapping shrimp eyes",
+      "coral reef colony",
+      "underwater cave freshwater",
+      "cold ocean seabed",
+      "crustacean shell macro",
+      "marine shrimp burrow",
+      "seagrass underwater habitat",
+      "reef crustacean closeup"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "Snapping shrimp colonies unleash underwater shockwaves strong enough to inflict neurotrauma on their own neighbors.\n\nFound everywhere from tropical coral reefs to cold seas and dark freshwater caves, these crustaceans endure relentless blasts inside crowded burrows.\n\nWatch the 35",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nSnapping shrimp colonies unleash underwater shockwaves strong enough to inflict neurotrauma on their own neighbors. Found everywhere from tropical coral reefs to cold seas and dark freshwater caves, these crustaceans endure relentless blasts inside crowded burrows.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/Q0yA_Wf44gY\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Built-In Helmets For Shockwave Wars \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    },
+    "llm_model": "gemini-3.5-flash-lite"
   }
 ]
