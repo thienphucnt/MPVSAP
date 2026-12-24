@@ -1291,7 +1291,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/vI8ZrKNLSiw",
     "youtube_stats": {
-      "views": 1247,
+      "views": 1248,
       "likes": 20,
       "comments": 0,
       "outlier_multiplier": 1.23
@@ -6954,7 +6954,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/yEb7b7UdXyE",
     "youtube_stats": {
-      "views": 1348,
+      "views": 1349,
       "likes": 14,
       "comments": 0,
       "outlier_multiplier": 1.33
@@ -7105,7 +7105,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/k84opDGGOxM",
     "youtube_stats": {
-      "views": 1023,
+      "views": 1025,
       "likes": 16,
       "comments": 0,
       "outlier_multiplier": 1.01
@@ -7208,7 +7208,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/WfTCbScBcVc",
     "youtube_stats": {
-      "views": 1008,
+      "views": 1009,
       "likes": 13,
       "comments": 0,
       "outlier_multiplier": 1.0
@@ -7311,7 +7311,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/kpbI2PATJjA",
     "youtube_stats": {
-      "views": 1071,
+      "views": 1072,
       "likes": 19,
       "comments": 1,
       "outlier_multiplier": 1.06
@@ -7517,10 +7517,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/SLYGvArUv7M",
     "youtube_stats": {
-      "views": 801,
+      "views": 834,
       "likes": 10,
       "comments": 0,
-      "outlier_multiplier": 0.79
+      "outlier_multiplier": 0.82
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
@@ -7621,10 +7621,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Q0yA_Wf44gY",
     "youtube_stats": {
-      "views": 186,
+      "views": 192,
       "likes": 1,
       "comments": 0,
-      "outlier_multiplier": 0.18
+      "outlier_multiplier": 0.19
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Pistol_shrimp",
@@ -7725,10 +7725,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/EtpPO-gzm8M",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 864,
+      "likes": 5,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.85
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
@@ -7831,7 +7831,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Cassowary",
