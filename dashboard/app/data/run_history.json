@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-42409296809",
-    "github_run_number": 279,
-    "github_run_id": 42409296809,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/42409296809",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-07T20:09:19.626818Z",
-    "category": "Mind-Control Parasites & Venom",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 3,
-        "angle": "Lethal Neurotoxin Cocktail",
-        "title": "Ocean's Silent Venom Assassin",
-        "word_count": 98,
-        "hook": "One touch from this creature can unleash a potent, paralyzing cocktail, striking down prey instantly...",
-        "score": 9.8,
-        "critique": "This variant stands out with its incredibly potent and visceral hook, immediately establishing the creature's lethal impact, perfectly matched by its compelling title. The script's detailed yet concise description of the venom and hunting mechanism is impeccably paced and scientifically accurate."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Venomous Precision",
-        "title": "Master of the Invisible Net",
-        "word_count": 98,
-        "hook": "An unseen, massive web of death drifts silently through the ocean, waiting for any unlucky encounter...",
-        "score": 9.7,
-        "critique": "This variant excels with a highly imaginative and impactful 'web of death' hook, combined with a perfectly synergistic title. Its detailed description of the hunting apparatus and precision is engaging and maintains excellent narrative retention, placing it among the top contenders."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Neural Host Hijacking",
-        "title": "The Colony That Controls Itself",
-        "word_count": 94,
-        "hook": "Imagine a collective mind, forcing its own body parts to perform its bidding, without individual cho...",
-        "score": 9.57,
-        "critique": "This variant impresses with its highly effective 'collective mind' hook and strong narrative flow, expertly building on the neural hijacking premise. While its title is good, it doesn't quite capture the angle's punch as effectively as some other top-performing variants."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Zombie Behavior Manipulation",
-        "title": "Colony's Undead Puppets",
-        "word_count": 84,
-        "hook": "Zooids are forced to relinquish individuality, becoming components of a terrifying collective. The P...",
-        "score": 9.55,
-        "critique": "This script masterfully uses the zombie analogy to describe zooid subjugation, delivering a strong, visceral hook and maintaining consistent thematic intensity. Its title synergy and factual accuracy are excellent, though the CTA could be marginally stronger in tying back to the initial 'forced to relinquish' idea."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Parasitic Body Snatchers",
-        "title": "Organism Forged From Units",
-        "word_count": 97,
-        "hook": "Is it one animal, or many forced into a singular, horrific form? The Portuguese man o' war defies si...",
-        "score": 9.37,
-        "critique": "The script presents a solid 'body snatchers' concept with an engaging opening question, effectively conveying the collective nature of the man o' war. However, its title feels a little less dynamic and evocative compared to its top-tier competitors."
-      }
-    ],
-    "winning_script": {
-      "title": "Ocean's Silent Venom Assassin",
-      "text": "One touch from this creature can unleash a potent, paralyzing cocktail, striking down prey instantly. The Portuguese man o' war, a deceptively beautiful siphonophore, deploys tentacles extending up to thirty meters, one hundred feet, below the ocean's surface. These living ropes are armed with venomous cnidocytes, specialized stinging cells that inject a powerful mix. This biological weapon is designed to subdue rapidly, killing fish, crustaceans, and in some documented cases, even humans. It's a silent, drifting assassin, where a vast, invisible net delivers a deadly payload, ensuring absolute capture by a creature whose sting is so devastating that:",
-      "score": 9.8,
-      "critique": "This variant stands out with its incredibly potent and visceral hook, immediately establishing the creature's lethal impact, perfectly matched by its compelling title. The script's detailed yet concise description of the venom and hunting mechanism is impeccably paced and scientifically accurate."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/wEcKjWRpV0A",
-    "youtube_stats": {
-      "views": 239,
-      "likes": 2,
-      "comments": 0,
-      "outlier_multiplier": 0.24
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Portuguese_man_o'_war",
-    "music_track": "tech_house_pulse.mp3",
-    "search_keywords": [
-      "glowing man o' war",
-      "long tentacles swaying",
-      "fish reacting to sting",
-      "underwater slow motion",
-      "iridescent blue surface",
-      "cnidocyte firing macro",
-      "ocean predator",
-      "clear blue water"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)"
-  },
-  {
     "id": "run-42437394504",
     "github_run_number": 280,
     "github_run_id": 42437394504,
@@ -7841,6 +7751,109 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThe naked mole-rat digs through hard underground dirt using teeth situated entirely outside its mouth. Dedicating roughly one quarter of its total musculature solely to closing its powerful jaws, this eight to ten centimeter rodent carves dense subterranean tunnels without swallowing a single grain of soil.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/EtpPO-gzm8M\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Tooth Burrowing Underworld Demon \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    },
+    "llm_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "run-51496923775",
+    "github_run_number": 373,
+    "github_run_id": 51496923775,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/51496923775",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-24T03:09:08.394234Z",
+    "category": "Apex Predators & Deadly Matchups",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 240.39,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Evolutionary Overkill",
+        "title": "The Heavyweight Terror of the Rainforest",
+        "word_count": 76,
+        "hook": "Cassowaries possess a formidable flightless architecture classified under the ancient ratite group w...",
+        "score": 9.1,
+        "critique": "Outstanding hook strength utilizing visceral anatomical terminology right out of the gate, establishing immediate authority and tension. The narrative escalates efficiently, maintaining tight pacing with zero AI fluff and a clean open-loop ending."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Unstoppable Bite Force",
+        "title": "Inside the World's Most Dangerous Bird",
+        "word_count": 72,
+        "hook": "Cassowaries deploy aggressive physical strikes when provoked by humans or dogs in their dense jungle...",
+        "score": 8.4,
+        "critique": "Strong title and factual focus on territorial encounters, though the opening sentence leans slightly descriptive rather than shocking. It maintains good pacing and a seamless loop connector, though it lacks the raw biological punch of Variant 1."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Lethal Hunting Mechanics",
+        "title": "Secrets of the Tropical Forest Giant",
+        "word_count": 71,
+        "hook": "Cassowaries navigate complex tropical forest habitats across New Guinea and northeastern Australia u...",
+        "score": 8.2,
+        "critique": "Presents solid scientific context regarding ratite anatomy and habitat navigation, but the hook is somewhat academic compared to the top contenders. Retention remains steady throughout, flowing naturally into the final looping prompt."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Stealth Ambush Tactics",
+        "title": "The Most Threatened Forest Ghost",
+        "word_count": 64,
+        "hook": "Northern cassowaries remain the most recently discovered and most threatened species hiding within r...",
+        "score": 7.9,
+        "critique": "Focuses nicely on the elusive nature and discovery of the northern species, providing a slightly different angle. However, the tension build-up feels a bit standard and lacks the immediate physiological threat level required for top-tier retention."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Pack Strategy Mastery",
+        "title": "The Secret History of Giant Ratites",
+        "word_count": 67,
+        "hook": "Ratite lineage history reveals fascinating connections between cassowaries, emus, rheas, and ostrich...",
+        "score": 7.5,
+        "critique": "Good evolutionary overview linking global ratites, but reads more like an encyclopedia entry than a high-retention YouTube hook. It suffers from a weaker open loop that fails to capture immediate visceral engagement."
+      }
+    ],
+    "winning_script": {
+      "title": "The Heavyweight Terror of the Rainforest",
+      "text": "Cassowaries possess a formidable flightless architecture classified under the ancient ratite group without a sternum keel. Native to the tropical forests of New Guinea and northeastern Australia, the southern cassowary ranks as the third heaviest living bird on earth. Often labeled the world's most dangerous bird, these solitary creatures maintain powerful legs capable of inflicting serious and sometimes fatal injuries when provoked. Because this monumental ratite dominates the dense rainforest canopy with terrifying defensive power, which:",
+      "score": 9.1,
+      "critique": "Outstanding hook strength utilizing visceral anatomical terminology right out of the gate, establishing immediate authority and tension. The narrative escalates efficiently, maintaining tight pacing with zero AI fluff and a clean open-loop ending."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/NtEPqEuv3gw",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Cassowary",
+    "music_track": "epic_dark_trap.mp3",
+    "search_keywords": [
+      "southern cassowary close up",
+      "tropical rainforest new guinea",
+      "flightless bird walking",
+      "cassowary head helmet casque",
+      "australian tropical forest wildlife",
+      "ratite bird anatomy",
+      "cassowary feet talons",
+      "dense jungle canopy nature"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)",
+    "social_posts": {
+      "x_post": "Cassowaries possess a formidable flightless architecture classified under the ancient ratite group without a sternum keel.\n\nNative to the tropical forests of New Guinea and northeastern Australia, the southern cassowary ranks as the third heaviest living bird on earth.\n\nWatch the",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nCassowaries possess a formidable flightless architecture classified under the ancient ratite group without a sternum keel. Native to the tropical forests of New Guinea and northeastern Australia, the southern cassowary ranks as the third heaviest living bird on earth.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/NtEPqEuv3gw\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Heavyweight Terror of the Rainforest \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
