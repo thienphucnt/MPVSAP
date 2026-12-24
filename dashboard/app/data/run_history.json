@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-42437394504",
-    "github_run_number": 280,
-    "github_run_id": 42437394504,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/42437394504",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-08T02:14:32.567044Z",
-    "category": "Deep Sea & Prehistoric Survivors",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "Crushing Pressure Adaptations",
-        "title": "Surviving the Ocean's Crush!",
-        "word_count": 91,
-        "hook": "How does a creature withstand pressures that would crush a submarine, then hunt with brutal force? T...",
-        "score": 9.73,
-        "critique": "Boasting an exceptional hook that immediately presents a fascinating paradox, this script masterfully explores the viperfish's extreme pressure adaptations and brutal hunting methods. Its narrative pacing is flawless, and the title and CTA perfectly reinforce the core theme of surviving the ocean's immense crush."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Prehistoric Living Fossils",
-        "title": "Ancient Fangs of the Abyss!",
-        "word_count": 96,
-        "hook": "Its grotesque fangs and hinged jaw seem ripped from a primordial nightmare, evolving little over eon...",
-        "score": 9.6,
-        "critique": "Its hook instantly grips with a 'primordial nightmare' vision, effectively setting up the viperfish as a brutal, ancient predator. The narrative expertly details its biomechanical weaponry, culminating in a powerful open loop that reinforces its perfected terror."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Abyssal Zone Nightmares",
-        "title": "Deep Sea's Fanged Terror!",
-        "word_count": 89,
-        "hook": "A nightmare lurks where light fears to tread, a predator of pure visceral efficiency. The Pacific vi...",
-        "score": 9.4,
-        "critique": "This variant excels with a highly visceral and atmospheric hook, immediately painting the viperfish as a deep-sea nightmare. It efficiently packs in multiple key adaptations, though its broader scope slightly reduces the escalating focus on a single theme."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Deep Trench Giants",
-        "title": "One Foot of Deep-Sea Terror!",
-        "word_count": 102,
-        "hook": "Imagine a predator considered a giant, yet barely one foot long! The Pacific viperfish embodies deep...",
-        "score": 9.33,
-        "critique": "The script effectively establishes the viperfish as a 'deep-sea giant' through a compelling contrast in its hook and title. It then clearly details the biomechanical adaptations that make this small leviathan a formidable predator."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Bioluminescent Lures",
-        "title": "Light's Invisible Predator!",
-        "word_count": 88,
-        "hook": "In the abyssal gloom, where flashes of bioluminescence reveal fleeting existence, the Pacific viperf...",
-        "score": 9.17,
-        "critique": "This script delivers a focused narrative on the viperfish's unique ultra-black camouflage, supported by a strong, thematic title. While factual and well-paced, the hook's impact is slightly less visceral compared to other variants."
-      }
-    ],
-    "winning_script": {
-      "title": "Surviving the Ocean's Crush!",
-      "text": "How does a creature withstand pressures that would crush a submarine, then hunt with brutal force? The Pacific viperfish, dwelling in mesopelagic to bathypelagic zones, boasts incredible adaptations. Lacking a swimbladder, it employs large amounts of acidic glycosaminoglycans in gelatinous tissue for buoyancy, defying the immense weight of the ocean. Its predatory strikes are equally extreme: high-speed impalements met by a specialized vertebra behind its head, acting as a shock absorber. This allows the viperfish to deliver devastating bites and survive extreme impacts, showcasing resilience where every inch of depth applies:",
-      "score": 9.73,
-      "critique": "Boasting an exceptional hook that immediately presents a fascinating paradox, this script masterfully explores the viperfish's extreme pressure adaptations and brutal hunting methods. Its narrative pacing is flawless, and the title and CTA perfectly reinforce the core theme of surviving the ocean's immense crush."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/hI7S_8KrD0U",
-    "youtube_stats": {
-      "views": 1015,
-      "likes": 13,
-      "comments": 0,
-      "outlier_multiplier": 1.0
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Pacific_viperfish",
-    "music_track": "cosmic_dark_techno.mp3",
-    "search_keywords": [
-      "deep sea pressure",
-      "crushing depths",
-      "extreme adaptation",
-      "marine biology",
-      "buoyancy mechanism",
-      "shock absorber",
-      "bathypelagic zone",
-      "deep ocean survival"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)"
-  },
-  {
     "id": "run-42519602422",
     "github_run_number": 281,
     "github_run_id": 42519602422,
@@ -7855,6 +7765,109 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nCassowaries possess a formidable flightless architecture classified under the ancient ratite group without a sternum keel. Native to the tropical forests of New Guinea and northeastern Australia, the southern cassowary ranks as the third heaviest living bird on earth.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/NtEPqEuv3gw\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Heavyweight Terror of the Rainforest \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    },
+    "llm_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "run-51667806112",
+    "github_run_number": 374,
+    "github_run_id": 51667806112,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/51667806112",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-24T21:20:31.813378Z",
+    "category": "Apex Predators & Deadly Matchups",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 418.83,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 2,
+        "angle": "Lethal Hunting Mechanics",
+        "title": "How Pods Dismantle Ocean Giants",
+        "word_count": 86,
+        "hook": "Killer whales execute coordinated group strikes that dismantle the largest animals in the sea. As th...",
+        "score": 8.95,
+        "critique": "Variant #2 pairs the tournament's punchiest, highest-synergy title with visceral action wording, accurate pod specialization, and a memorable payoff explaining the 'whale killers' etymology. Its seamless loop ('proves why:' flowing directly into the opening hook) is the cleanest of all five candidates, securing first place despite minor textbook phrasing like 'top apex predators' and 'hunt target prey.'"
+      },
+      {
+        "variant_id": 1,
+        "angle": "Evolutionary Overkill",
+        "title": "The Ocean's Ultimate Culture of Predators",
+        "word_count": 87,
+        "hook": "The largest dolphin on Earth transforms oceanic apex hunting into an inherited cultural weapon. The ...",
+        "score": 8.65,
+        "critique": "This script opens with an exceptionally gripping hook contrasting 'largest dolphin' with 'inherited cultural weapon,' reinforced by tight pacing and sharp vocabulary around matrilineal hunting strategies. However, the loop connector ('by a species where:') reads slightly awkwardly into the hook and the ending relies on sweeping generalizations, placing it narrowly behind Variant #2 in overall polish and retention flow."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Stealth Ambush Tactics",
+        "title": "The Ocean Shadow You Never See Coming",
+        "word_count": 88,
+        "hook": "Biological countershading turns this giant predator into an invisible underwater phantom. The orca f...",
+        "score": 7.45,
+        "critique": "A compelling, curiosity-driven title and crisp visual framing of countershading make this easy to follow, though it trades visceral biological escalation for a somewhat encyclopedic middle section. Its ending connector ('surprise prey until:') breaks logical continuity with the opening hook and the eye-patch placement is slightly imprecise, landing it firmly in third place."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Venom Immunity",
+        "title": "Hunting the Ocean's Deadliest Rays",
+        "word_count": 82,
+        "hook": "Oceanic apex predators target dangerous venomous rays without sustaining a single lethal strike. Whi...",
+        "score": 6.8,
+        "critique": "Smartly avoiding the trap of falsely claiming venom immunity, this candidate maintains a clean loop transition ('demonstrating how:') and a focused, clickable title. Unfortunately, repetitive filler phrases ('hazardous defense spikes,' 'armed sharks,' 'sting-bearing prey'), an overstated 'single lethal strike' claim, and a failure to describe the actual hunting maneuver drop it into fourth place."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Unstoppable Bite Force",
+        "title": "The Greatest Toothed Jaw in the Ocean",
+        "word_count": 88,
+        "hook": "The largest toothed whale on Earth uses massive jaw mechanics to crush thick marine mammals. As the ...",
+        "score": 4.35,
+        "critique": "While the script hits the target length and avoids generic AI clich\u00e9s, its opening hook commits a major factual error by calling the orca 'the largest toothed whale on Earth'\u2014a title that belongs to the sperm whale. Combined with awkward phrasing ('crush thick marine mammals,' 'sea dolphins') and a clunky loop ending ('predator where:'), it ranks last in this head-to-head evaluation."
+      }
+    ],
+    "winning_script": {
+      "title": "How Pods Dismantle Ocean Giants",
+      "text": "Killer whales execute coordinated group strikes that dismantle the largest animals in the sea. As the top apex predators of the marine world, these oceanic dolphins use complex vocal behaviors and group tactics to hunt target prey. Specialized transient populations focus entirely on marine mammals, overpowering seals, dolphins, and massive adult whales through overwhelming tactical force. Other distinct pods specialize in targeting bony fish, sharks, and venomous rays. Ancient sailors watched these calculated attacks and named them whale killers, establishing a lethal reputation that proves why:",
+      "score": 8.95,
+      "critique": "Variant #2 pairs the tournament's punchiest, highest-synergy title with visceral action wording, accurate pod specialization, and a memorable payoff explaining the 'whale killers' etymology. Its seamless loop ('proves why:' flowing directly into the opening hook) is the cleanest of all five candidates, securing first place despite minor textbook phrasing like 'top apex predators' and 'hunt target prey.'"
+    },
+    "youtube_url": "https://www.youtube.com/shorts/eB3oHGDc0x0",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Orca",
+    "music_track": "epic_dark_trap.mp3",
+    "search_keywords": [
+      "orca hunting pod",
+      "killer whale leaping water",
+      "orca surfacing coastal",
+      "marine mammal hunter",
+      "orca pod underwater",
+      "ocean dolphin dorsal fin",
+      "transient killer whale",
+      "orca underwater view"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)",
+    "social_posts": {
+      "x_post": "Killer whales execute coordinated group strikes that dismantle the largest animals in the sea.\n\nAs the top apex predators of the marine world, these oceanic dolphins use complex vocal behaviors and group tactics to hunt target prey.\n\nWatch the 35s breakdown: https://www.youtube.c",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nKiller whales execute coordinated group strikes that dismantle the largest animals in the sea. As the top apex predators of the marine world, these oceanic dolphins use complex vocal behaviors and group tactics to hunt target prey.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/eB3oHGDc0x0\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "How Pods Dismantle Ocean Giants \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
