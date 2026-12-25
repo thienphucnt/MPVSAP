@@ -1,59 +1,5 @@
 [
   {
-    "id": "run-42551202819",
-    "github_run_number": 282,
-    "github_run_id": 42551202819,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/42551202819",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-09T02:33:31.798715Z",
-    "category": "Bizarre Biological Superpowers",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Physics-Defying Anatomy",
-        "title": "Clam with a Three-Foot Neck!",
-        "word_count": 95,
-        "hook": "Witness an anatomy that seems to defy logic: a clam with a body three times longer than its shell! T...",
-        "score": 9.33,
-        "critique": "This variant delivers an excellent, visceral hook and a perfectly synergistic, punchy title that immediately captures attention. While the narrative provides tight biomechanical escalation and maintains factual accuracy, its script falls short of the specified word count range, slightly impacting its pacing score."
-      }
-    ],
-    "winning_script": {
-      "title": "Clam with a Three-Foot Neck!",
-      "text": "Witness an anatomy that seems to defy logic: a clam with a body three times longer than its shell! The geoduck's shell measures a modest fifteen to twenty centimeters, yet its siphons alone can extend over one meter, creating a bizarre, elongated \"neck.\" This extraordinary proportion allows the largest burrowing clam in the world to anchor its shell deep in the sediment while its massive siphons reach for the surface. Managing such an immense, flexible organ for feeding and waste ejection requires incredible biological engineering, challenging conventional bivalve forms, and demonstrating a body plan where:",
-      "score": 9.33,
-      "critique": "This variant delivers an excellent, visceral hook and a perfectly synergistic, punchy title that immediately captures attention. While the narrative provides tight biomechanical escalation and maintains factual accuracy, its script falls short of the specified word count range, slightly impacting its pacing score."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/t1Ms4857TLY",
-    "youtube_stats": {
-      "views": 1120,
-      "likes": 15,
-      "comments": 0,
-      "outlier_multiplier": 1.11
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Geoduck",
-    "music_track": "deep_void_drone.mp3",
-    "search_keywords": [
-      "geoduck long siphon",
-      "clam extended body",
-      "underwater marine biology",
-      "bivalve anatomy",
-      "siphon movement",
-      "ocean sediment life",
-      "geoduck size comparison",
-      "north pacific underwater"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)"
-  },
-  {
     "id": "run-42725401678",
     "github_run_number": 283,
     "github_run_id": 42725401678,
@@ -7883,6 +7829,109 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nParasitic barnacles inside the genus Sacculina invade green crabs and hijack their internal anatomy. Piercing a soft leg joint, the microscopic female parasite sheds her shell as a needle-like kentrogon to inject her soft body directly into the host.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/g5QQz5mKYTU\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Barnacle That Steals Crab Brains \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    },
+    "llm_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "run-51848807573",
+    "github_run_number": 376,
+    "github_run_id": 51848807573,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/51848807573",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-25T21:17:32.425382Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 197.96,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Zombie Behavior Manipulation",
+        "title": "This Parasite Turns Snails Into Moving Bait",
+        "word_count": 89,
+        "hook": "This parasitic flatworm transforms a land snail into a living caterpillar lure built to attract hung...",
+        "score": 9.35,
+        "critique": "Best-in-class YouTube Shorts storytelling: the punchy title seamlessly reinforces a visceral hook, and the 87-word script delivers a complete biomechanical escalation culminating in birds ripping off pulsating eye stalks while the snail sometimes survives, paired with the smoothest loop transition in the field. It edges out Variant #2 by pairing tight, jargon-free pacing and zero AI tropes with the full predator payoff."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Biochemical Mind Control",
+        "title": "The Worm That Hijacks a Snail From Inside",
+        "word_count": 83,
+        "hook": "A parasite starting with only ten cells grows into one fifth of a snail's total body weight. Once in...",
+        "score": 9.05,
+        "critique": "Opens with an arresting quantitative shock (ten cells growing into one-fifth of a snail's body weight) and escalates through impressively accurate developmental biology to broodsacs bursting free and pulsating for a full hour. It finishes a close second behind Variant #1 only because omitting the bird-predation climax leaves the narrative payoff and title slightly less vivid."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Neural Host Hijacking",
+        "title": "What Pulsates Inside This Snail's Eye Stalks",
+        "word_count": 84,
+        "hook": "These bulging, banded shapes are not caterpillars at all, but living parasite sacs pulsing inside sn...",
+        "score": 8.4,
+        "critique": "Delivers a strong visual-deception hook tailored for on-screen footage and accurately captures both the species (Succinea putris) and the burst pulsating sacs tricking birds. It lands solidly in third place, held back by slightly awkward phrasing ('staggers the growth... so two or three broodsacs mature simultaneously') and a looser 'revealing exactly why' loop back into the opening line."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Lethal Neurotoxin Cocktail",
+        "title": "No Venom Needed To Own a Bird's Gut",
+        "word_count": 86,
+        "hook": "This flatworm packs no lethal neurotoxin cocktail, yet it still exploits both snails and birds with ...",
+        "score": 6.45,
+        "critique": "Maintains solid factual accuracy on the metacercariae and avian gut destination, including the bursa of Fabricius, without fabricating details. However, it ranks fourth due to a forced negative-framing hook ('packs no lethal neurotoxin cocktail'), textbook-heavy dimensions and jargon that stall retention, mild clich\u00e9 phrasing ('ruthless efficiency'), and a logically disconnected loop CTA."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Venomous Precision",
+        "title": "The Surgical Lifecycle of a Body-Snatching Worm",
+        "word_count": 85,
+        "hook": "A microscopic flatworm executes a two host invasion with surgical precision despite carrying zero ve...",
+        "score": 5.55,
+        "critique": "Retains clean opening grammar and traces the infection timeline to egg release at thirteen days, including the stylet and cilia details. It finishes last because it skips the iconic caterpillar-mimic eye stalk spectacle entirely, relies on clich\u00e9/forced framing ('surgical precision', 'zero venom'), drops hyphens ('two host', 'front end'), and misstates fluke anatomy as having 'two ventral suckers' rather than an oral and a ventral sucker."
+      }
+    ],
+    "winning_script": {
+      "title": "This Parasite Turns Snails Into Moving Bait",
+      "text": "This parasitic flatworm transforms a land snail into a living caterpillar lure built to attract hungry birds. After a snail eats eggs left in bird droppings, microscopic larvae penetrate its gut and branch throughout its body cavity until the parasite weighs one fifth of the host. Two or three swollen green banded broodsacs then pack up to two hundred fifty larvae inside the snail's eye stalks. Pulsating like juicy prey, these bulging tentacles draw insectivorous birds to tear them straight off, sometimes leaving the snail alive, revealing exactly how:",
+      "score": 9.35,
+      "critique": "Best-in-class YouTube Shorts storytelling: the punchy title seamlessly reinforces a visceral hook, and the 87-word script delivers a complete biomechanical escalation culminating in birds ripping off pulsating eye stalks while the snail sometimes survives, paired with the smoothest loop transition in the field. It edges out Variant #2 by pairing tight, jargon-free pacing and zero AI tropes with the full predator payoff."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/Sp78xd7lEhM",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Leucochloridium_paradoxum",
+    "music_track": "tech_house_pulse.mp3",
+    "search_keywords": [
+      "snail eye stalks macro",
+      "green banded broodsac",
+      "garden snail crawling leaf",
+      "songbird eating caterpillar",
+      "wet forest leaf macro",
+      "parasite worm microscope",
+      "insectivorous bird branch",
+      "land snail shell closeup"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "This parasitic flatworm transforms a land snail into a living caterpillar lure built to attract hungry birds.\n\nAfter a snail eats eggs left in bird droppings, microscopic larvae penetrate its gut and branch throughout its body cavity until the parasite weighs one fifth of the hos",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThis parasitic flatworm transforms a land snail into a living caterpillar lure built to attract hungry birds. After a snail eats eggs left in bird droppings, microscopic larvae penetrate its gut and branch throughout its body cavity until the parasite weighs one fifth of the host.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/Sp78xd7lEhM\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "This Parasite Turns Snails Into Moving Bait \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
