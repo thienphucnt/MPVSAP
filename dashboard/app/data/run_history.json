@@ -5025,7 +5025,7 @@
     "youtube_url": "https://www.youtube.com/shorts/uiJkbj_hilE",
     "youtube_stats": {
       "views": 1268,
-      "likes": 21,
+      "likes": 20,
       "comments": 0,
       "outlier_multiplier": 1.25
     },
@@ -6720,7 +6720,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/yEb7b7UdXyE",
     "youtube_stats": {
-      "views": 1349,
+      "views": 1350,
       "likes": 14,
       "comments": 0,
       "outlier_multiplier": 1.33
@@ -7283,10 +7283,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/SLYGvArUv7M",
     "youtube_stats": {
-      "views": 1047,
+      "views": 1048,
       "likes": 11,
       "comments": 0,
-      "outlier_multiplier": 1.03
+      "outlier_multiplier": 1.04
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
@@ -7387,7 +7387,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Q0yA_Wf44gY",
     "youtube_stats": {
-      "views": 213,
+      "views": 217,
       "likes": 1,
       "comments": 0,
       "outlier_multiplier": 0.21
@@ -7491,10 +7491,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/EtpPO-gzm8M",
     "youtube_stats": {
-      "views": 1006,
+      "views": 1024,
       "likes": 8,
       "comments": 0,
-      "outlier_multiplier": 0.99
+      "outlier_multiplier": 1.01
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
@@ -7595,10 +7595,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/NtEPqEuv3gw",
     "youtube_stats": {
-      "views": 1043,
+      "views": 1077,
       "likes": 24,
       "comments": 0,
-      "outlier_multiplier": 1.03
+      "outlier_multiplier": 1.06
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Cassowary",
@@ -7699,10 +7699,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/eB3oHGDc0x0",
     "youtube_stats": {
-      "views": 626,
-      "likes": 22,
+      "views": 864,
+      "likes": 23,
       "comments": 0,
-      "outlier_multiplier": 0.62
+      "outlier_multiplier": 0.85
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Orca",
@@ -7803,10 +7803,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/g5QQz5mKYTU",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 883,
+      "likes": 10,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.87
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Sacculina",
@@ -7909,7 +7909,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Leucochloridium_paradoxum",
