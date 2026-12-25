@@ -34,7 +34,7 @@
       "views": 1120,
       "likes": 15,
       "comments": 0,
-      "outlier_multiplier": 1.1
+      "outlier_multiplier": 1.11
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Geoduck",
@@ -124,7 +124,7 @@
       "views": 1082,
       "likes": 30,
       "comments": 0,
-      "outlier_multiplier": 1.06
+      "outlier_multiplier": 1.07
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Komodo_dragon",
@@ -304,7 +304,7 @@
       "views": 401,
       "likes": 11,
       "comments": 0,
-      "outlier_multiplier": 0.39
+      "outlier_multiplier": 0.4
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Spotted_hyena",
@@ -394,7 +394,7 @@
       "views": 572,
       "likes": 17,
       "comments": 0,
-      "outlier_multiplier": 0.56
+      "outlier_multiplier": 0.57
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Cookiecutter_shark",
@@ -1319,7 +1319,7 @@
       "views": 1000,
       "likes": 25,
       "comments": 0,
-      "outlier_multiplier": 0.98
+      "outlier_multiplier": 0.99
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
@@ -2310,7 +2310,7 @@
       "views": 1182,
       "likes": 26,
       "comments": 0,
-      "outlier_multiplier": 1.16
+      "outlier_multiplier": 1.17
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
@@ -2413,7 +2413,7 @@
       "views": 1577,
       "likes": 27,
       "comments": 0,
-      "outlier_multiplier": 1.55
+      "outlier_multiplier": 1.56
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Emerald_cockroach_wasp",
@@ -2516,7 +2516,7 @@
       "views": 1101,
       "likes": 10,
       "comments": 0,
-      "outlier_multiplier": 1.08
+      "outlier_multiplier": 1.09
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hagfish",
@@ -2722,7 +2722,7 @@
       "views": 1082,
       "likes": 20,
       "comments": 1,
-      "outlier_multiplier": 1.06
+      "outlier_multiplier": 1.07
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Star-nosed_mole",
@@ -2923,7 +2923,7 @@
       "views": 533,
       "likes": 6,
       "comments": 0,
-      "outlier_multiplier": 0.52
+      "outlier_multiplier": 0.53
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Portuguese_man_o'_war",
@@ -3129,7 +3129,7 @@
       "views": 1264,
       "likes": 20,
       "comments": 0,
-      "outlier_multiplier": 1.24
+      "outlier_multiplier": 1.25
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Coelacanth",
@@ -3644,7 +3644,7 @@
       "views": 1598,
       "likes": 35,
       "comments": 0,
-      "outlier_multiplier": 1.57
+      "outlier_multiplier": 1.58
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Snow_leopard",
@@ -5287,7 +5287,7 @@
       "views": 2081,
       "likes": 35,
       "comments": 0,
-      "outlier_multiplier": 2.05
+      "outlier_multiplier": 2.06
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hairworm",
@@ -5850,7 +5850,7 @@
       "views": 1474,
       "likes": 26,
       "comments": 0,
-      "outlier_multiplier": 1.45
+      "outlier_multiplier": 1.46
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Polar_bear",
@@ -6056,7 +6056,7 @@
       "views": 1009,
       "likes": 21,
       "comments": 0,
-      "outlier_multiplier": 0.99
+      "outlier_multiplier": 1.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Dragonfly",
@@ -6262,7 +6262,7 @@
       "views": 462,
       "likes": 4,
       "comments": 0,
-      "outlier_multiplier": 0.45
+      "outlier_multiplier": 0.46
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Vampire_bat",
@@ -6468,7 +6468,7 @@
       "views": 492,
       "likes": 11,
       "comments": 0,
-      "outlier_multiplier": 0.48
+      "outlier_multiplier": 0.49
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Horseshoe_crab",
@@ -6674,7 +6674,7 @@
       "views": 744,
       "likes": 6,
       "comments": 0,
-      "outlier_multiplier": 0.73
+      "outlier_multiplier": 0.74
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Gerenuk",
@@ -6928,7 +6928,7 @@
       "views": 1029,
       "likes": 16,
       "comments": 0,
-      "outlier_multiplier": 1.01
+      "outlier_multiplier": 1.02
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Great_white_shark",
@@ -7031,7 +7031,7 @@
       "views": 1009,
       "likes": 13,
       "comments": 0,
-      "outlier_multiplier": 0.99
+      "outlier_multiplier": 1.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Sydney_funnel-web_spider",
@@ -7234,10 +7234,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/sfbICc7hrPg",
     "youtube_stats": {
-      "views": 1092,
+      "views": 1093,
       "likes": 13,
       "comments": 0,
-      "outlier_multiplier": 1.07
+      "outlier_multiplier": 1.08
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
@@ -7441,7 +7441,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Q0yA_Wf44gY",
     "youtube_stats": {
-      "views": 210,
+      "views": 213,
       "likes": 1,
       "comments": 0,
       "outlier_multiplier": 0.21
@@ -7545,10 +7545,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/EtpPO-gzm8M",
     "youtube_stats": {
-      "views": 939,
-      "likes": 6,
+      "views": 1006,
+      "likes": 8,
       "comments": 0,
-      "outlier_multiplier": 0.92
+      "outlier_multiplier": 0.99
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
@@ -7649,10 +7649,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/NtEPqEuv3gw",
     "youtube_stats": {
-      "views": 1033,
+      "views": 1043,
       "likes": 24,
       "comments": 0,
-      "outlier_multiplier": 1.02
+      "outlier_multiplier": 1.03
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Cassowary",
@@ -7753,10 +7753,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/eB3oHGDc0x0",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 626,
+      "likes": 22,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.62
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Orca",
@@ -7859,7 +7859,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Sacculina",
