@@ -7193,7 +7193,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/SLYGvArUv7M",
     "youtube_stats": {
-      "views": 1048,
+      "views": 1049,
       "likes": 11,
       "comments": 0,
       "outlier_multiplier": 1.04
@@ -7505,10 +7505,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/NtEPqEuv3gw",
     "youtube_stats": {
-      "views": 1077,
+      "views": 1084,
       "likes": 24,
       "comments": 0,
-      "outlier_multiplier": 1.06
+      "outlier_multiplier": 1.07
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Cassowary",
@@ -7609,10 +7609,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/eB3oHGDc0x0",
     "youtube_stats": {
-      "views": 864,
+      "views": 876,
       "likes": 23,
       "comments": 0,
-      "outlier_multiplier": 0.85
+      "outlier_multiplier": 0.87
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Orca",
@@ -7713,10 +7713,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/g5QQz5mKYTU",
     "youtube_stats": {
-      "views": 883,
-      "likes": 10,
+      "views": 1013,
+      "likes": 11,
       "comments": 0,
-      "outlier_multiplier": 0.87
+      "outlier_multiplier": 1.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Sacculina",
@@ -7817,10 +7817,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Sp78xd7lEhM",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 900,
+      "likes": 8,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.89
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Leucochloridium_paradoxum",
@@ -7923,7 +7923,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
