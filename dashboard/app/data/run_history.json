@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-42725401678",
-    "github_run_number": 283,
-    "github_run_id": 42725401678,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/42725401678",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-10T00:09:30.636996Z",
-    "category": "Apex Predators & Deadly Matchups",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "Lethal Hunting Mechanics",
-        "title": "Komodo Dragon: Ambush Master!",
-        "word_count": 88,
-        "hook": "How does a colossal reptile, weighing one hundred fifty kilograms, successfully hunt fast-moving mam...",
-        "score": 9.48,
-        "critique": "This variant excels with an exceptionally strong, problem-solving hook that immediately engages the viewer in the Komodo's hunting prowess. Its narrative is tightly focused, delivering a masterclass in predatory mechanics with perfect title synergy and a seamless loop."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Unstoppable Bite Force",
-        "title": "Komodo Dragon: Crushing Power!",
-        "word_count": 96,
-        "hook": "What happens when an apex predator with unmatched power targets you? The Komodo dragon, largest exta...",
-        "score": 9.3,
-        "critique": "This script delivers a powerful, visceral hook focusing on crushing power and dominance, effectively building an immediate sense of danger. Its narrative flows smoothly, supporting a strong, organic title and a clear CTA."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Evolutionary Overkill",
-        "title": "Komodo Dragon: Pure Overkill!",
-        "word_count": 85,
-        "hook": "Imagine an evolutionary path so dominant, it creates an apex predator of unparalleled scale. The Kom...",
-        "score": 9.27,
-        "critique": "This script crafts an intriguing hook around evolutionary dominance, skillfully leveraging the 'overkill' angle throughout its tight narrative. The title perfectly encapsulates the script's focus on the Komodo dragon's unparalleled scale and power."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Apex Predator Showdown",
-        "title": "Baby Dragon's Shocking Defense!",
-        "word_count": 88,
-        "hook": "How do vulnerable young Komodo dragons survive a world where their own kind are predators? Young Kom...",
-        "score": 9.22,
-        "critique": "The hook immediately sparks curiosity about vulnerable young, using a compelling conflict within their own species. While slightly leaning into a common phrase, the narrative vividly describes a bizarre and effective survival tactic with a strong title."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Venom Immunity",
-        "title": "Baby Komodo's Gross Immunity!",
-        "word_count": 82,
-        "hook": "Can a creature develop immunity to the deadliest threats, even from its own kind? Young Komodo drago...",
-        "score": 8.75,
-        "critique": "While offering an intriguing premise about juvenile defense, the script's use of 'immunity' is a semantic stretch given the context of a physical deterrent. This slightly weakens its scientific framing, despite a solid hook and pacing."
-      }
-    ],
-    "winning_script": {
-      "title": "Komodo Dragon: Ambush Master!",
-      "text": "How does a colossal reptile, weighing one hundred fifty kilograms, successfully hunt fast-moving mammals? The Komodo dragon employs lethal hunting mechanics: a patient ambush strategy. They silently stalk and lie in wait, then unleash a sudden, explosive attack. Their diet primarily consists of large mammals like Javan rusa and feral pigs, proving their ambush tactics are incredibly effective. This method isn't just for sustenance; it\u2019s a masterclass in predatory efficiency, enabling them to bring down prey many times their size. This calculated brutality ensures the Komodo dragon remains:",
-      "score": 9.48,
-      "critique": "This variant excels with an exceptionally strong, problem-solving hook that immediately engages the viewer in the Komodo's hunting prowess. Its narrative is tightly focused, delivering a masterclass in predatory mechanics with perfect title synergy and a seamless loop."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/Rrm8TjejF4U",
-    "youtube_stats": {
-      "views": 1082,
-      "likes": 30,
-      "comments": 0,
-      "outlier_multiplier": 1.07
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Komodo_dragon",
-    "music_track": "alchemists_tower.mp3",
-    "search_keywords": [
-      "komodo dragon ambush",
-      "komodo dragon stalking prey",
-      "javan rusa running",
-      "feral pig herd",
-      "dense forest undergrowth",
-      "lizard camouflaged in bush",
-      "reptile predatory strike",
-      "wildlife hunting sequence"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)"
-  },
-  {
     "id": "run-42756459521",
     "github_run_number": 284,
     "github_run_id": 42756459521,
@@ -7933,6 +7843,109 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThis parasitic flatworm transforms a land snail into a living caterpillar lure built to attract hungry birds. After a snail eats eggs left in bird droppings, microscopic larvae penetrate its gut and branch throughout its body cavity until the parasite weighs one fifth of the host.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/Sp78xd7lEhM\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "This Parasite Turns Snails Into Moving Bait \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    },
+    "llm_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "run-51886280979",
+    "github_run_number": 377,
+    "github_run_id": 51886280979,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/51886280979",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-26T03:01:28.323294Z",
+    "category": "Deep Sea & Prehistoric Survivors",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 626.31,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 4,
+        "angle": "Alien Ocean Anatomy",
+        "title": "Swarming Volcanic Superheaters",
+        "word_count": 91,
+        "hook": "Hydrothermal vent shrimp swarm directly around volcanic chimneys spewing mineral fluids hot enough t...",
+        "score": 9.65,
+        "critique": "Features an extraordinary, high-tension hook centered on shrimp swarming around 464\u00b0C lead-melting fluids without boiling alive. The 91-word script maintains relentless biomechanical pacing and terminates in a flawless seamless loop back to the opening statement."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Abyssal Zone Nightmares",
+        "title": "Water Hotter Than Lava",
+        "word_count": 91,
+        "hook": "Seafloor black smokers blast superheated mineral water directly into freezing two degree Celsius sea...",
+        "score": 9.4,
+        "critique": "The high-concept physics hook of superheated water blasting into freezing depths without boiling creates an immediate, highly effective curiosity gap. Combined with the punchy title 'Water Hotter Than Lava', it excels across all criteria, though Variant 4 edges it out slightly on direct biological shock value."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Deep Trench Giants",
+        "title": "Volcanic Ocean Giant Clams",
+        "word_count": 91,
+        "hook": "Massive deep sea clams thrive directly beside scalding volcanic fissures where standard marine life ...",
+        "score": 9.1,
+        "critique": "Delivers a strong visceral hook contrasting fragile organisms with scalding volcanic fissures alongside excellent biomechanical pacing detailing endosymbiosis. The loop transition is clean and natural, though it falls just short of the extreme temperature tension in Variant 4."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Prehistoric Living Fossils",
+        "title": "Where Life First Began",
+        "word_count": 88,
+        "hook": "Primordial life on Earth likely sparked inside volcanic ocean fissures billions of years before plan...",
+        "score": 8.5,
+        "critique": "The origin-of-life perspective creates a compelling curiosity gap regarding primordial evolution and icy moons. However, its focus on broad geological history makes the hook feel more cerebral than visually shocking compared to the high-heat biological variants."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Bioluminescent Lures",
+        "title": "Pitch Black Ocean Energy",
+        "word_count": 92,
+        "hook": "Microscopic chemosynthetic bacteria generate life-sustaining organic energy in pitch black abyssal w...",
+        "score": 8.15,
+        "critique": "While scientifically sound and structured well, the opening hook reads somewhat dry and textbook-like rather than delivering an immediate visceral shock. It builds decent biomechanical context over 91 words, but lacks the high-stakes physical tension seen in top competing scripts."
+      }
+    ],
+    "winning_script": {
+      "title": "Swarming Volcanic Superheaters",
+      "text": "Hydrothermal vent shrimp swarm directly around volcanic chimneys spewing mineral fluids hot enough to melt lead. Living near active mid-ocean ridge eruptions, these crustaceans gather where water emerges from sixty degrees Celsius up to four hundred sixty-four degrees Celsius. Instead of being boiled alive, dense swarms hover in thermal boundary layers, harvesting chemosynthetic archaea that coat the mineral ore deposits. By grazing directly on bacteria fueled by volcanic magma, these specialized shrimp thrive in environments saturated with heavy metals and toxic chemicals. Their extreme survival around abyssal black smokers explains why:",
+      "score": 9.65,
+      "critique": "Features an extraordinary, high-tension hook centered on shrimp swarming around 464\u00b0C lead-melting fluids without boiling alive. The 91-word script maintains relentless biomechanical pacing and terminates in a flawless seamless loop back to the opening statement."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/DNcERaFLxRw",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+    "music_track": "slowed_dark_cello.mp3",
+    "search_keywords": [
+      "hydrothermal vent shrimp swarm",
+      "black smoker chimney close-up",
+      "volcanic ocean water fluid",
+      "deep sea crustacean macro",
+      "abyssal ocean floor rocks",
+      "underwater geothermal vent",
+      "mid-ocean ridge fauna",
+      "mineral deposit seabed"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)",
+    "social_posts": {
+      "x_post": "Hydrothermal vent shrimp swarm directly around volcanic chimneys spewing mineral fluids hot enough to melt lead.\n\nLiving near active mid-ocean ridge eruptions, these crustaceans gather where water emerges from sixty degrees Celsius up to four hundred sixty-four degrees Celsius.\n\n",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nHydrothermal vent shrimp swarm directly around volcanic chimneys spewing mineral fluids hot enough to melt lead. Living near active mid-ocean ridge eruptions, these crustaceans gather where water emerges from sixty degrees Celsius up to four hundred sixty-four degrees Celsius.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/DNcERaFLxRw\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Swarming Volcanic Superheaters \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
