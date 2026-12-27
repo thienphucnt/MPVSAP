@@ -6360,7 +6360,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/yEb7b7UdXyE",
     "youtube_stats": {
-      "views": 1350,
+      "views": 1351,
       "likes": 14,
       "comments": 0,
       "outlier_multiplier": 1.33
@@ -7235,10 +7235,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/NtEPqEuv3gw",
     "youtube_stats": {
-      "views": 1112,
+      "views": 1114,
       "likes": 25,
       "comments": 0,
-      "outlier_multiplier": 1.09
+      "outlier_multiplier": 1.1
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Cassowary",
@@ -7443,10 +7443,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/g5QQz5mKYTU",
     "youtube_stats": {
-      "views": 1028,
+      "views": 1032,
       "likes": 11,
       "comments": 0,
-      "outlier_multiplier": 1.01
+      "outlier_multiplier": 1.02
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Sacculina",
@@ -7651,10 +7651,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/DNcERaFLxRw",
     "youtube_stats": {
-      "views": 329,
+      "views": 333,
       "likes": 6,
       "comments": 0,
-      "outlier_multiplier": 0.32
+      "outlier_multiplier": 0.33
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
@@ -7755,10 +7755,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/0PiJS6jV8Xc",
     "youtube_stats": {
-      "views": 222,
+      "views": 305,
       "likes": 7,
       "comments": 0,
-      "outlier_multiplier": 0.22
+      "outlier_multiplier": 0.3
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Giant_tube_worm",
@@ -7859,10 +7859,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/ezmFndYx0_c",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 629,
+      "likes": 12,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.62
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Peacock_mantis_shrimp",
@@ -7903,7 +7903,7 @@
     "workflow_type": "WEEKLY_LONGFORM",
     "timestamp": "2026-12-27T05:11:46.131535Z",
     "category": "Bizarre Biological Superpowers",
-    "status": "SUCCESS",
+    "status": "FAILED",
     "generation_mode": "LONGFORM_COMPILATION",
     "daily_volume": 1,
     "render_time_seconds": 578.51,
@@ -7913,13 +7913,9 @@
       "title": "Secrets of the Immortal Jellyfish and Its Ocean World",
       "text": "The tiny immortal jellyfish, Turritopsis dohrnii, possesses a groundbreaking biological adaptation that defies the traditional boundaries of aging. Found globally in temperate and tropical marine waters, this microscopic medusa begins its life cycle as a free-swimming planula before settling into a branching colony of bottom-dwelling polyps. Unlike typical hydrozoans that follow a strict one-way developmental path, this resilient species can completely reverse its life stage when confronted with physical stress, environmental trauma, or senescence. By utilizing cellular transdifferentiation, every single specialized cell transforms entirely, which explains how:"
     },
-    "youtube_url": "https://www.youtube.com/watch?v=2EsDOkJnfu4",
-    "youtube_stats": {
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    "error_traceback": null,
+    "youtube_url": null,
+    "youtube_stats": null,
+    "error_traceback": "Video automatically detected as removed via oEmbed audit.",
     "source_url": "https://en.wikipedia.org/wiki/Immortal_jellyfish",
     "music_track": "slowed_reverb_void.mp3",
     "search_keywords": [
