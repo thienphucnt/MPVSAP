@@ -2494,5 +2494,22 @@
     "timestamp": "2026-12-27T02:31:39.659423Z",
     "youtube_video_id": "ezmFndYx0_c",
     "is_long": false
+  },
+  {
+    "category": "superpowers",
+    "title": "Secrets of the Immortal Jellyfish and Its Ocean World",
+    "topic": "Life cycle and regeneration",
+    "timestamp": "2026-12-27T05:11:46.127349Z",
+    "youtube_video_id": "2EsDOkJnfu4",
+    "is_long": true,
+    "sub_topics": [
+      "Life cycle and regeneration",
+      "Cellular regression process",
+      "Transdifferentiation mechanics",
+      "Ecological mortality factors",
+      "Medusa physical anatomy",
+      "Tentacle growth and feeding",
+      "Taxonomic history and reclassification"
+    ]
   }
 ]
