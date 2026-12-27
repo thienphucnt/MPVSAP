@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-42907854700",
-    "github_run_number": 285,
-    "github_run_id": 42907854700,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/42907854700",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-10T21:47:38.708060Z",
-    "category": "Apex Predators & Deadly Matchups",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "5-Evolutionary Overkill",
-        "title": "Bizarre Birth Canal",
-        "word_count": 83,
-        "hook": "Prepare for one of nature's most bizarre biological mechanisms! Female spotted hyenas possess a pseu...",
-        "score": 9.92,
-        "critique": "This variant presents the most shocking and unique biological detail, ensuring an incredibly strong, visceral hook that instantly grabs attention. Its narrative masterfully explains the bizarre pseudo-penis and its perilous implications for birth, leaving viewers with a profound evolutionary puzzle."
-      },
-      {
-        "variant_id": 4,
-        "angle": "4-Venom Immunity",
-        "title": "Gut of Steel",
-        "word_count": 86,
-        "hook": "This animal's stomach defies conventional biology, processing what other carnivores leave behind! Th...",
-        "score": 9.83,
-        "critique": "With an outstanding title and a hook that immediately challenges biological norms, this variant excels at creating a strong curiosity gap. The narrative tightly focuses on the hyena's 'gut of steel' and its unparalleled ability to process decaying matter, making it a compelling showcase of extreme adaptation."
-      },
-      {
-        "variant_id": 3,
-        "angle": "3-Lethal Hunting Mechanics",
-        "title": "Bone Crusher Jaws",
-        "word_count": 96,
-        "hook": "Behold the brutal efficiency of the spotted hyena's killing machine! This top African carnivore poss...",
-        "score": 9.77,
-        "critique": "This variant features a powerful, visceral hook centered on the hyena's formidable dentition and digestive capabilities. The script expertly escalates through the hunting and processing mechanics, demonstrating impressive biological efficiency with a strong, action-oriented title."
-      },
-      {
-        "variant_id": 1,
-        "angle": "1-Stealth Ambush Tactics",
-        "title": "Herd Breaker Tactics",
-        "word_count": 94,
-        "hook": "Witness the cunning strategy behind Africa's most successful hunter. Spotted hyenas don't just charg...",
-        "score": 9.68,
-        "critique": "This variant delivers a strong, strategic hook, effectively portraying hyenas as intelligent, tactical hunters. Its narrative flows compellingly, detailing their precise herd infiltration and chase mechanics, making for an engaging and well-paced opener."
-      },
-      {
-        "variant_id": 2,
-        "angle": "2-Apex Predator Showdown",
-        "title": "Matriarchs of the Savanna",
-        "word_count": 85,
-        "hook": "Feast your eyes on the true rulers of the savanna night: the spotted hyena clan. These matriarchal s...",
-        "score": 9.57,
-        "critique": "While the 'Matriarchs' angle provides a good focus on social structure, its initial hook is slightly less visceral compared to other variants. The script offers solid information on clan cooperation and dominance, though the 'advanced numeracy' claim might be slightly ambitious for a quick opener."
-      }
-    ],
-    "winning_script": {
-      "title": "Bizarre Birth Canal",
-      "text": "Prepare for one of nature's most bizarre biological mechanisms! Female spotted hyenas possess a pseudo-penis, a truly unique anatomical feature among all placental mammals. Not only do they lack an external vaginal opening, but this elongated clitoris is the sole conduit for mating AND giving birth. This means every birth is a perilous ordeal, a tight squeeze through an unforgiving channel, often leading to high cub mortality. It\u2019s an evolutionary puzzle, an extreme adaptation that seems almost counterproductive, leaving biologists to ponder why:",
-      "score": 9.92,
-      "critique": "This variant presents the most shocking and unique biological detail, ensuring an incredibly strong, visceral hook that instantly grabs attention. Its narrative masterfully explains the bizarre pseudo-penis and its perilous implications for birth, leaving viewers with a profound evolutionary puzzle."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/BVT7pQvHbpI",
-    "youtube_stats": {
-      "views": 401,
-      "likes": 11,
-      "comments": 0,
-      "outlier_multiplier": 0.39
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Spotted_hyena",
-    "music_track": "dark_history_lofi.mp3",
-    "search_keywords": [
-      "female hyena pseudo-penis",
-      "hyena cub birth",
-      "unique mammalian anatomy",
-      "scientific illustration genitals",
-      "african savanna wild",
-      "bizarre animal adaptation",
-      "hyena interaction close",
-      "evolutionary mystery nature"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)"
-  },
-  {
     "id": "run-42947340689",
     "github_run_number": 286,
     "github_run_id": 42947340689,
@@ -7961,6 +7871,109 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThis nine foot ocean worm survives its entire adult life without a stomach or mouth. The giant tubeworm Riftia pachyptila possesses zero digestive organs, relying completely on internal chemotrophic bacteria to convert poisonous hydrogen sulfide into essential cellular fuel.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/0PiJS6jV8Xc\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Animal With No Stomach \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    },
+    "llm_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "run-52043767854",
+    "github_run_number": 379,
+    "github_run_id": 52043767854,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/52043767854",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-27T02:31:39.667267Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 529.4,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Sonic & Thermal Weapons",
+        "title": "The Underwater Sledgehammer",
+        "word_count": 85,
+        "hook": "This six inch peacock mantis shrimp strikes prey with the mechanical power of an explosive weapon. C...",
+        "score": 8.85,
+        "critique": "Variant #1 delivers the best overall balance of hook strength, tight 85-word biomechanical pacing, clean AI-free prose, and a punchy organic title ('The Underwater Sledgehammer') that seamlessly loops back via 'showing why:'. Although it misses its stated sonic/thermal cavitation angle and uses slightly vague phrasing with 'layered five times as thick', it outperforms every competitor on overall audio flow and execution."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Cellular Regeneration",
+        "title": "Nature's Indestructible Weapon",
+        "word_count": 89,
+        "hook": "The peacock mantis shrimp survives thousands of high velocity impacts without destroying its own bod...",
+        "score": 8.52,
+        "critique": "Variant #2 boasts the highest technical precision by accurately breaking down the calcium, phosphate, carbon, and magnesium gradients, paired with the cleanest grammatical loop transition ('to understand how:') in the entire batch. It places just behind #1 because its mid-script chemistry phrasing feels slightly textbook-dense for retention, its title ('Nature's Indestructible Weapon') leans mildly clich\u00e9, and it ignores its cellular regeneration angle."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Extreme Survival Limits",
+        "title": "The Glass Shattering Predator",
+        "word_count": 81,
+        "hook": "This three to eighteen centimeter peacock mantis shrimp earns the brutal nickname thumb splitter. Ar...",
+        "score": 8.24,
+        "critique": "Variant #3 opens with the most visceral hook ('thumb splitter') and features a sharp, clickable title ('The Glass Shattering Predator') that escalates naturally into real-world tank destruction. It drops to third place due to a grammatically clunky loop CTA ('predator where: This three to eighteen centimeter...') and slight factual exaggeration regarding 'effortlessly pulverized' reinforced glass and exoskeleton claims."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Physics-Defying Anatomy",
+        "title": "The Eye That Sees Invisible Light",
+        "word_count": 85,
+        "hook": "The peacock mantis shrimp sees a vibrant hidden universe completely invisible to human eyes. Possess...",
+        "score": 7.96,
+        "critique": "Variant #4 stands out with the most compelling title ('The Eye That Sees Invisible Light') and a refreshing pivot away from the dactyl club, accurately covering photoreceptors, polarized light, and optical storage replication with a smooth loop. It ranks fourth because of noticeable word repetition ('visual' three times, 'optical' and 'engineers' twice) and mild AI-style phrasing like 'vibrant hidden universe' and 'hyper advanced' vision."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Evolutionary Cheat Codes",
+        "title": "Stronger Than Living Bone",
+        "word_count": 85,
+        "hook": "Evolution equipped the peacock mantis shrimp with organic armor that outclasses mammalian bone. Nati...",
+        "score": 7.38,
+        "critique": "Variant #5 offers accurate biology, a solid title ('Stronger Than Living Bone'), and a functional loop, while avoiding fabricated science or opening grammar errors. It places last because it relies most heavily on generic AI tropes ('Evolution equipped...', 'Nature perfected...'), stalls pacing with an encyclopedic second sentence ('Native to Indo Pacific coral reefs, Odontodactylus scyllarus...'), and repeats 'armor', 'bone', and 'impact'."
+      }
+    ],
+    "winning_script": {
+      "title": "The Underwater Sledgehammer",
+      "text": "This six inch peacock mantis shrimp strikes prey with the mechanical power of an explosive weapon. Cocking its spring loaded raptorial appendages, the stomatopod unleashes its dactyl club from an electron dense exoskeleton. The impact region contains dense hydroxyapatite crystals with a higher degree of crystallinity than bovine bone, layered five times as thick to absorb catastrophic brunt. Hardened crab shells and aquarium glass shatter instantly under the repeated stress without fracturing the shrimp's own weapon. This unstoppable underwater hammer obliterates armored prey, showing why:",
+      "score": 8.85,
+      "critique": "Variant #1 delivers the best overall balance of hook strength, tight 85-word biomechanical pacing, clean AI-free prose, and a punchy organic title ('The Underwater Sledgehammer') that seamlessly loops back via 'showing why:'. Although it misses its stated sonic/thermal cavitation angle and uses slightly vague phrasing with 'layered five times as thick', it outperforms every competitor on overall audio flow and execution."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/ezmFndYx0_c",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Peacock_mantis_shrimp",
+    "music_track": "cosmic_dark_techno.mp3",
+    "search_keywords": [
+      "peacock mantis shrimp underwater",
+      "mantis shrimp club macro",
+      "coral reef predator hunting",
+      "crab shell cracking underwater",
+      "macro view stomatopod appendage",
+      "tropical seabed ocean floor",
+      "colorful marine crustacean macro",
+      "underwater strike slow motion"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "This six inch peacock mantis shrimp strikes prey with the mechanical power of an explosive weapon.\n\nCocking its spring loaded raptorial appendages, the stomatopod unleashes its dactyl club from an electron dense exoskeleton.\n\nWatch the 35s breakdown: https://www.youtube.com/short",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThis six inch peacock mantis shrimp strikes prey with the mechanical power of an explosive weapon. Cocking its spring loaded raptorial appendages, the stomatopod unleashes its dactyl club from an electron dense exoskeleton.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/ezmFndYx0_c\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Underwater Sledgehammer \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
