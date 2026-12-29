@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-43317326455",
-    "github_run_number": 289,
-    "github_run_id": 43317326455,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/43317326455",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-12T22:14:34.164964Z",
-    "category": "Deep Sea & Prehistoric Survivors",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 3,
-        "angle": "Crushing Pressure Adaptations",
-        "title": "How This Eel Laughs at Crushing Depths!",
-        "word_count": 84,
-        "hook": "Imagine surviving depths where immense pressure crushes nearly everything. The deep-sea pelican eel,...",
-        "score": 9.65,
-        "critique": "With a compelling hook that immediately sets a dramatic scene of extreme pressure, this script expertly showcases the eel's specialized adaptations for deep-sea survival. The title is particularly strong and synergistic, enhancing its overall impact."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Mass Extinction Survivors",
-        "title": "Deep-Sea Eel: Master of Survival!",
-        "word_count": 91,
-        "hook": "How does a fragile deep-sea creature persist through eons of environmental change? The pelican eel t...",
-        "score": 9.55,
-        "critique": "This variant excels by directly engaging with its 'Mass Extinction Survivors' angle through a strong hook and effectively linking the eel's unique anatomy to its long-term persistence in harsh environments. The title and CTA powerfully reinforce the theme of enduring survival."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Alien Ocean Anatomy",
-        "title": "Ocean's Gulper: Jaw-Dropping!",
-        "word_count": 97,
-        "hook": "What if a creature's mouth was bigger than its entire body? The pelican eel, Eurypharynx pelecanoide...",
-        "score": 9.45,
-        "critique": "A visually striking hook and detailed anatomical explanation make this variant highly engaging, effectively framing the pelican eel as a biological anomaly. Its precise description of the jaw's 'dual-mode morphing mechanism' provides excellent biomechanical depth."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Prehistoric Living Fossils",
-        "title": "Ancient Hunter of the Abyss!",
-        "word_count": 87,
-        "hook": "How does a lineage maintain its deep-sea dominance with such an odd design? The pelican eel, Eurypha...",
-        "score": 9.05,
-        "critique": "This variant effectively grounds the eel in an evolutionary context, highlighting its ancient lineage and unique physiological adaptations for buoyancy. While strong on scientific detail, its opening hook is slightly less visceral compared to competitors."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Bioluminescent Lures",
-        "title": "The Deep Sea's Gaping Ambush!",
-        "word_count": 87,
-        "hook": "What if your predator's mouth was its only weapon, a massive, unfolding trap? The pelican eel\u2019s jaw ...",
-        "score": 0.0,
-        "critique": "This variant unfortunately fails to address the specified angle of 'Bioluminescent Lures' and contains a factual inaccuracy by stating the mouth is the eel's 'only weapon,' leading to an immediate penalty."
-      }
-    ],
-    "winning_script": {
-      "title": "How This Eel Laughs at Crushing Depths!",
-      "text": "Imagine surviving depths where immense pressure crushes nearly everything. The deep-sea pelican eel, Eurypharynx pelecanoides, thrives in this hostile environment. While fragile and easily damaged when recovered from the deep, its body has astonishing internal adaptations. Instead of a swim bladder, this eel possesses an aglomerular kidney. This specialized organ maintains a gelatinous substance filling lymphatic spaces around its vertebrae, a mechanism hypothesized to function similarly to a swim bladder. It allows the pelican eel to navigate and survive crushing deep-sea pressures, proving that:",
-      "score": 9.65,
-      "critique": "With a compelling hook that immediately sets a dramatic scene of extreme pressure, this script expertly showcases the eel's specialized adaptations for deep-sea survival. The title is particularly strong and synergistic, enhancing its overall impact."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/5pohzptcDmo",
-    "youtube_stats": {
-      "views": 698,
-      "likes": 21,
-      "comments": 0,
-      "outlier_multiplier": 0.69
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Pelican_eel",
-    "music_track": "slowed_dark_cello.mp3",
-    "search_keywords": [
-      "deep sea pressure",
-      "abyssal environment life",
-      "deep sea fish swimming",
-      "extreme ocean depths",
-      "marine creature adaptations",
-      "gelatinous animal deep",
-      "eel survival deep",
-      "ocean floor darkness"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)"
-  },
-  {
     "id": "run-43358117607",
     "github_run_number": 290,
     "github_run_id": 43358117607,
@@ -7972,6 +7882,109 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThis stocky ocean predator can invade freshwater systems eleven hundred kilometers inland. While most marine relatives suffer lethal osmotic collapse in rivers, the bull shark uses specialized osmoregulation to thrive in both salt and fresh water.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/l57SFt6BBFM\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Ocean Monster Hiding In Rivers \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    },
+    "llm_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "run-52417861236",
+    "github_run_number": 382,
+    "github_run_id": 52417861236,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/52417861236",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-29T00:43:13.196509Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 317.88,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Biochemical Mind Control",
+        "title": "This Parasite Erases a Rat's Fear of Cats",
+        "word_count": 83,
+        "hook": "This microscopic parasite rewires rodent brains to strip away their fear of predators. Toxoplasma go...",
+        "score": 9.42,
+        "critique": "Variant #1 delivers the sharpest organic title, a visceral declarative 0-3s hook, and the tightest 83-word escalation from cat-only reproduction to epigenetic neuron remodeling and predation. Free of AI tropes and capped by a seamless loop, it edges out Variant #5 for #1 overall by maintaining relentless narrative momentum without mid-script hedging."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Neural Host Hijacking",
+        "title": "Could This Cat Parasite Alter Human Brains?",
+        "word_count": 91,
+        "hook": "Could a parasite known for hijacking rodent brains also subtly alter the human mind? Toxoplasma gond...",
+        "score": 9.16,
+        "critique": "Variant #5 features the most seamless question-to-hook loop CTA of the tournament, strong title synergy, and responsible nuance referencing debated human links and the 2016 findings. It finishes a close second behind Variant #1 because slight word repetition and hedgy phrasing near the end slightly temper its retention escalation."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Parasitic Body Snatchers",
+        "title": "Half of Humanity May Carry This Cat Parasite",
+        "word_count": 84,
+        "hook": "Up to fifty percent of humans worldwide may have been exposed to a parasite dependent on cats. Toxop...",
+        "score": 8.18,
+        "critique": "Variant #3 pairs a highly clickable broad-appeal title with a compelling global exposure statistic that grabs immediate curiosity. It places third overall because dry phrasing around Ethiopian seroprevalence, consecutive 'though' clauses, and a slightly tropish 'leaving biologists stunned' handoff soften its pacing compared to #1 and #5."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Chemical Warfare",
+        "title": "The Protein Cocktail Hijacking Host Immunity",
+        "word_count": 87,
+        "hook": "This microscopic parasite sabotages host immune responses with specialized payloads of invasion prot...",
+        "score": 7.94,
+        "critique": "Variant #2 presents a factually accurate immune-evasion angle with a smooth loop transition, avoiding tropes and clickbait phrasing. However, repetitive jargon around invasion proteins and effectors alongside a clinical detour into flu-like symptoms slows retention, placing it fourth behind Variant #3's broader hook appeal."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Venomous Precision",
+        "title": "This Parasite Targets Cats With Precision",
+        "word_count": 89,
+        "hook": "This microscopic parasite executes a targeted survival strategy aimed squarely at one predator famil...",
+        "score": 7.58,
+        "critique": "Variant #4 smoothly bridges molecular effectors and rodent behavioral changes into a clean loop with solid scientific accuracy. It ranks fifth due to an abstract opening hook ('targeted survival strategy'), a less compelling title, and a forced 'rather than relying on deadly venom' pivot that feels tacked on."
+      }
+    ],
+    "winning_script": {
+      "title": "This Parasite Erases a Rat's Fear of Cats",
+      "text": "This microscopic parasite rewires rodent brains to strip away their fear of predators. Toxoplasma gondii infects virtually all warm-blooded animals, yet it only reproduces sexually inside members of the cat family. To reach its definitive host, the parasite drives epigenetic remodeling inside neurons governing rodent behavior. Infected rats show decreased aversion to cat urine, while mice display lower general anxiety, increased exploration, and lost predator aversion. Reckless rodents fail to avoid cat habitats and become easy prey, exposing a ruthless evolutionary trap where:",
+      "score": 9.42,
+      "critique": "Variant #1 delivers the sharpest organic title, a visceral declarative 0-3s hook, and the tightest 83-word escalation from cat-only reproduction to epigenetic neuron remodeling and predation. Free of AI tropes and capped by a seamless loop, it edges out Variant #5 for #1 overall by maintaining relentless narrative momentum without mid-script hedging."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/kmzpfKWbnK4",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Toxoplasma_gondii",
+    "music_track": "tech_house_pulse.mp3",
+    "search_keywords": [
+      "rat sniffing forest floor",
+      "wild mouse close up",
+      "feral cat stalking prey",
+      "cat eyes predator macro",
+      "rodent running tall grass",
+      "microscope parasite cells",
+      "lynx hunting wild habitat",
+      "brain neuron microscopy"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "This microscopic parasite rewires rodent brains to strip away their fear of predators.\n\nToxoplasma gondii infects virtually all warm-blooded animals, yet it only reproduces sexually inside members of the cat family.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/kmzpfKW",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThis microscopic parasite rewires rodent brains to strip away their fear of predators. Toxoplasma gondii infects virtually all warm-blooded animals, yet it only reproduces sexually inside members of the cat family.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/kmzpfKWbnK4\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "This Parasite Erases a Rat's Fear of Cats \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
