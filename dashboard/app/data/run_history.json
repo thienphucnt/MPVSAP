@@ -2764,10 +2764,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Q_PU7LoGXx4",
     "youtube_stats": {
-      "views": 1046,
+      "views": 1048,
       "likes": 25,
       "comments": 0,
-      "outlier_multiplier": 1.02
+      "outlier_multiplier": 1.03
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Shrike",
@@ -7662,10 +7662,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/x9B-qFy3Deo",
     "youtube_stats": {
-      "views": 227,
+      "views": 233,
       "likes": 2,
       "comments": 0,
-      "outlier_multiplier": 0.22
+      "outlier_multiplier": 0.23
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Electric_eel",
@@ -7766,10 +7766,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/l57SFt6BBFM",
     "youtube_stats": {
-      "views": 915,
-      "likes": 23,
+      "views": 953,
+      "likes": 29,
       "comments": 0,
-      "outlier_multiplier": 0.9
+      "outlier_multiplier": 0.93
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Bull_shark",
@@ -7870,10 +7870,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/kmzpfKWbnK4",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 555,
+      "likes": 21,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.54
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Toxoplasma_gondii",
@@ -7976,7 +7976,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hairworm",
