@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-43514485434",
-    "github_run_number": 291,
-    "github_run_id": 43514485434,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/43514485434",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-13T21:57:28.680829Z",
-    "category": "Bizarre Biological Superpowers",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "Biological Immortality",
-        "title": "Colony That Lives Forever?",
-        "word_count": 85,
-        "hook": "Can a single biological entity exist for decades, a superorganism defying individual mortality? Leaf...",
-        "score": 9.65,
-        "critique": "This is the strongest variant, offering a deeply philosophical and awe-inspiring concept of collective biological immortality. Its opening hook is outstanding, and the narrative powerfully conveys the scale and persistence of the colony as a superorganism."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Cellular Regeneration",
-        "title": "Living Armor: Ant's Secret Shield!",
-        "word_count": 96,
-        "hook": "Imagine an animal constantly regenerating its own armor, piece by microscopic piece. Leafcutter ants...",
-        "score": 9.45,
-        "critique": "This variant presents a unique and fascinating biological angle with a highly imaginative and engaging hook. The narrative is concise, scientifically accurate, and perfectly aligned with its punchy title, making it a very strong contender."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Microscopic Titans",
-        "title": "Tiny Ant, MONSTER Power!",
-        "word_count": 95,
-        "hook": "How can an insect barely a centimeter long exert the force of a miniature wrecking ball? Leafcutter ...",
-        "score": 9.35,
-        "critique": "A compelling script that effectively uses statistics to highlight the leafcutter ant's incredible strength, creating immediate 'wow' factor. Its hook is powerful and direct, perfectly setting up the narrative of a 'Microscopic Titan'."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Extreme Survival Limits",
-        "title": "Queen Ant's Brutal Quest!",
-        "word_count": 91,
-        "hook": "A single queen faces astronomical odds to found an empire, with almost ninety-eight percent failure....",
-        "score": 9.25,
-        "critique": "This variant crafts a dramatic, high-stakes story of survival, immediately drawing the viewer into the queen's challenging quest to establish a colony. The emotional narrative and shocking failure rate provide a strong curiosity gap and excellent retention."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Sonic & Thermal Weapons",
-        "title": "Ant's Hidden Blade!",
-        "word_count": 87,
-        "hook": "What weapon allows a tiny ant to dominate its dense tropical habitat, both constructing and defendin...",
-        "score": 8.6,
-        "critique": "While the script accurately describes the formidable mandibles, it fundamentally misaligns with its stated angle of 'Sonic & Thermal Weapons,' failing to deliver on the implied advanced defense mechanisms. This conceptual mismatch and the less visceral hook slightly reduce its overall impact compared to others."
-      }
-    ],
-    "winning_script": {
-      "title": "Colony That Lives Forever?",
-      "text": "Can a single biological entity exist for decades, a superorganism defying individual mortality? Leafcutter ant colonies, among Earth's largest animal societies, achieve this near-immortality. A queen stores three hundred million sperm, continuously producing millions of individuals, allowing the colony to persist. Their central underground mound can swell over thirty meters across, spanning hundreds of square meters, housing three point five five million ants. While individuals perish, the colony endures, a self-sustaining, long-lived biological machine. This vast, coordinated network demonstrates a form of collective longevity where:",
-      "score": 9.65,
-      "critique": "This is the strongest variant, offering a deeply philosophical and awe-inspiring concept of collective biological immortality. Its opening hook is outstanding, and the narrative powerfully conveys the scale and persistence of the colony as a superorganism."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/wjguDaPEt94",
-    "youtube_stats": {
-      "views": 164,
-      "likes": 3,
-      "comments": 0,
-      "outlier_multiplier": 0.16
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Leafcutter_ant",
-    "music_track": "cosmic_dark_techno.mp3",
-    "search_keywords": [
-      "massive ant colony",
-      "aerial view ant nest",
-      "underground ant tunnels",
-      "ant queen close up",
-      "millions of ants working",
-      "fungus garden deep nest",
-      "complex ant society",
-      "long-lived colony"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)"
-  },
-  {
     "id": "run-43549053741",
     "github_run_number": 292,
     "github_run_id": 43549053741,
@@ -8000,6 +7910,109 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThis parasite forces crickets to drown themselves and still escapes if a predator eats its host. Paragordius tricuspidatus belongs to Nematomorpha, a phylum of worms with about three hundred fifty-one known freshwater species.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/00_LvYz5MfE\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Worm That Escapes From Inside Predators \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    },
+    "llm_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "run-52623870193",
+    "github_run_number": 384,
+    "github_run_id": 52623870193,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/52623870193",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-29T22:12:07.572287Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 294.45,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 5,
+        "angle": "Neural Host Hijacking",
+        "title": "Nerve Controlled Rings Hide Deadly Venom",
+        "word_count": 86,
+        "hook": "Specialized muscles under direct neural control turn this docile reef octopus into a flashing warnin...",
+        "score": 9.28,
+        "critique": "Variant #5 wins the tournament by delivering the tightest biomechanical escalation from start to finish, unpacking the exact neural muscle-switch mechanism with zero encyclopedic tangents and looping seamlessly via 'revealing how' back to its opening hook. Only minor polish issues\u2014a missing hyphen in the title and the slightly redundant phrase 'tetrodotoxin neurotoxin'\u2014keep it from a near-perfect score."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Chemical Warfare",
+        "title": "Why Bright Blue Rings Scream Do Not Touch",
+        "word_count": 89,
+        "hook": "Yellow skin erupts with blazing iridescent blue warnings whenever this venomous reef octopus prepare...",
+        "score": 8.64,
+        "critique": "Boasting arguably the strongest title and an explosive opening visual alongside a seamless 'explaining why' loop, Variant #4 earns a clear second place with rich iridophore and chromatophore detail. It falls just short of the winner because its final sentence pivots abruptly into dry taxonomy trivia, muddies the 1929 genus description timing, and implies the rings flash before provocation."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Lethal Neurotoxin Cocktail",
+        "title": "This Tiny Octopus Carries Fatal Neurotoxin",
+        "word_count": 92,
+        "hook": "This five to eight inch octopus hides inside rocky crevices while ranking among the most venomous an...",
+        "score": 7.92,
+        "critique": "Strong organic title and vivid mid-script imagery of blazing blue rings warning careless hands give Variant #1 solid third-place appeal. However, it stalls on an encyclopedic second sentence, includes slightly clumsy phrasing ('provocation turns this miniature animal dangerously venomous' and 'stays lethal for two to three years'), and settles for a slightly stiff loop back into the opening line."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Venomous Precision",
+        "title": "The Five Inch Octopus Built For Ambush",
+        "word_count": 88,
+        "hook": "This twelve to twenty centimeter hunter squeezes into tiny reef crevices before turning warning colo...",
+        "score": 7.25,
+        "critique": "An energetic, organic title and brisk action verbs help Variant #3 edge out Variant #2 in fourth place, with clean pacing inside the word-count target. It loses points for mixing imperial and metric measurements between title and hook, shifting awkwardly from singular to plural and back, diluting focus with redundant prey lists, and ending on a loose logical loop."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Zombie Behavior Manipulation",
+        "title": "How Touch Chemicals Command This Tiny Predator",
+        "word_count": 85,
+        "hook": "This venomous octopus lets touch and chemical cues command nearly every move of its two to three yea...",
+        "score": 6.45,
+        "critique": "Variant #2 maintains clean grammar, factual accuracy, and a smooth grammatical loop transition, yet finishes last because its abstract 'touch and chemical cues' hook lacks visceral urgency. The awkward 'Touch Chemicals' title, dry textbook list of behaviors, and tacked-on final sentence about warning displays keep it well behind the sharper biomechanical entries."
+      }
+    ],
+    "winning_script": {
+      "title": "Nerve Controlled Rings Hide Deadly Venom",
+      "text": "Specialized muscles under direct neural control turn this docile reef octopus into a flashing warning beacon in a third of a second. Normally, muscles contracted above each iridophore keep all fifty to sixty blue rings hidden out of sight. The moment this octopus is provoked, those upper muscles relax while muscles outside the ring contract, exposing bright blue iridescence across yellow skin. Armed with powerful tetrodotoxin neurotoxin inside a body measuring just five to eight inches, this cephalopod commands nerve switches to defend itself, revealing how:",
+      "score": 9.28,
+      "critique": "Variant #5 wins the tournament by delivering the tightest biomechanical escalation from start to finish, unpacking the exact neural muscle-switch mechanism with zero encyclopedic tangents and looping seamlessly via 'revealing how' back to its opening hook. Only minor polish issues\u2014a missing hyphen in the title and the slightly redundant phrase 'tetrodotoxin neurotoxin'\u2014keep it from a near-perfect score."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/pVC9TnJ0Yxg",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Blue-ringed_octopus",
+    "music_track": "tech_house_pulse.mp3",
+    "search_keywords": [
+      "octopus rings flashing macro",
+      "blue ringed octopus threat",
+      "cephalopod eye closeup underwater",
+      "yellow octopus dark rings",
+      "marine predator defensive posture",
+      "shallow reef octopus swimming",
+      "iridescent ocean animal skin",
+      "small octopus rocky seabed"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "Specialized muscles under direct neural control turn this docile reef octopus into a flashing warning beacon in a third of a second.\n\nNormally, muscles contracted above each iridophore keep all fifty to sixty blue rings hidden out of sight.\n\nWatch the 35s breakdown: https://www.y",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nSpecialized muscles under direct neural control turn this docile reef octopus into a flashing warning beacon in a third of a second. Normally, muscles contracted above each iridophore keep all fifty to sixty blue rings hidden out of sight.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/pVC9TnJ0Yxg\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Nerve Controlled Rings Hide Deadly Venom \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
