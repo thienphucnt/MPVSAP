@@ -5881,7 +5881,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/k84opDGGOxM",
     "youtube_stats": {
-      "views": 1032,
+      "views": 1033,
       "likes": 16,
       "comments": 0,
       "outlier_multiplier": 1.01
@@ -6190,7 +6190,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/sfbICc7hrPg",
     "youtube_stats": {
-      "views": 1098,
+      "views": 1099,
       "likes": 13,
       "comments": 0,
       "outlier_multiplier": 1.07
@@ -6605,7 +6605,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/NtEPqEuv3gw",
     "youtube_stats": {
-      "views": 1123,
+      "views": 1124,
       "likes": 25,
       "comments": 0,
       "outlier_multiplier": 1.1
@@ -7230,7 +7230,7 @@
     "youtube_url": "https://www.youtube.com/shorts/ezmFndYx0_c",
     "youtube_stats": {
       "views": 1023,
-      "likes": 11,
+      "likes": 12,
       "comments": 0,
       "outlier_multiplier": 1.0
     },
@@ -7600,7 +7600,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/kmzpfKWbnK4",
     "youtube_stats": {
-      "views": 1023,
+      "views": 1026,
       "likes": 24,
       "comments": 0,
       "outlier_multiplier": 1.0
@@ -7704,10 +7704,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/00_LvYz5MfE",
     "youtube_stats": {
-      "views": 902,
+      "views": 1011,
       "likes": 9,
       "comments": 0,
-      "outlier_multiplier": 0.88
+      "outlier_multiplier": 0.99
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hairworm",
@@ -7808,10 +7808,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/pVC9TnJ0Yxg",
     "youtube_stats": {
-      "views": 158,
-      "likes": 1,
+      "views": 144,
+      "likes": 2,
       "comments": 0,
-      "outlier_multiplier": 0.15
+      "outlier_multiplier": 0.14
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Blue-ringed_octopus",
@@ -7912,10 +7912,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/8ATXX8aGs-8",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 939,
+      "likes": 9,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.92
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Colossal_squid",
@@ -8018,7 +8018,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Giant_squid",
