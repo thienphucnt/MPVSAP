@@ -7215,7 +7215,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/0PiJS6jV8Xc",
     "youtube_stats": {
-      "views": 415,
+      "views": 417,
       "likes": 10,
       "comments": 0,
       "outlier_multiplier": 0.41
@@ -7482,7 +7482,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/x9B-qFy3Deo",
     "youtube_stats": {
-      "views": 243,
+      "views": 245,
       "likes": 2,
       "comments": 0,
       "outlier_multiplier": 0.24
@@ -7690,10 +7690,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/kmzpfKWbnK4",
     "youtube_stats": {
-      "views": 1010,
+      "views": 1023,
       "likes": 24,
       "comments": 0,
-      "outlier_multiplier": 0.99
+      "outlier_multiplier": 1.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Toxoplasma_gondii",
@@ -7794,7 +7794,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/00_LvYz5MfE",
     "youtube_stats": {
-      "views": 897,
+      "views": 902,
       "likes": 9,
       "comments": 0,
       "outlier_multiplier": 0.88
@@ -7898,10 +7898,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/pVC9TnJ0Yxg",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 158,
+      "likes": 1,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.15
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Blue-ringed_octopus",
@@ -8004,7 +8004,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Colossal_squid",
