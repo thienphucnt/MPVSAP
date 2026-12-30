@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-43638034502",
-    "github_run_number": 293,
-    "github_run_id": 43638034502,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/43638034502",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-14T20:38:04.738092Z",
-    "category": "Apex Predators & Deadly Matchups",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Apex Predator Showdown",
-        "title": "Africa's True Ruler",
-        "word_count": 86,
-        "hook": "Africa's undisputed apex predator isn't a lion or elephant, but a living fossil. Nile crocodiles, gr...",
-        "score": 9.65,
-        "critique": "This script masterfully opens by challenging conventional perceptions of African apex predators, immediately establishing the Nile crocodile's superior reign with compelling facts. Its narrative seamlessly escalates the creature's formidable attributes, making it the most balanced and impactful submission among the variants."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Unstoppable Bite Force",
-        "title": "Jaws of Absolute Zero Escape",
-        "word_count": 88,
-        "hook": "What if a creature\u2019s grip was literally impossible to loosen, even for the most powerful prey? The N...",
-        "score": 9.6,
-        "critique": "The script's hook and title are exceptionally powerful, instantly conveying the unparalleled, crushing force of the Nile crocodile's bite. It delivers a deeply compelling narrative focused on this unique strength, making it a very strong contender that just slightly lags in its open-ended CTA compared to the winner."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Lethal Hunting Mechanics",
-        "title": "The Ambush King's Fatal Trap",
-        "word_count": 80,
-        "hook": "Imagine waiting for days, even weeks, perfectly still, for one fatal opportunity. The Nile crocodile...",
-        "score": 9.5,
-        "critique": "Focusing tightly on the crocodile's ambush hunting, this variant excels in vivid, detailed description that immerses the viewer in its lethal mechanics. While highly effective, its narrower focus on a single aspect places it just behind the broader impact of the top contenders."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Evolutionary Overkill",
-        "title": "Living Tank: Africa's Ancient Dominator",
-        "word_count": 80,
-        "hook": "How has a creature remained virtually unchanged, dominating its ecosystem for millions of years? The...",
-        "score": 9.25,
-        "critique": "This variant effectively positions the Nile crocodile as an ancient, unyielding 'living tank,' highlighting its evolutionary success and physical attributes. While solid and accurate, its hook and overall impact are slightly less visceral and immediately captivating than the top-scoring scripts."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Pack Strategy Mastery",
-        "title": "The Croc's Secret Social Order",
-        "word_count": 84,
-        "hook": "Who knew some of the most dangerous reptiles exhibit complex social structures, even sharing food? N...",
-        "score": 9.1,
-        "critique": "Boasting an exceptionally intriguing hook that challenges common beliefs about crocodile social structures, this script initially promises a unique perspective. However, a slight nuance in factual accuracy regarding 'sharing food' and a slightly less dynamic CTA prevent it from ranking higher among the extremely strong competition."
-      }
-    ],
-    "winning_script": {
-      "title": "Africa's True Ruler",
-      "text": "Africa's undisputed apex predator isn't a lion or elephant, but a living fossil. Nile crocodiles, growing over six point one meters and weighing over one thousand kilograms, patrol twenty-six countries, from freshwater lakes to brackish marshlands. They are generalist, opportunistic hunters, capable of taking almost any animal within their vast range. Their heavily armored skin shrugs off attacks as they ambush prey for days, dragging victims underwater with a bite force unique among all animals. This brutal efficiency solidifies their reign, proving that in the wild:",
-      "score": 9.65,
-      "critique": "This script masterfully opens by challenging conventional perceptions of African apex predators, immediately establishing the Nile crocodile's superior reign with compelling facts. Its narrative seamlessly escalates the creature's formidable attributes, making it the most balanced and impactful submission among the variants."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/bijRC6lQe6o",
-    "youtube_stats": {
-      "views": 1197,
-      "likes": 28,
-      "comments": 0,
-      "outlier_multiplier": 1.17
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Nile_crocodile",
-    "music_track": "cinematic_nightcore_empire.mp3",
-    "search_keywords": [
-      "Nile crocodile ambush",
-      "African river wildlife",
-      "crocodile scales close-up",
-      "large crocodile hunting",
-      "African savanna waterhole",
-      "prey running from water",
-      "underwater crocodile hunt",
-      "crocodile eyes glowing"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)"
-  },
-  {
     "id": "run-43667991261",
     "github_run_number": 294,
     "github_run_id": 43667991261,
@@ -8028,6 +7938,109 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThe colossal squid scans the freezing Antarctic gloom with the largest eyes in the entire animal kingdom. Measuring up to thirty centimeters across, these gigantic visual organs gather faint light thousands of meters deep in the Southern Ocean.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/8ATXX8aGs-8\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Ocean Monster With Eyes As Big As Plates \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    },
+    "llm_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "run-52848026298",
+    "github_run_number": 386,
+    "github_run_id": 52848026298,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/52848026298",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-30T23:28:46.192601Z",
+    "category": "Deep Sea & Prehistoric Survivors",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 237.38,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 2,
+        "angle": "Alien Ocean Anatomy",
+        "title": "The Squid With Teeth Inside Every Sucker",
+        "word_count": 88,
+        "hook": "This giant squid fights with tentacle clubs anatomically mapped into wrists, hands, and fingers. Ext...",
+        "score": 9.35,
+        "critique": "Variant #2 wins the tournament with the sharpest overall Shorts package, pairing a high-CTR organic title with a bizarre, visceral hook mapping tentacle clubs to wrists, hands, and fingers. Its tight biomechanical escalation from mantle to carpus-manus-dactylus regions to serrated whale-scarring rings edges out Variant #5 despite the slightly stock phrasing 'leaving biologists stunned by how:'."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Crushing Pressure Adaptations",
+        "title": "Longer Than a Colossal Squid, Yet So Light",
+        "word_count": 90,
+        "hook": "Abyssal gigantism stretches the giant squid longer than a colossal squid while keeping its frame ast...",
+        "score": 9.05,
+        "critique": "Variant #5 claims a strong second place with an exceptionally cohesive paradox hook, organic title synergy, and zero AI tropes as it logically connects length, mass distribution, and whale-scarring payoff. It trails only Variant #2 because 'Abyssal gigantism' reads slightly more academic than visceral, and the phrasing 'hundreds of kilograms instead of thousands' leaves minor ambiguity around colossal squid weight."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Bioluminescent Lures",
+        "title": "Hidden Tentacles Waiting in the Dark",
+        "word_count": 87,
+        "hook": "The giant squid hides thirty three feet of concealed feeding tentacles inside the dark ocean without...",
+        "score": 8.15,
+        "critique": "Variant #1 delivers crisp biomechanical details on stalked suction cups and serrated chitin rings paired with an atmospheric title and tight 85-word pacing. However, the tacked-on phrase 'without glowing lures' feels forced in the hook, and the slightly clunky loop transition places it firmly in third behind Variants #2 and #5."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Mass Extinction Survivors",
+        "title": "How One Squid Species Claimed Every Ocean",
+        "word_count": 88,
+        "hook": "One solitary species of giant squid conquered every ocean on Earth despite constant hunts by sperm w...",
+        "score": 7.8,
+        "critique": "Variant #3 features a compelling title, strong genetic-unity hook, and a smooth grammatical loop transition, while staying factually grounded on global distribution. It ranks fourth because its middle section stalls into a geographic listicle and pivots awkwardly from whale scars to 2004 photography, lacking the escalating anatomical punch of the top contenders."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Prehistoric Living Fossils",
+        "title": "The Sea Monster With Almost No Relatives",
+        "word_count": 88,
+        "hook": "This legendary sea monster sits alone on a razor thin evolutionary branch with almost no living rela...",
+        "score": 7.1,
+        "critique": "Variant #4 offers an intriguing evolutionary title and a clean loop CTA back to its opening line. It finishes last because sentence two bogs down retention with dense taxonomic jargon ('monotypic genus,' 'neosquid species,' 'Architeuthoidea') and jumps disjointedly between taxonomy, size myths, and 2004 photography without biomechanical escalation."
+      }
+    ],
+    "winning_script": {
+      "title": "The Squid With Teeth Inside Every Sucker",
+      "text": "This giant squid fights with tentacle clubs anatomically mapped into wrists, hands, and fingers. Extending from a two meter mantle, eight arms and two record breaking tentacles give females a body size near five meters. Each club splits into three regions, the carpus wrist, the manus hand, and the dactylus finger. Hundreds of subspherical suction cups sit on stalks along the inner surfaces, armed with sharp serrated chitin rings up to five centimeters wide that perforate prey and scar attacking sperm whale heads, leaving biologists stunned by how:",
+      "score": 9.35,
+      "critique": "Variant #2 wins the tournament with the sharpest overall Shorts package, pairing a high-CTR organic title with a bizarre, visceral hook mapping tentacle clubs to wrists, hands, and fingers. Its tight biomechanical escalation from mantle to carpus-manus-dactylus regions to serrated whale-scarring rings edges out Variant #5 despite the slightly stock phrasing 'leaving biologists stunned by how:'."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/nQUvxmEcIrI",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Giant_squid",
+    "music_track": "dark_space_abyss.mp3",
+    "search_keywords": [
+      "squid anatomy macro closeup",
+      "tentacle suction cups teeth",
+      "deep sea squid swimming",
+      "cephalopod arms waving underwater",
+      "sperm whale head scars",
+      "squid mantle fins motion",
+      "underwater predator gripping prey",
+      "ocean cephalopod dark background"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)",
+    "social_posts": {
+      "x_post": "This giant squid fights with tentacle clubs anatomically mapped into wrists, hands, and fingers.\n\nExtending from a two meter mantle, eight arms and two record breaking tentacles give females a body size near five meters.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/nQ",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nThis giant squid fights with tentacle clubs anatomically mapped into wrists, hands, and fingers. Extending from a two meter mantle, eight arms and two record breaking tentacles give females a body size near five meters.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/nQUvxmEcIrI\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Squid With Teeth Inside Every Sucker \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
