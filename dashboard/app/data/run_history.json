@@ -1,30 +1,5 @@
 [
   {
-    "id": "run-43682213102",
-    "github_run_number": 29,
-    "github_run_id": 43682213102,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/43682213102",
-    "workflow_type": "WEEKLY_LONGFORM",
-    "timestamp": "2026-11-15T05:42:16Z",
-    "category": "Bizarre Biological Superpowers",
-    "status": "SUCCESS",
-    "generation_mode": "LONGFORM_COMPILATION",
-    "daily_volume": 1,
-    "render_time_seconds": 0.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [],
-    "winning_script": null,
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": null,
-    "source_url": null,
-    "music_track": null,
-    "search_keywords": [],
-    "voice_actor": "am_fenrir (Kokoro-82M)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine"
-  },
-  {
     "id": "run-43760837382",
     "github_run_number": 295,
     "github_run_id": 43760837382,
@@ -8056,6 +8031,109 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nDoes an adult aquatic predator actually stay trapped in a larval body forever? The Mexican axolotl achieves full sexual maturity at eighteen to twenty seven months without undergoing metamorphosis.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/TYXlAN00P4Q\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Salamander That Refuses to Grow \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    },
+    "llm_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "run-53043420058",
+    "github_run_number": 388,
+    "github_run_id": 53043420058,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/53043420058",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-31T21:50:54.923419Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 209.78,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 5,
+        "angle": "Evolutionary Cheat Codes",
+        "title": "This Fish Used Evolution To Take Over Antarctica",
+        "word_count": 89,
+        "hook": "One evolutionary innovation let a single fish suborder hijack roughly ninety percent of Antarctica's...",
+        "score": 8.85,
+        "critique": "Variant #5 wins the tournament with the sharpest curiosity-gap hook\u2014withholding the antifreeze reveal while leading with the 90 percent biomass hijack\u2014followed by airtight chronological escalation from Eocene cooling and ACC isolation to deep-sea radiation and hemoglobin loss. Minor flaws like a slightly generic 'Used Evolution' title phrase and a missing hyphen in 'depth related' keep it just shy of a 9.0, yet its cohesive pacing and seamless loop CTA top every rival."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Microscopic Titans",
+        "title": "Tiny Molecules Built This Polar Fish Empire",
+        "word_count": 88,
+        "hook": "Microscopic molecules inside Antarctic Notothenioid fishes built an underwater empire surrounding an...",
+        "score": 8.55,
+        "critique": "Variant #4 shines with the punchiest, most organic title ('Tiny Molecules Built This Polar Fish Empire'), vivid microscopic-to-continental scale contrast, and a striking hemoglobin-loss escalation beat without conflating unrelated anatomy. It narrowly takes second place behind Variant #5 due to a slightly academic mid-script detour comparing warmer relatives near New Zealand and South America."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Sonic & Thermal Weapons",
+        "title": "This Fish Survives Subzero Antarctic Waters",
+        "word_count": 86,
+        "hook": "These Antarctic fishes thrive inside ocean water colder than zero degrees Celsius without freezing s...",
+        "score": 7.42,
+        "critique": "Variant #1 delivers a clear, concrete cold-survival premise with a smooth loop CTA and solid 86-word pacing. However, it awkwardly lumps anatomical traits like multiple lateral lines and flat pectoral fin radials alongside antifreeze glycoprotein as thermal defenses, leaving it third behind the tighter cause-and-effect storytelling of Variants #5 and #4."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Physics-Defying Anatomy",
+        "title": "How This Fish Floats With No Swim Bladder",
+        "word_count": 86,
+        "hook": "Notothenioid fishes conquer Antarctica without the swim bladder that normally controls depth underwa...",
+        "score": 7.1,
+        "critique": "This entry boasts one of the strongest curiosity-gap titles ('How This Fish Floats With No Swim Bladder') and an immediate biological hook paired with a clean loop. It slips to fourth place because its middle section clumsily frames nostrils, lateral lines, and fin radials as substitutes for a 'single unique organ,' while adding mild hyperbole about skeletons rewriting physics."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Biological Immortality",
+        "title": "This Antarctic Lineage Outlived Ancient Oceans",
+        "word_count": 83,
+        "hook": "These Antarctic fishes preserve traits closely matching fossils from the ancient Eocene epoch. The S...",
+        "score": 6.28,
+        "critique": "Variant #3 stays accurate to the Eocene fossil record and captures the isolation effect of the Antarctic Circumpolar Current cleanly. Yet a museum-plaque hook, a dense cluster of Latin taxa names that stalls spoken retention, and a looser logical loop back to the opening push it to fifth place overall."
+      }
+    ],
+    "winning_script": {
+      "title": "This Fish Used Evolution To Take Over Antarctica",
+      "text": "One evolutionary innovation let a single fish suborder hijack roughly ninety percent of Antarctica's shelf biomass. After the Eocene epoch cooled the Southern Ocean, the massive Antarctic Circumpolar Current extended down to the seafloor and blocked most migration in or out. Isolated inside that icy stronghold, Notothenioids evolved antifreeze glycoprotein, unlocking rapid adaptive radiation across depths from zero to one thousand five hundred meters. By pairing depth related diversification with lipid tissue buoyancy, reduced bone ossification, and hemoglobin loss in Channichthyidae, they claimed the polar ocean, which explains how:",
+      "score": 8.85,
+      "critique": "Variant #5 wins the tournament with the sharpest curiosity-gap hook\u2014withholding the antifreeze reveal while leading with the 90 percent biomass hijack\u2014followed by airtight chronological escalation from Eocene cooling and ACC isolation to deep-sea radiation and hemoglobin loss. Minor flaws like a slightly generic 'Used Evolution' title phrase and a missing hyphen in 'depth related' keep it just shy of a 9.0, yet its cohesive pacing and seamless loop CTA top every rival."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/8U_peqwm0Q4",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Antarctic_icefish",
+    "music_track": "slowed_dark_cello.mp3",
+    "search_keywords": [
+      "school of fish underwater",
+      "antarctic sea ice",
+      "deep ocean canyon",
+      "polar marine life",
+      "fish diving deep water",
+      "southern ocean wildlife",
+      "benthic fish sand",
+      "underwater glacier wall"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "One evolutionary innovation let a single fish suborder hijack roughly ninety percent of Antarctica's shelf biomass.\n\nAfter the Eocene epoch cooled the Southern Ocean, the massive Antarctic Circumpolar Current extended down to the seafloor and blocked most migration in or out.\n\nWa",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nOne evolutionary innovation let a single fish suborder hijack roughly ninety percent of Antarctica's shelf biomass. After the Eocene epoch cooled the Southern Ocean, the massive Antarctic Circumpolar Current extended down to the seafloor and blocked most migration in or out.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/8U_peqwm0Q4\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "This Fish Used Evolution To Take Over Anta... \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
