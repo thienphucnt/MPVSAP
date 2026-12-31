@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-43667991261",
-    "github_run_number": 294,
-    "github_run_id": 43667991261,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/43667991261",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-15T02:33:08.800300Z",
-    "category": "Mind-Control Parasites & Venom",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 5,
-        "angle": "Venomous Precision",
-        "title": "Sniper Strike: Viper Edition",
-        "word_count": 102,
-        "hook": "Imagine a weapon system so precise, its fangs are unmatched in the animal kingdom. The Gaboon viper ...",
-        "score": 9.82,
-        "critique": "This variant excels with an incredibly precise and visually striking hook focused on the viper's fangs and surgical venom delivery. Its exceptional narrative retention, natural title, and flawless factual accuracy make it the strongest entry."
-      },
-      {
-        "variant_id": 1,
-        "angle": "Chemical Warfare",
-        "title": "Africa's Venom Artillery",
-        "word_count": 107,
-        "hook": "This is Africa's ultimate chemical weapon, a living arsenal designed for total biological destructio...",
-        "score": 9.77,
-        "critique": "This variant opens with a powerful 'chemical weapon' hook and maintains excellent pacing throughout, creating a compelling narrative of biochemical warfare. Its title is perfectly synergistic, making it a very strong contender with high factual accuracy."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Lethal Neurotoxin Cocktail",
-        "title": "Deadly Dose: Viper's Fury",
-        "word_count": 96,
-        "hook": "This creature holds the key to the most potent, voluminous biological weapon in Africa. The Gaboon v...",
-        "score": 9.67,
-        "critique": "This script offers a strong hook emphasizing the viper's volumetric venom capacity and maintains solid pacing within the word limit. While the script text avoids direct neurotoxin claims, its angle title is factually misleading regarding Gaboon viper venom's primary effects."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Neural Host Hijacking",
-        "title": "Body Betrayed: Viper's Grip",
-        "word_count": 101,
-        "hook": "Imagine your body betraying you, its own systems turning against themselves. The Gaboon viper's high...",
-        "score": 9.6,
-        "critique": "Featuring a highly effective 'body betrayal' hook, this script builds a vivid picture of systemic failure, though it slightly exceeds the word count. While its description of paralysis is dramatically compelling, it stretches the typical understanding of Gaboon viper venom effects."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Biochemical Mind Control",
-        "title": "Forced Shutdown: Viper's Command",
-        "word_count": 101,
-        "hook": "This viper doesn't just poison; it issues a biological command for total systemic shutdown. The Gabo...",
-        "score": 9.56,
-        "critique": "With an outstanding title and a captivating 'biological command' hook, this script provides a gripping narrative of forced systemic shutdown. However, its dramatic personification of venom as 'rewriting chemistry' and 'commanding cease existence' pushes the boundaries of scientific accuracy."
-      }
-    ],
-    "winning_script": {
-      "title": "Sniper Strike: Viper Edition",
-      "text": "Imagine a weapon system so precise, its fangs are unmatched in the animal kingdom. The Gaboon viper wields the longest fangs of any venomous snake, reaching an astonishing two inches (five point one centimeters). These colossal needles, paired with its triangular head and incredibly narrow neck, allow for unparalleled penetration and exact venom delivery. It doesn't just bite; it implants a devastating dose with surgical accuracy. This heavy African viper, weighing up to twenty-five pounds (eleven point three kilograms), ensures every strike counts, guaranteeing maximum impact with its highest venom yield, leaving its prey no chance against such: a perfectly engineered assassination.",
-      "score": 9.82,
-      "critique": "This variant excels with an incredibly precise and visually striking hook focused on the viper's fangs and surgical venom delivery. Its exceptional narrative retention, natural title, and flawless factual accuracy make it the strongest entry."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/vI8ZrKNLSiw",
-    "youtube_stats": {
-      "views": 1248,
-      "likes": 20,
-      "comments": 0,
-      "outlier_multiplier": 1.22
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Gaboon_viper",
-    "music_track": "cyber_drift_phonk.mp3",
-    "search_keywords": [
-      "gaboon viper fangs",
-      "snake head macro",
-      "precise strike slow-mo",
-      "rainforest camouflage snake",
-      "thick jungle undergrowth",
-      "viper eyes blinking",
-      "African wildlife ambush",
-      "heavy snake moving"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)"
-  },
-  {
     "id": "run-43682213102",
     "github_run_number": 29,
     "github_run_id": 43682213102,
@@ -8042,6 +7952,109 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nThis giant squid fights with tentacle clubs anatomically mapped into wrists, hands, and fingers. Extending from a two meter mantle, eight arms and two record breaking tentacles give females a body size near five meters.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/nQUvxmEcIrI\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "The Squid With Teeth Inside Every Sucker \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    },
+    "llm_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "run-52894259741",
+    "github_run_number": 387,
+    "github_run_id": 52894259741,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/52894259741",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2026-12-31T03:43:24.737814Z",
+    "category": "Bizarre Biological Superpowers",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 730.75,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 1,
+        "angle": "Physics-Defying Anatomy",
+        "title": "The Salamander That Refuses to Grow",
+        "word_count": 91,
+        "hook": "Does an adult aquatic predator actually stay trapped in a larval body forever? The Mexican axolotl a...",
+        "score": 9.5,
+        "critique": "Features an exceptional question-based biological hook that loops seamlessly back to the opening statement. The 91-word narrative delivers precise morphological specs and extinction threats with high retention dynamic flow."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Cellular Regeneration",
+        "title": "Nature's Ultimate Self Repairing Animal",
+        "word_count": 92,
+        "hook": "Can an animal rebuild its own eyes and brain after severe tissue damage? The axolotl possesses an as...",
+        "score": 9.3,
+        "critique": "Captures the most shocking biological trait (brain and eye regeneration) with an intense open-loop hook. It falls just behind Variant 1 due to a slightly more abrupt ending conjunction ('when:') for the seamless loop."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Biological Immortality",
+        "title": "The Salamander Locked in Eternal Youth",
+        "word_count": 90,
+        "hook": "What if a vertebrate could stay biologically juvenile while reproducing normally throughout its enti...",
+        "score": 9.1,
+        "critique": "Excellent biological curiosity gap inquiring about perpetual youth while maintaining exact metrics. The script maintains tight 89-word pacing, though the title is slightly less punchy than the winner."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Evolutionary Cheat Codes",
+        "title": "The Creature That Bypasses Evolution",
+        "word_count": 95,
+        "hook": "This rare amphibian unlocked an evolutionary shortcut by refusing to grow up. The Mexican axolotl ex...",
+        "score": 8.85,
+        "critique": "Solid evolutionary angle with crisp pacing and zero AI tropes across its 89-word text. However, the opening hook is slightly more declarative and less provocative than Variant 1's visceral question format."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Sonic & Thermal Weapons",
+        "title": "The Living Aztec God of Resurrection",
+        "word_count": 91,
+        "hook": "Ancient Aztec civilization named this grotesque aquatic creature after Xolotl, the mythical god of f...",
+        "score": 8.25,
+        "critique": "Includes rich historical context, but opens with historical exposition rather than immediate 0-3s biological shock. The transition from Aztec myth back to the starting sentence creates a weaker seamless loop."
+      }
+    ],
+    "winning_script": {
+      "title": "The Salamander That Refuses to Grow",
+      "text": "Does an adult aquatic predator actually stay trapped in a larval body forever? The Mexican axolotl achieves full sexual maturity at eighteen to twenty seven months without undergoing metamorphosis. Ranging from fifteen to forty five centimeters long, these neotenic mole salamanders keep their feathery external gills and a continuous caudal fin stretching behind the head. Habitat destruction around Mexico City and introduced carp have devastated wild populations down to fifty to one thousand surviving individuals. Yet captive specimens continue to thrive as scientists analyze this unusual body layout to uncover why:",
+      "score": 9.5,
+      "critique": "Features an exceptional question-based biological hook that loops seamlessly back to the opening statement. The 91-word narrative delivers precise morphological specs and extinction threats with high retention dynamic flow."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/TYXlAN00P4Q",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Axolotl",
+    "music_track": "slowed_reverb_void.mp3",
+    "search_keywords": [
+      "axolotl swimming underwater",
+      "pink external gills close up",
+      "salamander caudal fin macro",
+      "freshwater wetland mexico",
+      "axolotl face macro view",
+      "aquatic salamander larvae",
+      "lake xochimilco water surface",
+      "salamander swimming macro"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Bizarre Biological Superpowers Theme)",
+    "social_posts": {
+      "x_post": "Does an adult aquatic predator actually stay trapped in a larval body forever?\n\nThe Mexican axolotl achieves full sexual maturity at eighteen to twenty seven months without undergoing metamorphosis.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/TYXlAN00P4Q\n\n#wildlife #",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nDoes an adult aquatic predator actually stay trapped in a larval body forever? The Mexican axolotl achieves full sexual maturity at eighteen to twenty seven months without undergoing metamorphosis.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/TYXlAN00P4Q\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Salamander That Refuses to Grow \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
