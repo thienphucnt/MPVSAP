@@ -1151,7 +1151,7 @@
       "views": 1182,
       "likes": 26,
       "comments": 0,
-      "outlier_multiplier": 1.16
+      "outlier_multiplier": 1.15
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis",
@@ -1970,7 +1970,7 @@
       "views": 1264,
       "likes": 20,
       "comments": 0,
-      "outlier_multiplier": 1.24
+      "outlier_multiplier": 1.23
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Coelacanth",
@@ -3613,7 +3613,7 @@
       "views": 578,
       "likes": 14,
       "comments": 0,
-      "outlier_multiplier": 0.57
+      "outlier_multiplier": 0.56
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
@@ -4128,7 +4128,7 @@
       "views": 2082,
       "likes": 35,
       "comments": 0,
-      "outlier_multiplier": 2.04
+      "outlier_multiplier": 2.03
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hairworm",
@@ -6285,7 +6285,7 @@
       "views": 220,
       "likes": 1,
       "comments": 0,
-      "outlier_multiplier": 0.22
+      "outlier_multiplier": 0.21
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Pistol_shrimp",
@@ -7381,10 +7381,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/l57SFt6BBFM",
     "youtube_stats": {
-      "views": 1057,
+      "views": 1060,
       "likes": 28,
       "comments": 0,
-      "outlier_multiplier": 1.03
+      "outlier_multiplier": 1.04
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Bull_shark",
@@ -7485,10 +7485,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/kmzpfKWbnK4",
     "youtube_stats": {
-      "views": 1026,
+      "views": 1036,
       "likes": 24,
       "comments": 0,
-      "outlier_multiplier": 1.0
+      "outlier_multiplier": 1.01
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Toxoplasma_gondii",
@@ -7589,7 +7589,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/00_LvYz5MfE",
     "youtube_stats": {
-      "views": 1011,
+      "views": 1015,
       "likes": 9,
       "comments": 0,
       "outlier_multiplier": 0.99
@@ -7693,8 +7693,8 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/pVC9TnJ0Yxg",
     "youtube_stats": {
-      "views": 144,
-      "likes": 2,
+      "views": 148,
+      "likes": 3,
       "comments": 0,
       "outlier_multiplier": 0.14
     },
@@ -7797,10 +7797,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/8ATXX8aGs-8",
     "youtube_stats": {
-      "views": 940,
+      "views": 1034,
       "likes": 9,
       "comments": 0,
-      "outlier_multiplier": 0.92
+      "outlier_multiplier": 1.01
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Colossal_squid",
@@ -7901,10 +7901,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/nQUvxmEcIrI",
     "youtube_stats": {
-      "views": 235,
-      "likes": 3,
+      "views": 339,
+      "likes": 5,
       "comments": 0,
-      "outlier_multiplier": 0.23
+      "outlier_multiplier": 0.33
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Giant_squid",
@@ -8005,10 +8005,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/TYXlAN00P4Q",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 334,
+      "likes": 2,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.33
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Axolotl",
@@ -8111,7 +8111,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Antarctic_icefish",
