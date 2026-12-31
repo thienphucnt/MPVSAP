@@ -7139,8 +7139,8 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/ezmFndYx0_c",
     "youtube_stats": {
-      "views": 1023,
-      "likes": 12,
+      "views": 1024,
+      "likes": 11,
       "comments": 0,
       "outlier_multiplier": 1.0
     },
@@ -7406,7 +7406,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/l57SFt6BBFM",
     "youtube_stats": {
-      "views": 1058,
+      "views": 1057,
       "likes": 28,
       "comments": 0,
       "outlier_multiplier": 1.03
@@ -7822,7 +7822,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/8ATXX8aGs-8",
     "youtube_stats": {
-      "views": 939,
+      "views": 940,
       "likes": 9,
       "comments": 0,
       "outlier_multiplier": 0.92
@@ -7926,10 +7926,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/nQUvxmEcIrI",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 235,
+      "likes": 3,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 0.23
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Giant_squid",
@@ -8032,7 +8032,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Axolotl",
