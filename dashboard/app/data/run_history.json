@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-43760837382",
-    "github_run_number": 295,
-    "github_run_id": 43760837382,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/43760837382",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-15T21:00:00.897772Z",
-    "category": "Mind-Control Parasites & Venom",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "Parasitic Body Snatchers",
-        "title": "Tiny Terror Takes Control!",
-        "word_count": 107,
-        "hook": "Can a creature barely one cubic centimeter seize control of a body? The Irukandji jellyfish, a trans...",
-        "score": 9.45,
-        "critique": "This variant excels with a visceral hook that immediately ignites curiosity, perfectly paced narrative escalating the 'body snatcher' angle, and a powerful looping CTA that profoundly reinforces the stakes. Its language is exceptionally tight and impactful, making it a standout."
-      },
-      {
-        "variant_id": 2,
-        "angle": "Neural Host Hijacking",
-        "title": "Your Nerves, Their Playground!",
-        "word_count": 91,
-        "hook": "What if an invisible foe could seize your body's core systems? The Irukandji jellyfish, an enigma fr...",
-        "score": 9.35,
-        "critique": "A very strong contender, this script boasts an excellent 'neural hijacking' angle with a punchy title and precise biomechanical escalation focusing on the nervous system. The hook is compelling, and the narrative flow maintains high engagement, just narrowly missing the top spot due to a slightly less impactful closing loop."
-      },
-      {
-        "variant_id": 4,
-        "angle": "Biochemical Mind Control",
-        "title": "Invisible Venom, Total Control!",
-        "word_count": 100,
-        "hook": "Can a creature the size of your fingertip dominate your entire physiological being? The Irukandji je...",
-        "score": 9.25,
-        "critique": "This script offers a strong 'biochemical mind control' angle with a compelling hook and a solid, well-structured narrative detailing systemic dysfunction. Its slightly longer word count and a title that, while good, is marginally less unique than the top variants, place it just below the leading pack."
-      },
-      {
-        "variant_id": 5,
-        "angle": "Chemical Warfare",
-        "title": "Ocean's Tiny Chemical Weapon!",
-        "word_count": 97,
-        "hook": "Imagine an enemy so small it's invisible, yet it wages devastating biochemical war. The Irukandji je...",
-        "score": 9.05,
-        "critique": "Presenting a powerful 'chemical warfare' theme, this script delivers a strong, consistent narrative and an excellent title. However, minor factual imprecision regarding the jellyfish's size and a slightly broader hook reduce its overall punch compared to the more targeted biological horror presented by the top variants."
-      },
-      {
-        "variant_id": 3,
-        "angle": "Venomous Precision",
-        "title": "Invisible Sniper of the Sea!",
-        "word_count": 98,
-        "hook": "How does an almost invisible predator deliver a fatal blow with such precision? The Irukandji jellyf...",
-        "score": 8.85,
-        "critique": "While featuring a brilliant title that perfectly captures its 'invisible sniper' angle, this script struggles slightly with its narrative pacing by exceeding the word count, making it a bit less concise. The closing loop is also less impactful, leaving the viewer with a less definitive thought compared to others."
-      }
-    ],
-    "winning_script": {
-      "title": "Tiny Terror Takes Control!",
-      "text": "Can a creature barely one cubic centimeter seize control of a body? The Irukandji jellyfish, a transparent terror of Australia's northern waters, injects venom through its nematocysts that triggers a delayed, horrifying condition. This insidious toxin doesn't just sting; it initiates Irukandji syndrome, an internal biochemical takeover. Symptoms like severe pain and systemic failure manifest hours later, leaving victims bewildered and their bodies in chaos. It\u2019s a silent, internal invasion where the victim's own physiology spirals out of control, a chilling example of how one of the smallest and most venomous jellyfish operates as an unseen body snatcher, fundamentally altering internal functions and ultimately deciding who survives:",
-      "score": 9.45,
-      "critique": "This variant excels with a visceral hook that immediately ignites curiosity, perfectly paced narrative escalating the 'body snatcher' angle, and a powerful looping CTA that profoundly reinforces the stakes. Its language is exceptionally tight and impactful, making it a standout."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/zoBk5TaOiOs",
-    "youtube_stats": {
-      "views": 383,
-      "likes": 13,
-      "comments": 0,
-      "outlier_multiplier": 0.37
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Irukandji_jellyfish",
-    "music_track": "neo_tokyo_drift.mp3",
-    "search_keywords": [
-      "jellyfish transparent water",
-      "small creature macro underwater",
-      "coral reef danger",
-      "ocean current movement",
-      "human hand touching water surface",
-      "tropical beach warning sign",
-      "medical emergency blurred",
-      "bioluminescent plankton underwater"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)"
-  },
-  {
     "id": "run-43793407249",
     "github_run_number": 296,
     "github_run_id": 43793407249,
@@ -8135,6 +8045,109 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nOne evolutionary innovation let a single fish suborder hijack roughly ninety percent of Antarctica's shelf biomass. After the Eocene epoch cooled the Southern Ocean, the massive Antarctic Circumpolar Current extended down to the seafloor and blocked most migration in or out.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/8U_peqwm0Q4\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "This Fish Used Evolution To Take Over Anta... \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    },
+    "llm_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "run-53083320344",
+    "github_run_number": 389,
+    "github_run_id": 53083320344,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/53083320344",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2027-01-01T03:42:41.099951Z",
+    "category": "Apex Predators & Deadly Matchups",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 203.28,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 4,
+        "angle": "Lethal Hunting Mechanics",
+        "title": "Enter Its Water And You Vanish",
+        "word_count": 90,
+        "hook": "Saltwater crocodiles ambush prey inside their territory and either drown victims or swallow them who...",
+        "score": 8.65,
+        "critique": "Combining the tournament's most chilling, natural title with an unflinching escalation from habitat control and ambush scale to human danger, this script delivers tight retention and the smoothest looping transition of the group. It wins first place by sidestepping forced negation gimmicks and avoiding the late-script pacing crashes seen in lower-ranked contenders, despite a slightly catalog-like prey list and mild 'regarded as dangerous' phrasing."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Pack Strategy Mastery",
+        "title": "No Pack Needed To Rule Two Worlds",
+        "word_count": 89,
+        "hook": "A single saltwater crocodile requires zero pack strategy to dominate both ocean and river territorie...",
+        "score": 8.15,
+        "critique": "Its punchy, organic title pairs seamlessly with a cohesive narrative arc that smoothly scales from solo territorial dominance to massive sexual dimorphism, ambush mechanics, and a clean looping CTA. It takes second place ahead of Variant #5 by avoiding dead-weight encyclopedia facts, though its contrived 'zero pack strategy' framing feels less visceral than Variant #4's direct threat."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Apex Predator Showdown",
+        "title": "When A Giant Reptile Eats Sharks",
+        "word_count": 88,
+        "hook": "Saltwater crocodiles prey on other apex predators, including sharks, that enter their territory. For...",
+        "score": 7.95,
+        "critique": "It opens with the strongest title and highest visceral shock value of the entire bracket\u2014positioning the crocodile as an apex predator that eats sharks\u2014and closes with a highly natural loop prompt. However, it falls to third place behind Variants #4 and #2 because the middle section severely derails pacing with Wikipedia filler like 'skin hunting,' 'least concern status,' alternate names, and jarring metric-to-imperial unit switching."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Evolutionary Overkill",
+        "title": "25 Million Years Of Pure Overkill",
+        "word_count": 83,
+        "hook": "Saltwater crocodiles reach twenty feet long while remaining one single species with zero subspecies....",
+        "score": 7.1,
+        "critique": "The title is compelling and the script stays disciplined with imperial units, accurate deep-time paleontology, and a grammatically smooth loop ending. However, heavy taxonomic and geological phrasing like 'monotypic giant,' 'Oligocene and Miocene,' and 'Pliocene fossil remains' reads like a dry encyclopedia entry rather than a visceral hook, leaving it in fourth place behind more kinetic rivals."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Venom Immunity",
+        "title": "Why This Reptile Needs Zero Venom",
+        "word_count": 88,
+        "hook": "Saltwater crocodiles need zero venom immunity to ambush and devour sharks, reptiles, and amphibians ...",
+        "score": 6.15,
+        "critique": "While it maintains consistent metric measurements and delivers solid physical scale stats, forcing the venom immunity angle creates a muddled hook that conflates venom with venom immunity and awkwardly implies eating sharks requires chemical immunity. It ranks last among the five candidates because its title-hook mismatch and clumsy loop transition weaken both credibility and retention compared to every other entry."
+      }
+    ],
+    "winning_script": {
+      "title": "Enter Its Water And You Vanish",
+      "text": "Saltwater crocodiles ambush prey inside their territory and either drown victims or swallow them whole. Operating across saltwater, brackish wetlands, and freshwater rivers from India's east coast across Southeast Asia to northern Australia, this estuarine giant treats nearly every living intruder as a meal. Males measuring six meters long and weighing up to one thousand five hundred kilograms target pelagic saltwater fish, crustaceans, amphibians, reptiles, birds, mammals, and even sharks. Regarded as dangerous to humans, this opportunistic hypercarnivore leaves zero warning before dragging trespassers beneath the surface, showing exactly how:",
+      "score": 8.65,
+      "critique": "Combining the tournament's most chilling, natural title with an unflinching escalation from habitat control and ambush scale to human danger, this script delivers tight retention and the smoothest looping transition of the group. It wins first place by sidestepping forced negation gimmicks and avoiding the late-script pacing crashes seen in lower-ranked contenders, despite a slightly catalog-like prey list and mild 'regarded as dangerous' phrasing."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/3pfz96d-kYU",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Saltwater_crocodile",
+    "music_track": "cinematic_nightcore.mp3",
+    "search_keywords": [
+      "crocodile ambush water",
+      "murky river surface",
+      "crocodile eyes peeking",
+      "underwater murky swamp",
+      "school of ocean fish",
+      "wild crocodile hunting",
+      "tropical estuary water",
+      "crocodile emerging swamp"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)",
+    "social_posts": {
+      "x_post": "Saltwater crocodiles ambush prey inside their territory and either drown victims or swallow them whole.\n\nOperating across saltwater, brackish wetlands, and freshwater rivers from India's east coast across Southeast Asia to northern Australia, this estuarine giant treats nearly ev",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nSaltwater crocodiles ambush prey inside their territory and either drown victims or swallow them whole. Operating across saltwater, brackish wetlands, and freshwater rivers from India's east coast across Southeast Asia to northern Australia, this estuarine giant treats nearly every living intruder as a meal.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/3pfz96d-kYU\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "Enter Its Water And You Vanish \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
