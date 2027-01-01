@@ -7291,7 +7291,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/l57SFt6BBFM",
     "youtube_stats": {
-      "views": 1060,
+      "views": 1064,
       "likes": 28,
       "comments": 0,
       "outlier_multiplier": 1.04
@@ -7395,7 +7395,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/kmzpfKWbnK4",
     "youtube_stats": {
-      "views": 1036,
+      "views": 1037,
       "likes": 24,
       "comments": 0,
       "outlier_multiplier": 1.01
@@ -7499,10 +7499,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/00_LvYz5MfE",
     "youtube_stats": {
-      "views": 1015,
+      "views": 1019,
       "likes": 9,
       "comments": 0,
-      "outlier_multiplier": 0.99
+      "outlier_multiplier": 1.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hairworm",
@@ -7603,10 +7603,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/pVC9TnJ0Yxg",
     "youtube_stats": {
-      "views": 148,
+      "views": 150,
       "likes": 3,
       "comments": 0,
-      "outlier_multiplier": 0.14
+      "outlier_multiplier": 0.15
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Blue-ringed_octopus",
@@ -7707,7 +7707,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/8ATXX8aGs-8",
     "youtube_stats": {
-      "views": 1034,
+      "views": 1038,
       "likes": 9,
       "comments": 0,
       "outlier_multiplier": 1.01
@@ -7811,10 +7811,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/nQUvxmEcIrI",
     "youtube_stats": {
-      "views": 339,
-      "likes": 5,
+      "views": 366,
+      "likes": 6,
       "comments": 0,
-      "outlier_multiplier": 0.33
+      "outlier_multiplier": 0.36
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Giant_squid",
@@ -7915,10 +7915,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/TYXlAN00P4Q",
     "youtube_stats": {
-      "views": 334,
-      "likes": 2,
+      "views": 353,
+      "likes": 3,
       "comments": 0,
-      "outlier_multiplier": 0.33
+      "outlier_multiplier": 0.34
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Axolotl",
@@ -8019,10 +8019,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/8U_peqwm0Q4",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
-      "outlier_multiplier": 0.0
+      "views": 292,
+      "likes": 5,
+      "comments": 1,
+      "outlier_multiplier": 0.29
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Antarctic_icefish",
@@ -8125,7 +8125,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Saltwater_crocodile",
