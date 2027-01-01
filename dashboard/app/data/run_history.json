@@ -1,95 +1,5 @@
 [
   {
-    "id": "run-43793407249",
-    "github_run_number": 296,
-    "github_run_id": 43793407249,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/43793407249",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-16T02:42:46.070002Z",
-    "category": "Deep Sea & Prehistoric Survivors",
-    "status": "SUCCESS",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 30.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [
-      {
-        "variant_id": 1,
-        "angle": "1-Crushing Pressure Adaptations",
-        "title": "Iron-Armored Deep Sea Tank!",
-        "word_count": 93,
-        "hook": "How does an animal survive under the immense pressure of two thousand nine hundred meters, where ord...",
-        "score": 9.95,
-        "critique": "This script boasts an exceptionally visceral hook and potent 'collapse a submarine' analogy, driving immediate engagement. Its tight narrative and perfect title synergy make it the strongest contender."
-      },
-      {
-        "variant_id": 4,
-        "angle": "4-Abyssal Zone Nightmares",
-        "title": "Abyssal Mining Nightmare!",
-        "word_count": 94,
-        "hook": "For the scaly-foot gastropod, the greatest threat isn't a deep-sea predator, but something far more ...",
-        "score": 9.85,
-        "critique": "This script presents a powerful and timely human-impact angle, offering a compelling twist with strong factual support. It excels in relevance and emotional resonance, positioning it as a top contender."
-      },
-      {
-        "variant_id": 3,
-        "angle": "3-Deep Trench Giants",
-        "title": "Giant Heart of the Abyss!",
-        "word_count": 102,
-        "hook": "Deep within the Indian Ocean, a creature with a heart disproportionately massive for its size defies...",
-        "score": 9.8,
-        "critique": "With a highly specific and intriguing biological anomaly (the giant heart), this variant offers excellent scientific depth and a compelling hook. Its strong factual details and consistent pacing rank it very highly."
-      },
-      {
-        "variant_id": 2,
-        "angle": "2-Bioluminescent Lures",
-        "title": "Internal Food Factory!",
-        "word_count": 90,
-        "hook": "In the ocean's blackest depths, survival often means finding food where there is none. The scaly-foo...",
-        "score": 9.65,
-        "critique": "While detailing a fascinating internal food factory, the hook is slightly less visceral compared to others in this competition. It delivers strong factual content but falls a bit short on initial shock value."
-      },
-      {
-        "variant_id": 5,
-        "angle": "5-Prehistoric Living Fossils",
-        "title": "Ancient Iron Snail Revelation!",
-        "word_count": 106,
-        "hook": "Imagine an animal that builds its skeleton from the very minerals found in ancient Earth's crust, a ...",
-        "score": 9.6,
-        "critique": "The 'living fossil' angle and connection to primordial Earth deliver an evocative hook, but the script slightly exceeds the word count. It offers unique insights despite a minor dip in narrative conciseness."
-      }
-    ],
-    "winning_script": {
-      "title": "Iron-Armored Deep Sea Tank!",
-      "text": "How does an animal survive under the immense pressure of two thousand nine hundred meters, where ordinary life is instantly obliterated? The scaly-foot gastropod, a deep-sea snail, constructs a unique three-layer shell. Its outer layer is made of iron sulphides, a mineral shield against the crushing abyss. Even its foot is armored with iron-mineralised sclerites. This deep-sea gastropod withstands pressures strong enough to collapse a submarine, thriving where most life forms would simply implode. It's the only known animal to integrate iron sulfide into its very skeleton, showcasing how nature engineers survival when:",
-      "score": 9.95,
-      "critique": "This script boasts an exceptionally visceral hook and potent 'collapse a submarine' analogy, driving immediate engagement. Its tight narrative and perfect title synergy make it the strongest contender."
-    },
-    "youtube_url": "https://www.youtube.com/shorts/crKbPUbZpGQ",
-    "youtube_stats": {
-      "views": 1000,
-      "likes": 25,
-      "comments": 0,
-      "outlier_multiplier": 0.98
-    },
-    "error_traceback": null,
-    "source_url": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
-    "music_track": "event_horizon_abyss.mp3",
-    "search_keywords": [
-      "deep sea vent",
-      "armored snail",
-      "hydrothermal vent",
-      "ocean floor",
-      "extreme pressure",
-      "iron armor",
-      "deep sea life",
-      "marine gastropod"
-    ],
-    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Engine (Deep Sea & Prehistoric Survivors Theme)"
-  },
-  {
     "id": "run-43984930639",
     "github_run_number": 297,
     "github_run_id": 43984930639,
@@ -8149,6 +8059,109 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nSaltwater crocodiles ambush prey inside their territory and either drown victims or swallow them whole. Operating across saltwater, brackish wetlands, and freshwater rivers from India's east coast across Southeast Asia to northern Australia, this estuarine giant treats nearly every living intruder as a meal.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/3pfz96d-kYU\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "Enter Its Water And You Vanish \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    },
+    "llm_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "run-53206346962",
+    "github_run_number": 390,
+    "github_run_id": 53206346962,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/53206346962",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2027-01-01T22:07:54.103619Z",
+    "category": "Apex Predators & Deadly Matchups",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 234.75,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 2,
+        "angle": "Lethal Hunting Mechanics",
+        "title": "They Sprint Until Prey Simply Gives Up",
+        "word_count": 82,
+        "hook": "Spotted hyenas sprint directly into moving herds to single out one doomed target. Displaying greater...",
+        "score": 8.85,
+        "critique": "Variant #2 claims the top spot with a vivid, action-driven hook, natural title synergy, tight biomechanical escalation from herd ambush to high-speed endurance chase, and the cleanest logical loop CTA in the lineup. Its only minor flaw is the clunky dual-unit conversion ('sixty kilometers per hour, equal to thirty-seven miles per hour'), which briefly slows voiceover rhythm."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Unstoppable Bite Force",
+        "title": "These Jaws Leave Zero Bone Behind",
+        "word_count": 84,
+        "hook": "Spotted hyenas obliterate solid bone and tough skin without wasting a single scrap of meat. Built wi...",
+        "score": 8.42,
+        "critique": "Variant #1 delivers a punchy, high-synergy title and a visceral opening line with a smooth loop transition, free of generic AI tropes and factually accurate. However, stiff encyclopedia phrasing ('vaguely bear-like frame and dual-purposed dentition') and a lack of specific jaw or bite-force mechanics keep it just behind Variant #2 in kinetic escalation and second place overall."
+      },
+      {
+        "variant_id": 3,
+        "angle": "Apex Predator Showdown",
+        "title": "They Do Math To Defeat Rival Enemies",
+        "word_count": 84,
+        "hook": "Spotted hyenas actually use math and ruthless politics to defeat common enemies and clan rivals. As ...",
+        "score": 8.28,
+        "critique": "Variant #3 generates the sharpest initial curiosity gap by framing spotted hyena pack behavior around math and primate-like politics, earning third place for conceptual originality. It falls slightly behind Variants #2 and #1 due to the redundant phrasing in 'Rival Enemies,' repetition of 'common enemy,' and keeping its numeracy claim abstract rather than detailing how hyenas actually count."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Evolutionary Overkill",
+        "title": "Last Survivor Of A Million-Year Dynasty",
+        "word_count": 83,
+        "hook": "Spotted hyenas are the sole living survivors of an ancient million-year dynasty. Subspecies known as...",
+        "score": 6.75,
+        "critique": "Variant #4 opens with a solid documentary-style premise and a strong evolutionary title, remaining factually sound and cleanly written. It ranks fourth because the middle collapses into a dry Wikipedia trait list and population census that stall narrative momentum and make the final 'proving why' loop transition feel logically disconnected."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Venom Immunity",
+        "title": "They Eat Animal Waste And Survive",
+        "word_count": 84,
+        "hook": "Spotted hyenas survive on animal waste instead of needing venom immunity to dominate Africa. While i...",
+        "score": 5.4,
+        "critique": "Variant #5 remains factually grounded with clean opening grammar, though its title lacks punch compared to the top contenders. It finishes last because awkwardly cramming 'instead of needing venom immunity' into the hook feels like an unnatural prompt artifact, followed by dry encyclopedia phrasing ('possesses the capacity,' 'listed as least concern') that undercuts retention and spoils the loop."
+      }
+    ],
+    "winning_script": {
+      "title": "They Sprint Until Prey Simply Gives Up",
+      "text": "Spotted hyenas sprint directly into moving herds to single out one doomed target. Displaying greater hunting flexibility than other African carnivores, these predators strike alone, in small parties of two to five, or in large groups. Once they charge through an ungulate herd and select one runner, the relentless long-distance chase begins. That prey is driven across several kilometers at speeds up to sixty kilometers per hour, equal to thirty-seven miles per hour, turning raw stamina into a weapon and showing how:",
+      "score": 8.85,
+      "critique": "Variant #2 claims the top spot with a vivid, action-driven hook, natural title synergy, tight biomechanical escalation from herd ambush to high-speed endurance chase, and the cleanest logical loop CTA in the lineup. Its only minor flaw is the clunky dual-unit conversion ('sixty kilometers per hour, equal to thirty-seven miles per hour'), which briefly slows voiceover rhythm."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/ETPJQ3KsYsY",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Spotted_hyena",
+    "music_track": "cinematic_nightcore_empire.mp3",
+    "search_keywords": [
+      "spotted hyena running fast",
+      "hyena pack chasing herd",
+      "african ungulate herd running",
+      "hyena sprinting dusty plains",
+      "spotted hyena hunting africa",
+      "grassland wildlife stampede wide",
+      "lone hyena stalking savanna",
+      "spotted hyenas group running"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Apex Predators & Deadly Matchups Theme)",
+    "social_posts": {
+      "x_post": "Spotted hyenas sprint directly into moving herds to single out one doomed target.\n\nDisplaying greater hunting flexibility than other African carnivores, these predators strike alone, in small parties of two to five, or in large groups.\n\nWatch the 35s breakdown: https://www.youtub",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nSpotted hyenas sprint directly into moving herds to single out one doomed target. Displaying greater hunting flexibility than other African carnivores, these predators strike alone, in small parties of two to five, or in large groups.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/ETPJQ3KsYsY\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "They Sprint Until Prey Simply Gives Up \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
