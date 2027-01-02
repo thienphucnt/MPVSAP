@@ -1,37 +1,5 @@
 [
   {
-    "id": "run-43984930639",
-    "github_run_number": 297,
-    "github_run_id": 43984930639,
-    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/43984930639",
-    "workflow_type": "DAILY_SHORTS",
-    "timestamp": "2026-11-17T00:10:00.349778Z",
-    "category": "space",
-    "status": "FAILED",
-    "generation_mode": "5_VARIANT_TOURNAMENT",
-    "daily_volume": 1,
-    "render_time_seconds": 15.0,
-    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
-    "script_variants": [],
-    "winning_script": {
-      "title": "Pipeline Execution Error",
-      "text": "Pipeline failed during execution."
-    },
-    "youtube_url": null,
-    "youtube_stats": null,
-    "error_traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/MPVSAP/MPVSAP/main.py\", line 4140, in <module>\n    run_daily_upload_pipeline_once()\n  File \"/home/runner/work/MPVSAP/MPVSAP/main.py\", line 3920, in run_daily_upload_pipeline_once\n    title, description, segments, all_variants, winning_variant = generate_content(client, category, past_topics, source_data, config)\n                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/MPVSAP/MPVSAP/main.py\", line 1448, in generate_content\n    response = gemini_generate_with_retry(client, model_name, prompt)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/MPVSAP/MPVSAP/main.py\", line 700, in gemini_generate_with_retry\n    raise Exception(f\"Gemini API failed after exhausting all fallback models and 3 RPM window resets. Last error: {last_error}\")\nException: Gemini API failed after exhausting all fallback models and 3 RPM window resets. Last error: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}\n",
-    "source_url": "https://en.wikipedia.org/wiki/Portal:Space",
-    "music_track": "space_ambient_cinematic.mp3",
-    "search_keywords": [
-      "cosmic void",
-      "astrophysics",
-      "deep space"
-    ],
-    "voice_actor": "af_sarah (Kokoro-82M Neural)",
-    "visual_asset_types": "Salience-Zoomed 4K Clips",
-    "ass_subtitle_engine": "FFmpeg ASS Subtitle Engine (Anton-Regular)"
-  },
-  {
     "id": "run-44020896237",
     "github_run_number": 298,
     "github_run_id": 44020896237,
@@ -8163,6 +8131,109 @@
       "threads_post": "Nature's evolutionary arms race is wild:\n\nSpotted hyenas sprint directly into moving herds to single out one doomed target. Displaying greater hunting flexibility than other African carnivores, these predators strike alone, in small parties of two to five, or in large groups.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/ETPJQ3KsYsY\n\nWhich species has the most extreme survival adaptation?",
       "youtube_community_poll": {
         "question": "They Sprint Until Prey Simply Gives Up \u2014 Would you survive an encounter with this adaptation?",
+        "options": [
+          "Zero chance \u2014 instant knockout",
+          "Only with deep-sea / kevlar gear",
+          "Nature needs to nerf this species",
+          "Do a predator vs. prey matchup next!"
+        ]
+      }
+    },
+    "llm_model": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "run-53240440368",
+    "github_run_number": 391,
+    "github_run_id": 53240440368,
+    "github_run_url": "https://github.com/thienphucnt/MPVSAP/actions/runs/53240440368",
+    "workflow_type": "DAILY_SHORTS",
+    "timestamp": "2027-01-02T03:26:40.370103Z",
+    "category": "Mind-Control Parasites & Venom",
+    "status": "SUCCESS",
+    "generation_mode": "5_VARIANT_TOURNAMENT",
+    "daily_volume": 1,
+    "render_time_seconds": 746.08,
+    "lufs_target": "-14.0 LUFS (-1.0 dBTP)",
+    "script_variants": [
+      {
+        "variant_id": 3,
+        "angle": "Chemical Warfare",
+        "title": "The Ocean's Most Expensive Sting",
+        "word_count": 86,
+        "hook": "A single microscopic sting from a transparent marine creature can trigger fatal systemic collapse ac...",
+        "score": 9.05,
+        "critique": "Combining an ultra-clickable, uniquely angled title ('The Ocean's Most Expensive Sting') with a sharp biological shock hook, accurate phrasing ('microscopic sting'), verified North Queensland research, and a seamless loop makes this the most complete YouTube package. Minor flaws like repeating 'invisible,' the awkward 'inflicting delayed toxins,' and slightly overstating fatality keep it from perfection, yet it decisively ranks first overall."
+      },
+      {
+        "variant_id": 4,
+        "angle": "Biochemical Mind Control",
+        "title": "The Lethal Self Experiment",
+        "word_count": 82,
+        "hook": "Toxicologists once endured violent full-body agony just to identify a microscopic transparent marine...",
+        "score": 8.65,
+        "critique": "Jack Barnes's real-life self-experiment powers the tournament's most gripping human storytelling arc, an electric hook, and a remarkably fluid loop transition. It finishes a close second because several factual and clarity muddles\u2014calling the non-fatal test 'Lethal,' pluralizing 'Toxicologists' despite involving a boy and a lifeguard, the ambiguous 'four meter-long tentacles,' and conflating Carukia barnesi with Malo maxima's halo-rings\u2014cost critical scientific points against Variant 3."
+      },
+      {
+        "variant_id": 2,
+        "angle": "Venomous Precision",
+        "title": "Rings of Microscopic Death",
+        "word_count": 82,
+        "hook": "This microscopic ocean hunter strikes larger prey using halo-like tissue rings packed with lethal we...",
+        "score": 8.1,
+        "critique": "Strong title synergy ('Rings of Microscopic Death') pairs effectively with a concrete, intriguing focus on Malo maxima's halo-like tissue rings and a brisk 84-word build. It places third overall because the loop transition ('of a species where: This...') reads stiffly, while labeling juveniles 'harmless' and conflating halo tissue with stinger weapons trims factual precision compared to the top entry."
+      },
+      {
+        "variant_id": 1,
+        "angle": "Parasitic Body Snatchers",
+        "title": "The Microscopic Venom Stalker",
+        "word_count": 88,
+        "hook": "A marine predator no larger than one cubic centimeter can completely overtake the human nervous syst...",
+        "score": 7.6,
+        "critique": "This script maintains clean grammar, tight 84-word pacing, and a functional loop bridging into a strong visceral nervous-system hook. However, it lands in fourth place due to repetitive phrasing ('delayed' twice, inaccurately calling a 25mm animal 'microscopic' twice), clunky wording like 'from inside open ocean waters,' and a more generic feel than Variant 3 or Variant 4."
+      },
+      {
+        "variant_id": 5,
+        "angle": "Zombie Behavior Manipulation",
+        "title": "The Invisible Active Hunter",
+        "word_count": 85,
+        "hook": "This invisible ocean predator actively hunts live prey using meter-long lethal trap lines hidden in ...",
+        "score": 6.95,
+        "critique": "Grounded facts regarding the 2015 active-hunting discovery and southward expansion toward Ningaloo Reef give this 85-word script solid documentary texture and a vivid 'trap lines' opener. It ranks last in the field due to a glaring dangling modifier attributing a 'transparent bell' to researchers, redundant 'actively hunts/pursues' phrasing, a weaker title, and a grammatically strained 'whenever:' loop."
+      }
+    ],
+    "winning_script": {
+      "title": "The Ocean's Most Expensive Sting",
+      "text": "A single microscopic sting from a transparent marine creature can trigger fatal systemic collapse across an adult human body. Measuring just five to twenty-five millimeters wide, this invisible threat fires stingers clustered in red dots along four tentacles stretching up to one meter long. Researchers in North Queensland discovered that these tiny organisms actively hunt live prey, inflicting delayed toxins that drain three million dollars annually in Australian medical and tourism losses. This invisible toxin unleashes devastating biological warfare, proving how deadly open waters become when:",
+      "score": 9.05,
+      "critique": "Combining an ultra-clickable, uniquely angled title ('The Ocean's Most Expensive Sting') with a sharp biological shock hook, accurate phrasing ('microscopic sting'), verified North Queensland research, and a seamless loop makes this the most complete YouTube package. Minor flaws like repeating 'invisible,' the awkward 'inflicting delayed toxins,' and slightly overstating fatality keep it from perfection, yet it decisively ranks first overall."
+    },
+    "youtube_url": "https://www.youtube.com/shorts/dd4MxR5hrEk",
+    "youtube_stats": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "error_traceback": null,
+    "source_url": "https://en.wikipedia.org/wiki/Irukandji_jellyfish",
+    "music_track": "tech_house_pulse.mp3",
+    "search_keywords": [
+      "irukandji jellyfish underwater",
+      "transparent sea creature",
+      "australian coastal waters",
+      "jellyfish stinging tentacles",
+      "macro ocean predator",
+      "shallow ocean current",
+      "marine biology macro",
+      "underwater stingers close up"
+    ],
+    "voice_actor": "am_fenrir (Kokoro-82M ONNX)",
+    "visual_asset_types": "Salience-Zoomed 4K Clips",
+    "ass_subtitle_engine": "FFmpeg ASS Engine (Mind-Control Parasites & Venom Theme)",
+    "social_posts": {
+      "x_post": "A single microscopic sting from a transparent marine creature can trigger fatal systemic collapse across an adult human body.\n\nMeasuring just five to twenty-five millimeters wide, this invisible threat fires stingers clustered in red dots along four tentacles stretching up to one",
+      "threads_post": "Nature's evolutionary arms race is wild:\n\nA single microscopic sting from a transparent marine creature can trigger fatal systemic collapse across an adult human body. Measuring just five to twenty-five millimeters wide, this invisible threat fires stingers clustered in red dots along four tentacles stretching up to one meter long.\n\nWatch the 35s breakdown: https://www.youtube.com/shorts/dd4MxR5hrEk\n\nWhich species has the most extreme survival adaptation?",
+      "youtube_community_poll": {
+        "question": "The Ocean's Most Expensive Sting \u2014 Would you survive an encounter with this adaptation?",
         "options": [
           "Zero chance \u2014 instant knockout",
           "Only with deep-sea / kevlar gear",
