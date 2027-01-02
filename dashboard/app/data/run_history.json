@@ -2733,7 +2733,7 @@
       "views": 1023,
       "likes": 16,
       "comments": 0,
-      "outlier_multiplier": 1.0
+      "outlier_multiplier": 0.99
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Megamouth_shark",
@@ -3916,7 +3916,7 @@
       "views": 2082,
       "likes": 35,
       "comments": 0,
-      "outlier_multiplier": 2.03
+      "outlier_multiplier": 2.02
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Hairworm",
@@ -5657,7 +5657,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/WfTCbScBcVc",
     "youtube_stats": {
-      "views": 1013,
+      "views": 1016,
       "likes": 13,
       "comments": 0,
       "outlier_multiplier": 0.99
@@ -5760,7 +5760,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/kpbI2PATJjA",
     "youtube_stats": {
-      "views": 1074,
+      "views": 1075,
       "likes": 19,
       "comments": 1,
       "outlier_multiplier": 1.04
@@ -5863,7 +5863,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/sfbICc7hrPg",
     "youtube_stats": {
-      "views": 1099,
+      "views": 1100,
       "likes": 13,
       "comments": 0,
       "outlier_multiplier": 1.07
@@ -5966,7 +5966,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/SLYGvArUv7M",
     "youtube_stats": {
-      "views": 1052,
+      "views": 1053,
       "likes": 11,
       "comments": 0,
       "outlier_multiplier": 1.02
@@ -6070,10 +6070,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Q0yA_Wf44gY",
     "youtube_stats": {
-      "views": 220,
+      "views": 222,
       "likes": 1,
       "comments": 0,
-      "outlier_multiplier": 0.21
+      "outlier_multiplier": 0.22
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Pistol_shrimp",
@@ -6174,7 +6174,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/EtpPO-gzm8M",
     "youtube_stats": {
-      "views": 1028,
+      "views": 1029,
       "likes": 8,
       "comments": 0,
       "outlier_multiplier": 1.0
@@ -6278,7 +6278,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/NtEPqEuv3gw",
     "youtube_stats": {
-      "views": 1124,
+      "views": 1125,
       "likes": 25,
       "comments": 0,
       "outlier_multiplier": 1.09
@@ -6385,7 +6385,7 @@
       "views": 1044,
       "likes": 28,
       "comments": 0,
-      "outlier_multiplier": 1.02
+      "outlier_multiplier": 1.01
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Orca",
@@ -6590,7 +6590,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/Sp78xd7lEhM",
     "youtube_stats": {
-      "views": 1023,
+      "views": 1025,
       "likes": 9,
       "comments": 0,
       "outlier_multiplier": 1.0
@@ -6694,7 +6694,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/DNcERaFLxRw",
     "youtube_stats": {
-      "views": 351,
+      "views": 352,
       "likes": 6,
       "comments": 0,
       "outlier_multiplier": 0.34
@@ -6798,7 +6798,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/0PiJS6jV8Xc",
     "youtube_stats": {
-      "views": 417,
+      "views": 418,
       "likes": 10,
       "comments": 0,
       "outlier_multiplier": 0.41
@@ -6902,7 +6902,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/ezmFndYx0_c",
     "youtube_stats": {
-      "views": 1024,
+      "views": 1025,
       "likes": 11,
       "comments": 0,
       "outlier_multiplier": 1.0
@@ -7065,7 +7065,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/x9B-qFy3Deo",
     "youtube_stats": {
-      "views": 245,
+      "views": 246,
       "likes": 2,
       "comments": 0,
       "outlier_multiplier": 0.24
@@ -7169,10 +7169,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/l57SFt6BBFM",
     "youtube_stats": {
-      "views": 1064,
+      "views": 1065,
       "likes": 28,
       "comments": 0,
-      "outlier_multiplier": 1.04
+      "outlier_multiplier": 1.03
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Bull_shark",
@@ -7273,7 +7273,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/kmzpfKWbnK4",
     "youtube_stats": {
-      "views": 1038,
+      "views": 1041,
       "likes": 24,
       "comments": 0,
       "outlier_multiplier": 1.01
@@ -7377,7 +7377,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/00_LvYz5MfE",
     "youtube_stats": {
-      "views": 1026,
+      "views": 1027,
       "likes": 10,
       "comments": 0,
       "outlier_multiplier": 1.0
@@ -7481,7 +7481,7 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/pVC9TnJ0Yxg",
     "youtube_stats": {
-      "views": 150,
+      "views": 151,
       "likes": 3,
       "comments": 0,
       "outlier_multiplier": 0.15
@@ -7585,8 +7585,8 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/8ATXX8aGs-8",
     "youtube_stats": {
-      "views": 1042,
-      "likes": 9,
+      "views": 1044,
+      "likes": 10,
       "comments": 0,
       "outlier_multiplier": 1.01
     },
@@ -7689,10 +7689,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/nQUvxmEcIrI",
     "youtube_stats": {
-      "views": 595,
+      "views": 612,
       "likes": 8,
       "comments": 0,
-      "outlier_multiplier": 0.58
+      "outlier_multiplier": 0.59
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Giant_squid",
@@ -7793,10 +7793,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/TYXlAN00P4Q",
     "youtube_stats": {
-      "views": 399,
-      "likes": 6,
+      "views": 430,
+      "likes": 7,
       "comments": 0,
-      "outlier_multiplier": 0.39
+      "outlier_multiplier": 0.42
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Axolotl",
@@ -7897,10 +7897,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/8U_peqwm0Q4",
     "youtube_stats": {
-      "views": 349,
+      "views": 359,
       "likes": 5,
       "comments": 1,
-      "outlier_multiplier": 0.34
+      "outlier_multiplier": 0.35
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Antarctic_icefish",
@@ -8001,10 +8001,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/3pfz96d-kYU",
     "youtube_stats": {
-      "views": 1147,
+      "views": 1172,
       "likes": 13,
       "comments": 0,
-      "outlier_multiplier": 1.12
+      "outlier_multiplier": 1.14
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Saltwater_crocodile",
@@ -8105,10 +8105,10 @@
     },
     "youtube_url": "https://www.youtube.com/shorts/ETPJQ3KsYsY",
     "youtube_stats": {
-      "views": 0,
-      "likes": 0,
+      "views": 1072,
+      "likes": 9,
       "comments": 0,
-      "outlier_multiplier": 0.0
+      "outlier_multiplier": 1.04
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Spotted_hyena",
@@ -8211,7 +8211,8 @@
     "youtube_stats": {
       "views": 0,
       "likes": 0,
-      "comments": 0
+      "comments": 0,
+      "outlier_multiplier": 0.0
     },
     "error_traceback": null,
     "source_url": "https://en.wikipedia.org/wiki/Irukandji_jellyfish",
